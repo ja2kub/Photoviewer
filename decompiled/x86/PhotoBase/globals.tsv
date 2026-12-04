@@ -1,0 +1,385 @@
+10001000	type_info::vftable_meta_ptr	pointer
+10001004	??_7type_info@@6B@	pointer[1]
+10001004	type_info::vftable	pointer[1]
+10001004	type_info::`vftable'	pointer[1]
+10001010	??_7Exception@Base@@6B@	undefined *
+10001010	Ordinal_12	undefined *
+10001010	??_7OutOfMemoryException@Base@@6B@	undefined *
+10001010	Ordinal_13	undefined *
+10001010	Base::Exception::`vftable'	undefined *
+10001014	??_7CComHeap@ATL@@6B@	undefined *
+10001014	ATL::CComHeap::`vftable'	undefined *
+10001024	??_7CAtlStringMgr@ATL@@6B@	undefined *
+10001024	ATL::CAtlStringMgr::`vftable'	undefined *
+1000103c	??_7CCRTHeap@ATL@@6B@	undefined *
+1000103c	ATL::CCRTHeap::`vftable'	undefined *
+1000104c	?c@?1??WinbaseIsolationAwarePrivatetRgCebPnQQeRff_xReaRYQP_QYY@@9@4@4UIsolationAwarePrivate_pBAFGnAG_zBqHyr_vAsB@@B	undefined *
+10001060	__load_config_used	IMAGE_LOAD_CONFIG_DIRECTORY32
+10001120	__tls_used	IMAGE_THUNK_DATA32
+10001138	??_R4type_info@@6B@	RTTICompleteObjectLocator
+10001138	type_info::RTTI_Complete_Object_Locator	RTTICompleteObjectLocator
+10001138	type_info::`RTTI_Complete_Object_Locator'	RTTICompleteObjectLocator
+1000114c	??_R3type_info@@8	RTTIClassHierarchyDescriptor
+1000114c	type_info::RTTI_Class_Hierarchy_Descriptor	RTTIClassHierarchyDescriptor
+1000114c	type_info::`RTTI_Class_Hierarchy_Descriptor'	RTTIClassHierarchyDescriptor
+1000115c	??_R2type_info@@8	RTTIBaseClassDescriptor *[1]
+1000115c	type_info::RTTI_Base_Class_Array	RTTIBaseClassDescriptor *[1]
+1000115c	type_info::`RTTI_Base_Class_Array'	RTTIBaseClassDescriptor *[1]
+10001164	??_R1A@?0A@EA@type_info@@8	RTTIBaseClassDescriptor
+10001164	type_info::RTTI_Base_Class_Descriptor_at_(0,-1,0,64)	RTTIBaseClassDescriptor
+10001164	type_info::`RTTI_Base_Class_Descriptor_at_(0,-1,0,64)'	RTTIBaseClassDescriptor
+10001180	___xc_a	undefined
+10001190	___xc_z	undefined
+10001194	___xi_a	undefined
+10001198	___PLEASE_LINK_WITH_legacy_stdio_wide_specifiers.lib	undefined *
+1000119c	___scrt_stdio_legacy_msvcrt_compatibility	undefined *
+100011a4	___xi_z	undefined
+100011a8	___xl_a	undefined
+100011ac	___xl_z	undefined
+100011b0	___xp_a	undefined
+100011b4	___xp_z	undefined
+100011b8	___xt_a	undefined
+100011bc	___xt_z	undefined
+100011c0	GuardCFFunctionTable	GuardCfgTableEntry[87]
+100011c0	___guard_fids_table	GuardCfgTableEntry[87]
+10001380	__pDefaultRawDllMain	undefined4
+10001380	__pRawDllMain	undefined4
+10001388	??_C@_1EC@JIJBPKFM@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@	unicode
+10001388	u_api-ms-win-core	unicode
+100013cc	??_C@_1BK@MGMFAEKH@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@	unicode
+100013cc	u_kernel32.dll	unicode
+100013e8	??_C@_0BJ@JEBJOJFJ@SleepConditionVariableCS@	TerminatedCString
+100013e8	s_SleepConditionVariableCS	TerminatedCString
+10001404	??_C@_0BJ@PGPPEPCC@WakeAllConditionVariable@	TerminatedCString
+10001404	s_WakeAllConditionVariable	TerminatedCString
+10001420	??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ@	unicode
+10001420	u_(null)	unicode
+10001430	??_C@_1BE@HDBJCIHI@?$AAN?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@	unicode
+10001430	u_Ntdll.dll	unicode
+10001444	??_C@_0BD@PFHPOBIA@WinSqmEventEnabled@	TerminatedCString
+10001444	s_WinSqmEventEnabled	TerminatedCString
+10001458	??_C@_0BB@JFCINIMB@WinSqmEventWrite@	TerminatedCString
+10001458	s_WinSqmEventWrite	TerminatedCString
+1000146c	??_C@_0BC@GGLPHMNF@WinSqmAddToStream@	TerminatedCString
+1000146c	s_WinSqmAddToStream	TerminatedCString
+10001480	??_C@_0BA@IDEFLFEN@WinSqmIsOptedIn@	TerminatedCString
+10001480	s_WinSqmIsOptedIn	TerminatedCString
+10001490	?s_anPrimes@?1??PickSize@?$CAtlMap@KUAverageItem@SqmSession@Sqm@@V?$CElementTraits@K@ATL@@V?$CElementTraits@UAverageItem@SqmSession@Sqm@@@5@@ATL@@ABEII@Z@4QBIB	uint *
+10001490	?s_anPrimes@?1??PickSize@?$CAtlMap@KUSMedianData@SqmSession@Sqm@@V?$CElementTraits@K@ATL@@V?$CElementTraits@USMedianData@SqmSession@Sqm@@@5@@ATL@@ABEII@Z@4QBIB	uint *
+10001490	?s_anPrimes@?1??PickSize@?$CAtlMap@KVStopwatch@Base@@V?$CElementTraits@K@ATL@@V?$CElementTraits@VStopwatch@Base@@@4@@ATL@@ABEII@Z@4QBIB	uint *
+10001490	?s_anPrimes@?1??PickSize@?$CAtlMap@UStreamTimerMapKey@SqmSession@Sqm@@UStreamTimerMapValue@23@VStreamTimerMapKeyTraits@23@V?$CElementTraits@UStreamTimerMapValue@SqmSession@Sqm@@@ATL@@@ATL@@ABEII@Z@4QBIB	uint *
+10001490	`private:_unsigned_int___thiscall_ATL::CAtlMap<unsigned_long,Sqm::SqmSession::AverageItem,ATL::CElementTraits<unsigned_long>,ATL::CElementTraits<Sqm::SqmSession::AverageItem>_>::PickSize(unsigned_int)const_'::__l2::s_anPrimes	uint *
+10001584	??_C@_0N@IMINIHMJ@QueryActCtxW@	TerminatedCString
+10001584	s_QueryActCtxW	TerminatedCString
+10001594	??_C@_0BD@GIGEJCNH@GetModuleHandleExW@	TerminatedCString
+10001594	s_GetModuleHandleExW	TerminatedCString
+100015a8	??_C@_0O@JKAFBCMB@CreateActCtxW@	TerminatedCString
+100015a8	s_CreateActCtxW	TerminatedCString
+100015b8	??_C@_0BJ@MGNMALIC@FindActCtxSectionStringW@	TerminatedCString
+100015b8	s_FindActCtxSectionStringW	TerminatedCString
+100015d4	??_C@_1BK@BFMCNHEO@?$AAC?$AAo?$AAm?$AAc?$AAt?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@	unicode
+100015d4	u_Comctl32.dll	unicode
+100015f0	??_C@_0P@CECBPMJL@ActivateActCtx@	TerminatedCString
+100015f0	s_ActivateActCtx	TerminatedCString
+10001600	?debugString@?4??IsolationAwarePrivatenPgViNgRzlnPgpgk@@9@4@4QBDB	string
+1000163c	??_C@_1BK@EJBALEBG@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@	unicode
+1000163c	u_Kernel32.dll	unicode
+10001658	??_C@_0N@HAOHNMDE@Kernel32?4dll@	TerminatedCString
+10001658	s_Kernel32.dll	TerminatedCString
+10001668	??_C@_0BB@NPIOCCPF@DeactivateActCtx@	TerminatedCString
+10001668	s_DeactivateActCtx	TerminatedCString
+1000167c	?g_WinSqmGlobalSession@@3U_GUID@@B	_GUID
+1000167c	g_WinSqmGlobalSession	_GUID
+10001690	_SQM_SETIFMIN_DWORD_V0	undefined
+100016a0	_SQM_SETIFMAX_DWORD_V0	undefined
+100016b0	_SQM_ADDTOAVERAGE_DWORD_V0	undefined
+100016c0	_SQM_INCREMENT_DWORD_V0	undefined
+100016d0	_SQM_SET_DWORD_V0	undefined
+100016e0	__real@3fe0000000000000	undefined
+100016e8	__real@3ff0000000000000	undefined
+100016f0	__real@408f400000000000	undefined
+10001700	__xmm@41f00000000000000000000000000000	undefined
+100017c0	___safe_se_handler_table	ImageBaseOffset32
+10001ce4	___rtc_iaa	undefined
+10001ce8	___rtc_izz	undefined4
+10001cec	___rtc_taa	undefined4
+10001cf0	___rtc_tzz	undefined4
+1000215d	switchD_1000215d::switchD	
+10002164	switchD_1000215d::caseD_0	
+10002168	switchD_1000215d::caseD_2	
+1000216f	switchD_1000215d::caseD_3	
+10002176	switchD_1000215d::caseD_4	
+1000217d	switchD_1000215d::caseD_5	
+10002184	switchD_1000215d::caseD_6	
+1000218b	switchD_1000215d::caseD_7	
+1000219b	switchD_1000215d::caseD_8	
+100021a2	switchD_1000215d::caseD_9	
+100021a9	switchD_1000215d::caseD_a	
+100021b0	switchD_1000215d::caseD_b	
+100021b7	switchD_1000215d::caseD_c	
+100021be	switchD_1000215d::caseD_12	
+100021c5	switchD_1000215d::caseD_1	
+100021c5	switchD_1000215d::caseD_d	
+100021c5	switchD_1000215d::caseD_e	
+100021c5	switchD_1000215d::caseD_f	
+100021c5	switchD_1000215d::caseD_10	
+100021c5	switchD_1000215d::caseD_11	
+100021c5	switchD_1000215d::caseD_13	
+100021c5	switchD_1000215d::caseD_14	
+100021d0	switchD_1000215d::switchdataD_100021d0	pointer
+10008021	___CxxFrameHandler3	
+10008048	__o__cexit	
+10008048	__cexit	
+10008eec	__tls_start	undefined
+10008ef0	__Init_thread_epoch	undefined
+10008ef4	__tls_end	undefined
+10009bdc	__CT??_R0?AVOutOfMemoryException@Base@@@8??0OutOfMemoryException@Base@@QAE@ABV01@@Z12	undefined
+10009bf8	__CT??_R0?AVException@Base@@@8??0Exception@Base@@QAE@ABV01@@Z12	undefined
+10009c14	__TI2?AVOutOfMemoryException@Base@@	undefined
+10009c24	__TI1?AVException@Base@@	undefined
+10009c34	__CTA2?AVOutOfMemoryException@Base@@	undefined
+10009c40	__CTA1?AVException@Base@@	undefined
+1000b000	?g_stringCRTHeap@@3VCCRTHeap@ATL@@A	pointer
+1000b000	g_stringCRTHeap	pointer
+1000b004	?g_stringCRTMgr@@3VCAtlStringMgr@ATL@@A	undefined *
+1000b004	g_stringCRTMgr	undefined *
+1000b020	?g_stringComHeap@@3VCComHeap@ATL@@A	pointer
+1000b020	g_stringComHeap	pointer
+1000b024	?g_stringComMgr@@3VCAtlStringMgr@ATL@@A	undefined *
+1000b024	g_stringComMgr	undefined *
+1000b040	??_R0?AVOutOfMemoryException@Base@@@8	TypeDescriptor
+1000b040	Base::OutOfMemoryException::RTTI_Type_Descriptor	TypeDescriptor
+1000b040	class_Base::OutOfMemoryException_`RTTI_Type_Descriptor'	TypeDescriptor
+1000b068	??_R0?AVException@Base@@@8	TypeDescriptor
+1000b068	Base::Exception::RTTI_Type_Descriptor	TypeDescriptor
+1000b068	class_Base::Exception_`RTTI_Type_Descriptor'	TypeDescriptor
+1000b088	??_R0?AVtype_info@@@8	TypeDescriptor
+1000b088	type_info::RTTI_Type_Descriptor	TypeDescriptor
+1000b088	class_type_info_`RTTI_Type_Descriptor'	TypeDescriptor
+1000b0c0	__Init_global_epoch	undefined4
+1000b100	___security_cookie	undefined4
+1000b140	___security_cookie_complement	undefined4
+1000b144	___isa_enabled	undefined4
+1000b148	___scrt_ucrt_dll_is_in_use	undefined4
+1000b14c	_WinbaseIsolationAwarePrivateT_UnPgpgk	undefined4
+1000b160	?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA	__uint64
+1000b160	`__local_stdio_printf_options'::__l2::_OptionsStorage	__uint64
+1000b168	?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA	__uint64
+1000b168	`__local_stdio_scanf_options'::__l2::_OptionsStorage	__uint64
+1000b174	___scrt_current_native_startup_state	undefined4
+1000b178	___scrt_native_startup_lock	undefined4
+1000b1c0	?__type_info_root_node@@3U__type_info_node@@A	__type_info_node
+1000b1c0	__type_info_root_node	__type_info_node
+1000b1c8	___scrt_debugger_hook_flag	undefined
+1000b4ec	___isa_available	undefined4
+1000b4f0	___favor	undefined4
+1000b4f4	_tls_index	undefined4
+1000b4f4	__tls_index	undefined4
+1000b4f8	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUyzhvUyrmzirvhUlyquivUrDIGUhgwzucOlyq@PhotoBase	undefined
+1000b4fc	_IsolationAwarePrivateT_SAbnPgpgk	undefined4
+1000b500	_WinbaseIsolationAwarePrivateT_SpYRNahcpNYYRQ	undefined4
+1000b504	_IsolationAwarePrivateT_SqbjaYRiRY	undefined4
+1000b508	?s_nAssertsInhibited@AssertInhibitor@BasePrivate@@2HA	int
+1000b508	Ordinal_61	int
+1000b508	BasePrivate::AssertInhibitor::s_nAssertsInhibited	int
+1000b510	?g_iNoAssertCount@Base@@3HA	int
+1000b510	Base::g_iNoAssertCount	int
+1000b52c	?g_BaseGlobals@@3VBaseGlobals@@A	BaseGlobals
+1000b52c	g_BaseGlobals	BaseGlobals
+1000b55c	?s_pfn@?1??IsolationAwareDeactivateActCtx@@9@8@4P6GHKK@ZA	undefined4
+1000b560	?m@?1??WinbaseIsolationAwarePrivatetRgCebPnQQeRff_xReaRYQP_QYY@@9@4@4UIsolationAwarePrivate_zHGnoyr_zBqHyr_vAsB@@A	undefined4
+1000b564	?s_pfn@?1??IsolationAwareActivateActCtx@@9@8@4P6GHPAXPAK@ZA	undefined4
+1000b568	?s_pfn@?1??IsolationAwareFindActCtxSectionStringW@@9@20@4P6GHKPBU_GUID@@KPBGPAUtagACTCTX_SECTION_KEYED_DATA@@@ZA	undefined4
+1000b56c	?s_pfn@?1??IsolationAwareCreateActCtxW@@9@4@4P6GPAXPBUtagACTCTXW@@@ZA	undefined4
+1000b570	?s_pfn@?1??IsolationAwareQueryActCtxW@@9@28@4P6GHKPAX0K0KPAK@ZA	undefined4
+1000b66c	___dyn_tls_init_callback	undefined
+1000b680	_HotPatchSpareGlobals	undefined
+1000c000	__imp__GetCurrentProcess@0	pointer
+1000c004	__imp__SetUnhandledExceptionFilter@4	pointer
+1000c008	__imp__UnhandledExceptionFilter@4	pointer
+1000c00c	__imp__IsDebuggerPresent@0	pointer
+1000c010	__imp__InitializeSListHead@4	pointer
+1000c014	__imp__GetSystemTimeAsFileTime@4	pointer
+1000c018	__imp__GetCurrentThreadId@0	pointer
+1000c01c	__imp__GetCurrentProcessId@0	pointer
+1000c020	__imp__CreateEventW@16	pointer
+1000c024	__imp__WaitForSingleObjectEx@12	pointer
+1000c028	__imp__ResetEvent@4	pointer
+1000c02c	__imp__SetEvent@4	pointer
+1000c030	__imp__InitializeCriticalSectionAndSpinCount@8	pointer
+1000c034	__imp__CloseHandle@4	pointer
+1000c038	__imp__LeaveCriticalSection@4	pointer
+1000c03c	__imp__EnterCriticalSection@4	pointer
+1000c040	__imp__QueryPerformanceCounter@4	pointer
+1000c044	__imp__QueryPerformanceFrequency@4	pointer
+1000c048	__imp__FreeLibrary@4	pointer
+1000c04c	__imp__OutputDebugStringA@4	pointer
+1000c050	__imp__GetModuleFileNameW@12	pointer
+1000c054	__imp__LoadLibraryW@4	pointer
+1000c058	__imp__GetProcAddress@8	pointer
+1000c05c	__imp__GetModuleHandleW@4	pointer
+1000c060	__imp__GetModuleHandleA@4	pointer
+1000c064	__imp__SetLastError@4	pointer
+1000c068	__imp__GetVersionExW@4	pointer
+1000c06c	__imp__DeleteCriticalSection@4	pointer
+1000c070	__imp__InitializeCriticalSection@4	pointer
+1000c074	__imp__GetLastError@0	pointer
+1000c078	__imp__GetSystemInfo@4	pointer
+1000c07c	__imp__DisableThreadLibraryCalls@4	pointer
+1000c080	__imp__TerminateProcess@8	pointer
+1000c084	__imp__IsProcessorFeaturePresent@4	pointer
+1000c088	_KERNEL32_NULL_THUNK_DATA	undefined
+1000c08c	__imp___o___std_type_info_destroy_list	pointer
+1000c08c	__imp____std_type_info_destroy_list	pointer
+1000c090	__imp___cexit	pointer
+1000c090	__imp___o__cexit	pointer
+1000c094	__imp___o__configure_narrow_argv	pointer
+1000c094	__imp___configure_narrow_argv	pointer
+1000c098	__imp___crt_atexit	pointer
+1000c098	__imp___o__crt_atexit	pointer
+1000c09c	__imp___o__errno	pointer
+1000c09c	__imp___errno	pointer
+1000c0a0	__imp___o__execute_onexit_table	pointer
+1000c0a0	__imp___execute_onexit_table	pointer
+1000c0a4	__imp___o__initialize_narrow_environment	pointer
+1000c0a4	__imp___initialize_narrow_environment	pointer
+1000c0a8	__imp___initialize_onexit_table	pointer
+1000c0a8	__imp___o__initialize_onexit_table	pointer
+1000c0ac	__imp___o__invalid_parameter_noinfo	pointer
+1000c0ac	__imp___invalid_parameter_noinfo	pointer
+1000c0b0	__imp___msize	pointer
+1000c0b0	__imp___o__msize	pointer
+1000c0b4	__imp__memmove	pointer
+1000c0b8	__imp___register_onexit_function	pointer
+1000c0b8	__imp___o__register_onexit_function	pointer
+1000c0bc	__imp___seh_filter_dll	pointer
+1000c0bc	__imp___o__seh_filter_dll	pointer
+1000c0c0	__imp___set_new_handler	pointer
+1000c0c0	__imp___o__set_new_handler	pointer
+1000c0c4	__imp__calloc	pointer
+1000c0c4	__imp___o_calloc	pointer
+1000c0c8	__imp__ceil	pointer
+1000c0c8	__imp___o_ceil	pointer
+1000c0cc	__imp___o_floor	pointer
+1000c0cc	__imp__floor	pointer
+1000c0d0	__imp___o_free	pointer
+1000c0d0	__imp__free	pointer
+1000c0d4	__imp___o_malloc	pointer
+1000c0d4	__imp__malloc	pointer
+1000c0d8	__imp__realloc	pointer
+1000c0d8	__imp___o_realloc	pointer
+1000c0dc	__imp__terminate	pointer
+1000c0dc	__imp___o_terminate	pointer
+1000c0e0	__imp____current_exception	pointer
+1000c0e4	__imp____current_exception_context	pointer
+1000c0e8	__imp___except_handler4_common	pointer
+1000c0ec	__imp____std_terminate	pointer
+1000c0f0	__imp____CxxFrameHandler3	pointer
+1000c0f4	__imp___CxxThrowException@8	pointer
+1000c0f8	__imp__memcpy	pointer
+1000c0fc	_api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA	undefined
+1000c100	__imp___initterm_e	pointer
+1000c104	__imp___initterm	pointer
+1000c108	_api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA	undefined
+1000c10c	__imp__memset	pointer
+1000c110	_api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA	undefined
+1000c114	__imp__CoTaskMemRealloc@8	pointer
+1000c118	__imp__CoTaskMemFree@4	pointer
+1000c11c	__imp__CoTaskMemAlloc@4	pointer
+1000c120	__imp__CoGetMalloc@8	pointer
+1000c124	_ole32_NULL_THUNK_DATA	undefined
+1000c128	___guard_check_icall_fptr	pointer
+1000c12c	___castguard_check_failure_os_handled_fptr	undefined
+1000c130	__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0	dword
+1000c144	__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0	dword
+1000c158	__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0	dword
+1000c16c	__IMPORT_DESCRIPTOR_KERNEL32	dword
+1000c180	__IMPORT_DESCRIPTOR_ole32	dword
+1000c194	__NULL_IMPORT_DESCRIPTOR	undefined
+1000d060	Rsrc_Version_1_409	VS_VERSION_INFO
+ffdff000	ExceptionList	void *32
+ffdff004	StackBase	void *32
+ffdff008	StackLimit	void *32
+ffdff00c	SubSystemTib	void *32
+ffdff010	FiberData	void *32
+ffdff014	ArbitraryUserPointer	void *32
+ffdff018	Self	void *32
+ffdff01c	EnvironmentPointer	void *32
+ffdff020	ClientId	CLIENT_ID
+ffdff028	ActiveRpcHandle	void *32
+ffdff02c	ThreadLocalStoragePointer	void *32
+ffdff030	ProcessEnvironmentBlock	void *32
+ffdff034	LastErrorValue	dword
+ffdff038	CountOfOwnedCriticalSections	dword
+ffdff03c	CsrClientThread	void *32
+ffdff040	Win32ThreadInfo	void *32
+ffdff044	User32Reserved	dword[26]
+ffdff0ac	UserReserved	dword[5]
+ffdff0c0	WOW32Reserved	void *32
+ffdff0c4	CurrentLocale	dword
+ffdff0c8	FpSoftwareStatusRegister	dword
+ffdff0cc	SystemReserved1	void *32[54]
+ffdff1a4	ExceptionCode	dword
+ffdff1a8	ActivationContextStackPointer	void *32
+ffdff1ac	SpareBytes	uchar[36]
+ffdff1d0	TxFsContext	dword
+ffdff1d4	GdiTebBatch	dword
+ffdff6b4	RealClientId	CLIENT_ID
+ffdff6bc	GdiCachedProcessHandle	void *32
+ffdff6c0	GdiClientPID	dword
+ffdff6c4	GdiCLientTID	dword
+ffdff6c8	GdiThreadLocalInfo	void *32
+ffdff6cc	Win32ClientInfo	void *32[62]
+ffdff7c4	glDispatchTable	void *32[233]
+ffdffb68	glReserved1	void *32[29]
+ffdffbdc	glReserved2	void *32
+ffdffbe0	glSectionInfo	void *32
+ffdffbe4	glSection	void *32
+ffdffbe8	glTable	void *32
+ffdffbec	glCurrentRC	void *32
+ffdffbf0	glContext	void *32
+ffdffbf4	LastStatusValue	dword
+ffdffc00	StaticUnicodeBuffer	wchar16[261]
+ffdffe0c	DeallocationStack	void *32
+ffdffe10	TlsSlots	void *32[64]
+ffdfff10	TlsLinks.Flink	void *32
+ffdfff14	TlsLinks.Blink	void *32
+ffdfff18	Vdm	void *32
+ffdfff1c	ReservedForNtRpc	void *32
+ffdfff20	DbgSsReserved	void *32[2]
+ffdfff28	HardErrorMode	dword
+ffdfff2c	Instrumentation	void *32[9]
+ffdfff50	ActivityId	GUID
+ffdfff60	SubProcessTag	void *32
+ffdfff64	EtwLocalData	void *32
+ffdfff68	EtwTraceData	void *32
+ffdfff6c	WinSockData	void *32
+ffdfff70	GdiBatchCount	dword
+ffdfff74	IdealProcessorValue	dword
+ffdfff78	GuaranteedStackBytes	dword
+ffdfff7c	ReservedForPerf	void *32
+ffdfff80	ReservedForOle	void *32
+ffdfff84	WaitingOnLoaderLock	dword
+ffdfff88	SavedPriorityState	void *32
+ffdfff8c	SoftPatchPtr1	void *32
+ffdfff90	ThreadPoolData	void *32
+ffdfff94	TlsExpansionSlots	void *32
+ffdfff98	MuiGeneration	dword
+ffdfff9c	IsImpersonating	dword
+ffdfffa0	NlsCache	void *32
+ffdfffa4	pShimData	void *32
+ffdfffa8	HeapVirtualAffinity	dword
+ffdfffac	CurrentTransactionHandle	void *32
+ffdfffb0	ActiveFrame	void *32
+ffdfffb4	FlsData	void *32
+ffdfffb8	PreferredLanguages	void *32
+ffdfffbc	UserPrefLanguages	void *32
+ffdfffc0	MergedPrefLanguages	void *32
+ffdfffc4	MuiImpersonation	dword
+ffdfffc8	CrossTebFlags	ushort
+ffdfffca	SameTebFlags	ushort
+ffdfffcc	TxnScopeEnterCallback	void *32
+ffdfffd0	TxnScopeExitCallback	void *32
+ffdfffd4	TxnScopeContext	void *32
+ffdfffd8	LockCount	dword
+ffdfffe0	ResourceRetValue	void *32

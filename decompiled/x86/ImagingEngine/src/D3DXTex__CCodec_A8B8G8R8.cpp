@@ -1,0 +1,218 @@
+// ImagingEngine.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: D3DXTex::CCodec_A8B8G8R8
+#include "../types.h"
+
+// ==========================================================================
+// D3DXTex::CCodec_A8B8G8R8::Encode
+// Address: 1010d390   Size: 1087 bytes
+// Mangled: ?Encode@CCodec_A8B8G8R8@D3DXTex@@UAEXIIPAUD3DXCOLOR@@@Z
+// ==========================================================================
+/* public: virtual void __thiscall D3DXTex::CCodec_A8B8G8R8::Encode(unsigned int,unsigned int,struct
+   D3DXCOLOR *) */
+
+void __thiscall
+D3DXTex::CCodec_A8B8G8R8::Encode(CCodec_A8B8G8R8 *this,uint param_1,uint param_2,D3DXCOLOR *param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  uint uVar7;
+  int iVar8;
+  int iVar9;
+  uint uVar10;
+  int iVar11;
+  undefined2 in_FPUControlWord;
+  float fVar12;
+  float fVar13;
+  float fVar14;
+  float fVar15;
+  float fVar16;
+  float local_34;
+  uint local_30;
+  int local_2c;
+  uint *local_28;
+  uint local_24;
+  float local_20;
+  float local_1c;
+  float local_18;
+  uint local_14;
+  uint local_c;
+  D3DXCOLOR *local_8;
+  
+  if (*(int *)(this->pad_0x28 + 0x2c) != 0) {
+    param_3 = CCodec::Convert((CCodec *)this,param_3);
+  }
+  local_8 = param_3;
+  if (*(int *)&this->field_0x10 != 0) {
+    local_8 = CCodec::EncodeGamma22((CCodec *)this,param_3);
+  }
+  iVar6 = *(int *)&this->field_0x68 + -1;
+  uVar10 = param_1 & 1;
+  local_34 = 0.0;
+  local_18 = 0.0;
+  local_1c = 0.0;
+  local_20 = 0.0;
+  local_28 = (uint *)(*(int *)&this->field_0x60 * param_1 +
+                      *(int *)((int)&this->field_0x60 + 4) * param_2 + uVar10 * iVar6 * 4 +
+                     *(int *)&this->field_0x20);
+  iVar5 = *(int *)(this->pad_0x28 + 0xc);
+  if (uVar10 == 0) {
+    iVar6 = 0;
+  }
+  iVar1 = (uVar10 ^ 1) * 2 + -1;
+  local_30 = CONCAT22(local_30._2_2_,in_FPUControlWord);
+  *(uint *)&this[1].field_0xc = local_30;
+  if (*(int *)(this->pad_0x28 + 0x34) != 0) {
+    CCodec::AddDiffusionError((CCodec *)this,local_8);
+  }
+  local_30 = 0;
+  if (*(int *)&this->field_0x68 != 0) {
+    local_2c = (iVar1 + iVar6) * 0x10;
+    iVar9 = iVar6 << 4;
+    iVar11 = iVar1 * 0x10;
+    iVar6 = (iVar6 - iVar1) * 0x10;
+    do {
+      fVar13 = *(float *)(iVar5 + ((param_2 & 3) + (param_1 & 3) * 8) * 4 + (local_30 & 3) * 4);
+      fVar12 = (local_34 + *(float *)(local_8 + iVar9)) * 255.0;
+      fVar14 = (local_18 + *(float *)(local_8 + iVar9 + 4)) * 255.0;
+      fVar15 = (local_1c + *(float *)(local_8 + iVar9 + 8)) * 255.0;
+      fVar16 = (local_20 + *(float *)(local_8 + iVar9 + 0xc)) * 255.0;
+      uVar10 = (uint)ROUND(fVar12 + fVar13);
+      uVar2 = (uint)ROUND(fVar13 + fVar14);
+      uVar3 = (uint)ROUND(fVar13 + fVar15);
+      iVar4 = (int)ROUND(fVar13 + fVar16);
+      if (*(int *)(this->pad_0x28 + 0x34) != 0) {
+        fVar13 = (fVar12 - (float)(int)uVar10) / 255.0;
+        *(float *)(iVar6 + 0x10 + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.1875 + *(float *)(iVar6 + 0x10 + *(int *)(this->pad_0x28 + 0x34));
+        *(float *)(iVar9 + 0x10 + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.3125 + *(float *)(iVar9 + 0x10 + *(int *)(this->pad_0x28 + 0x34));
+        local_34 = fVar13 * 0.4375;
+        *(float *)(local_2c + 0x10 + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.0625 + *(float *)(local_2c + 0x10 + *(int *)(this->pad_0x28 + 0x34));
+        fVar13 = (fVar14 - (float)(int)uVar2) / 255.0;
+        *(float *)(iVar6 + 0x14 + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.1875 + *(float *)(iVar6 + 0x14 + *(int *)(this->pad_0x28 + 0x34));
+        *(float *)(iVar9 + 0x14 + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.3125 + *(float *)(iVar9 + 0x14 + *(int *)(this->pad_0x28 + 0x34));
+        local_18 = fVar13 * 0.4375;
+        *(float *)(local_2c + 0x14 + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.0625 + *(float *)(local_2c + 0x14 + *(int *)(this->pad_0x28 + 0x34));
+        fVar13 = (fVar15 - (float)(int)uVar3) / 255.0;
+        *(float *)(iVar6 + 0x18 + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.1875 + *(float *)(iVar6 + 0x18 + *(int *)(this->pad_0x28 + 0x34));
+        *(float *)(iVar9 + 0x18 + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.3125 + *(float *)(iVar9 + 0x18 + *(int *)(this->pad_0x28 + 0x34));
+        local_1c = fVar13 * 0.4375;
+        *(float *)(local_2c + 0x18 + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.0625 + *(float *)(local_2c + 0x18 + *(int *)(this->pad_0x28 + 0x34));
+        fVar13 = (fVar16 - (float)iVar4) / 255.0;
+        *(float *)(iVar6 + 0x1c + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.1875 + *(float *)(iVar6 + 0x1c + *(int *)(this->pad_0x28 + 0x34));
+        *(float *)(iVar9 + 0x1c + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.3125 + *(float *)(iVar9 + 0x1c + *(int *)(this->pad_0x28 + 0x34));
+        local_20 = fVar13 * 0.4375;
+        *(float *)(local_2c + 0x1c + *(int *)(this->pad_0x28 + 0x34)) =
+             fVar13 * 0.0625 + *(float *)(local_2c + 0x1c + *(int *)(this->pad_0x28 + 0x34));
+      }
+      uVar7 = 0xff;
+      if ((int)uVar10 < 0xff) {
+        uVar7 = uVar10;
+      }
+      if ((int)uVar7 < 1) {
+        local_14 = 0;
+      }
+      else {
+        local_14 = 0xff;
+        if ((int)uVar10 < 0xff) {
+          local_14 = uVar10;
+        }
+      }
+      uVar10 = 0xff;
+      if ((int)uVar2 < 0xff) {
+        uVar10 = uVar2;
+      }
+      if ((int)uVar10 < 1) {
+        local_c = 0;
+      }
+      else {
+        local_c = 0xff;
+        if ((int)uVar2 < 0xff) {
+          local_c = uVar2;
+        }
+      }
+      uVar10 = 0xff;
+      if ((int)uVar3 < 0xff) {
+        uVar10 = uVar3;
+      }
+      if ((int)uVar10 < 1) {
+        local_24 = 0;
+      }
+      else {
+        local_24 = 0xff;
+        if ((int)uVar3 < 0xff) {
+          local_24 = uVar3;
+        }
+      }
+      iVar8 = 0xff;
+      if (iVar4 < 0xff) {
+        iVar8 = iVar4;
+      }
+      if (iVar8 < 1) {
+        iVar8 = 0;
+      }
+      else {
+        iVar8 = 0xff;
+        if (iVar4 < 0xff) {
+          iVar8 = iVar4;
+        }
+      }
+      iVar9 = iVar9 + iVar11;
+      local_2c = local_2c + iVar11;
+      iVar6 = iVar6 + iVar11;
+      *local_28 = ((iVar8 << 8 | local_24) << 8 | local_c) << 8 | local_14;
+      local_28 = local_28 + iVar1;
+      local_30 = local_30 + 1;
+    } while (local_30 < *(uint *)&this->field_0x68);
+  }
+  return;
+}
+
+// ==========================================================================
+// D3DXTex::CCodec_A8B8G8R8::Decode
+// Address: 101122f0   Size: 206 bytes
+// Mangled: ?Decode@CCodec_A8B8G8R8@D3DXTex@@UAEXIIPAUD3DXCOLOR@@@Z
+// ==========================================================================
+/* public: virtual void __thiscall D3DXTex::CCodec_A8B8G8R8::Decode(unsigned int,unsigned int,struct
+   D3DXCOLOR *) */
+
+void __thiscall
+D3DXTex::CCodec_A8B8G8R8::Decode(CCodec_A8B8G8R8 *this,uint param_1,uint param_2,D3DXCOLOR *param_3)
+
+{
+  byte *pbVar1;
+  byte *pbVar2;
+  
+  pbVar2 = (byte *)(*(int *)&this->field_0x60 * param_1 +
+                    *(int *)((int)&this->field_0x60 + 4) * param_2 + *(int *)&this->field_0x20);
+  pbVar1 = pbVar2 + *(int *)&this->field_0x68 * 4;
+  for (; pbVar2 < pbVar1; pbVar2 = pbVar2 + 4) {
+    *(float *)param_3 = ((float)*pbVar2 + 0.0) * 0.003921569;
+    *(float *)(param_3 + 4) = (float)pbVar2[1] * 0.003921569;
+    *(float *)(param_3 + 8) = (float)pbVar2[2] * 0.003921569;
+    *(float *)(param_3 + 0xc) = (float)pbVar2[3] * 0.003921569;
+    param_3 = param_3 + 0x10;
+  }
+  if (*(int *)&this->field_0x18 != 0) {
+    CCodec::ColorKey((CCodec *)this,param_3 + *(int *)&this->field_0x68 * -0x10);
+  }
+  if (*(int *)&this->field_0x10 != 0) {
+    CCodec::DecodeGamma22((CCodec *)this,param_3 + *(int *)&this->field_0x68 * -0x10);
+  }
+  return;
+}
+

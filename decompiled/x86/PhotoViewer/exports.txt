@@ -1,0 +1,7 @@
+1000b830	DllCanUnloadNow
+1000b810	DllGetClassObject
+1000b8e0	DllRegisterServer
+1000b850	DllUnregisterServer
+1000b910	ImageView_COMServerW
+1000b8f0	ImageView_FullscreenW
+1007a3b0	entry

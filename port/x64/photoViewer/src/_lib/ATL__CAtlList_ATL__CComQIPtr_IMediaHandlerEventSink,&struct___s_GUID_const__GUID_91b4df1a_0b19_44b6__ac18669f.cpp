@@ -1,0 +1,100 @@
+// PhotoViewer.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _lib/ATL__CAtlList<ATL__CComQIPtr<IMediaHandlerEventSink,&struct___s_GUID_const__GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a>,ATL__CComQIPtrElementTraits<IMediaHandlerEventSink,&struct___s_GUID_const__GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a>_>
+#include "../../types.h"
+
+// ==========================================================================
+// ATL__CAtlList__ATL_CComQIPtr_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a_ATL_CComQIPtrElementTraits_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a__Find
+// Address: 18003f9b0   Size: 106 bytes
+// Mangled: ?Find@?$CAtlList@V?$CComQIPtr@VIMediaHandlerEventSink@@$1?_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a@@3U__s_GUID@@B@ATL@@V?$CComQIPtrElementTraits@VIMediaHandlerEventSink@@$1?_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a@@3U__s_GUID@@B@2@@ATL@@QEBAPEAU__POSITION@@PEAVIMediaHandlerEventSink@@PEAU3@@Z
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: struct __POSITION * __ptr64 __cdecl ATL__CAtlList<class ATL__CComQIPtr<class
+   IMediaHandlerEventSink,&struct __s_GUID const _GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a>,class
+   ATL__CComQIPtrElementTraits__class_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a >::Find(class IMediaHandlerEventSink * __ptr64,struct
+   __POSITION * __ptr64)const __ptr64 */
+
+__POSITION * __thiscall
+ATL__CAtlList__ATL_CComQIPtr_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a_ATL_CComQIPtrElementTraits_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a__Find(CAtlList__ATL_CComQIPtr_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a_ATL_CComQIPtrElementTraits_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a
+       *self,IMediaHandlerEventSink *param_1,__POSITION *param_2)
+
+{
+  IMediaHandlerEventSink *pIVar1;
+  __POSITION *p_Var2;
+  IMediaHandlerEventSink *local_res18 [2];
+  
+  p_Var2 = *(__POSITION **)self->pad_0x0;
+  while( true ) {
+    if (p_Var2 == (__POSITION *)0x0) {
+      return (__POSITION *)0x0;
+    }
+    local_res18[0] = param_1;
+    if (param_1 != (IMediaHandlerEventSink *)0x0) {
+      (**(code **)(*(longlong *)param_1 + 8))(param_1);
+    }
+    pIVar1 = *(IMediaHandlerEventSink **)(p_Var2 + 0x10);
+    CComPtrBase__IProgressDialog__dtor_CComPtrBase__IProgressDialog
+              ((CComPtrBase__IProgressDialog *)local_res18);
+    if (pIVar1 == param_1) break;
+    p_Var2 = *(__POSITION **)p_Var2;
+  }
+  return p_Var2;
+}
+
+// ==========================================================================
+// ATL__CAtlList__ATL_CComQIPtr_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a_ATL_CComQIPtrElementTraits_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a__NewNode
+// Address: 180040d60   Size: 207 bytes
+// Mangled: ?NewNode@?$CAtlList@V?$CComQIPtr@VIMediaHandlerEventSink@@$1?_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a@@3U__s_GUID@@B@ATL@@V?$CComQIPtrElementTraits@VIMediaHandlerEventSink@@$1?_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a@@3U__s_GUID@@B@2@@ATL@@AEAAPEAVCNode@12@PEAVIMediaHandlerEventSink@@PEAV312@1@Z
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* private: class ATL__CAtlList<class ATL__CComQIPtr<class IMediaHandlerEventSink,&struct __s_GUID
+   const _GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a>,class ATL__CComQIPtrElementTraits__class_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a
+   >::CNode * __ptr64 __cdecl ATL__CAtlList__class_ATL_CComQIPtr_class_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a_class_ATL_CComQIPtrElementTraits_class_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a::NewNode(class IMediaHandlerEventSink *
+   __ptr64,class ATL__CAtlList__class_ATL_CComQIPtr_class_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a_class_ATL_CComQIPtrElementTraits_class_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a::CNode * __ptr64,class ATL__CAtlList__class_ATL_CComQIPtr_class_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a_class_ATL_CComQIPtrElementTraits_class_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a::CNode * __ptr64) __ptr64 */
+
+CNode * __thiscall
+ATL__CAtlList__ATL_CComQIPtr_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a_ATL_CComQIPtrElementTraits_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a__NewNode(CAtlList__ATL_CComQIPtr_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a_ATL_CComQIPtrElementTraits_IMediaHandlerEventSink_struct_s_GUID_const_GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a
+          *self,IMediaHandlerEventSink *param_1,CNode *param_2,CNode *param_3)
+
+{
+  undefined8 uVar1;
+  code *pcVar2;
+  CAtlPlex *pCVar3;
+  CNode *pCVar4;
+  uint uVar5;
+  ulonglong uVar6;
+  
+  if (self->field_0x20 == 0) {
+    pCVar3 = CAtlPlex__Create((CAtlPlex **)&self->field_0x18,(ulonglong)*(uint *)&self->field_0x28,
+                              0x18);
+    if (pCVar3 == (CAtlPlex *)0x0) {
+      ATL__BaseAtlThrow(-0x7ff8fff2);
+      pcVar2 = (code *)swi(3);
+      pCVar4 = (CNode *)(((code *)pcVar2))();
+      return pCVar4;
+    }
+    uVar5 = *(int *)&self->field_0x28 - 1;
+    uVar6 = (ulonglong)uVar5;
+    pCVar3 = pCVar3 + (uVar6 * 3 + 1) * 8;
+    while (-1 < (int)uVar5) {
+      *(undefined8 *)pCVar3 = self->field_0x20;
+      self->field_0x20 = pCVar3;
+      pCVar3 = pCVar3 + -0x18;
+      uVar5 = (int)uVar6 - 1;
+      uVar6 = (ulonglong)uVar5;
+    }
+  }
+  pCVar4 = (CNode *)self->field_0x20;
+  uVar1 = *(undefined8 *)pCVar4;
+  *(IMediaHandlerEventSink **)(pCVar4 + 0x10) = param_1;
+  if (param_1 != (IMediaHandlerEventSink *)0x0) {
+    (**(code **)(*(longlong *)param_1 + 8))(param_1);
+  }
+  self->field_0x20 = uVar1;
+  *(CNode **)(pCVar4 + 8) = param_2;
+  *(undefined8 *)pCVar4 = 0;
+  self->field_0x10 = self->field_0x10 + 1;
+  return pCVar4;
+}
+

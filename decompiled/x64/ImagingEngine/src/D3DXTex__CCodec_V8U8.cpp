@@ -1,0 +1,163 @@
+// ImagingEngine.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: D3DXTex::CCodec_V8U8
+#include "../types.h"
+
+// ==========================================================================
+// D3DXTex::CCodec_V8U8::Decode
+// Address: 1800bb910   Size: 219 bytes
+// Mangled: ?Decode@CCodec_V8U8@D3DXTex@@UEAAXIIPEAUD3DXCOLOR@@@Z
+// ==========================================================================
+/* public: virtual void __cdecl D3DXTex::CCodec_V8U8::Decode(unsigned int,unsigned int,struct
+   D3DXCOLOR * __ptr64) __ptr64 */
+
+void __thiscall
+D3DXTex::CCodec_V8U8::Decode(CCodec_V8U8 *this,uint param_1,uint param_2,D3DXCOLOR *param_3)
+
+{
+  char *pcVar1;
+  undefined1 auVar2 [14];
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  char cVar6;
+  char *pcVar7;
+  
+  pcVar7 = (char *)((ulonglong)(param_1 * *(int *)&this->field_0x80) +
+                    (ulonglong)(param_2 * *(int *)((longlong)&this->field_0x80 + 4)) +
+                   this->field_0x28);
+  pcVar1 = pcVar7 + (ulonglong)*(uint *)&this->field_0x88 * 2;
+  for (; pcVar7 < pcVar1; pcVar7 = pcVar7 + 2) {
+    cVar6 = (*pcVar7 == -0x80) + *pcVar7;
+    auVar5._9_7_ = 0;
+    auVar5._0_9_ = SUB169(ZEXT816(0),7);
+    auVar4._10_6_ = 0;
+    auVar4._0_10_ = SUB1610(auVar5 << 0x38,6);
+    auVar3._11_5_ = 0;
+    auVar3._0_11_ = SUB1611(auVar4 << 0x30,5);
+    auVar2._2_12_ = SUB1612(auVar3 << 0x28,4);
+    auVar2[1] = pcVar7[1];
+    auVar2[0] = pcVar7[1];
+    *(undefined4 *)(param_3 + 8) = 0x3f800000;
+    *(undefined4 *)(param_3 + 0xc) = 0x3f800000;
+    *(float *)param_3 = (float)((int)CONCAT11(cVar6,cVar6) >> 8) * 0.007874016;
+    *(float *)(param_3 + 4) = (float)((int)auVar2._0_2_ >> 8) * 0.007874016;
+    param_3 = param_3 + 0x10;
+  }
+  if (*(int *)&this->field_0x1c != 0) {
+    CCodec::ColorKey((CCodec *)this,param_3 + (ulonglong)*(uint *)&this->field_0x88 * -0x10);
+  }
+  if (*(int *)((longlong)&((CCodec *)this)->field_0x10 + 4) != 0) {
+    CCodec::DecodeGamma22
+              ((CCodec *)this,param_3 + (ulonglong)*(uint *)&((CCodec *)this)->field_0x88 * -0x10);
+  }
+  return;
+}
+
+// ==========================================================================
+// D3DXTex::CCodec_V8U8::Encode
+// Address: 1800c29b0   Size: 685 bytes
+// Mangled: ?Encode@CCodec_V8U8@D3DXTex@@UEAAXIIPEAUD3DXCOLOR@@@Z
+// ==========================================================================
+/* public: virtual void __cdecl D3DXTex::CCodec_V8U8::Encode(unsigned int,unsigned int,struct
+   D3DXCOLOR * __ptr64) __ptr64 */
+
+void __thiscall
+D3DXTex::CCodec_V8U8::Encode(CCodec_V8U8 *this,uint param_1,uint param_2,D3DXCOLOR *param_3)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  uint uVar3;
+  ushort uVar4;
+  int iVar5;
+  ulonglong uVar6;
+  uint uVar7;
+  ulonglong uVar8;
+  ulonglong uVar9;
+  int iVar10;
+  uint uVar11;
+  int iVar12;
+  ushort *puVar13;
+  float fVar14;
+  float fVar15;
+  float fVar16;
+  float fVar17;
+  float fVar18;
+  
+  if (*(int *)&this->field_0x68 != 0) {
+    param_3 = CCodec::Convert((CCodec *)this,param_3);
+  }
+  if (*(int *)&this->field_0x14 != 0) {
+    param_3 = CCodec::EncodeGamma22((CCodec *)this,param_3);
+  }
+  uVar7 = *(int *)&this->field_0x88 - 1;
+  fVar16 = 0.0;
+  fVar17 = 0.0;
+  puVar13 = (ushort *)
+            ((ulonglong)(param_1 * *(int *)&this->field_0x80) +
+             (ulonglong)(param_1 & 1) * (ulonglong)uVar7 * 2 +
+             (ulonglong)(param_2 * *(int *)((longlong)&this->field_0x80 + 4)) + this->field_0x28);
+  lVar1 = this->field_0x40;
+  uVar7 = -(uint)((param_1 & 1) != 0) & uVar7;
+  uVar3 = (param_1 & 1 ^ 1) * 2;
+  if (this->field_0x78 != 0) {
+    CCodec::AddDiffusionError((CCodec *)this,param_3);
+  }
+  uVar11 = 0;
+  if (*(int *)&this->field_0x88 != 0) {
+    do {
+      lVar2 = this->field_0x78;
+      fVar18 = *(float *)(lVar1 + ((ulonglong)((param_1 & 3) << 3) + (ulonglong)(param_2 & 3)) * 4 +
+                         (ulonglong)(uVar11 & 3) * 4);
+      fVar14 = (fVar16 + *(float *)(param_3 + (ulonglong)uVar7 * 0x10)) * 127.0;
+      fVar15 = (fVar17 + *(float *)(param_3 + (ulonglong)uVar7 * 0x10 + 4)) * 127.0;
+      iVar12 = (int)(fVar18 + fVar14);
+      iVar10 = (int)(fVar18 + fVar15);
+      if (lVar2 != 0) {
+        uVar8 = (ulonglong)(uVar7 + 1);
+        uVar9 = (ulonglong)((uVar7 - (uVar3 - 1)) + 1);
+        fVar17 = (fVar14 - (float)iVar12) / 127.0;
+        *(float *)(lVar2 + uVar9 * 0x10) = fVar17 * 0.1875 + *(float *)(lVar2 + uVar9 * 0x10);
+        uVar6 = (ulonglong)(uVar3 + uVar7);
+        *(float *)(this->field_0x78 + uVar8 * 0x10) =
+             fVar17 * 0.3125 + *(float *)(this->field_0x78 + uVar8 * 0x10);
+        fVar16 = fVar17 * 0.4375;
+        *(float *)(this->field_0x78 + uVar6 * 0x10) =
+             fVar17 * 0.0625 + *(float *)(this->field_0x78 + uVar6 * 0x10);
+        fVar18 = (fVar15 - (float)iVar10) / 127.0;
+        *(float *)(this->field_0x78 + 4 + uVar9 * 0x10) =
+             fVar18 * 0.1875 + *(float *)(this->field_0x78 + 4 + uVar9 * 0x10);
+        *(float *)(this->field_0x78 + 4 + uVar8 * 0x10) =
+             fVar18 * 0.3125 + *(float *)(this->field_0x78 + 4 + uVar8 * 0x10);
+        fVar17 = fVar18 * 0.4375;
+        *(float *)(this->field_0x78 + 4 + uVar6 * 0x10) =
+             fVar18 * 0.0625 + *(float *)(this->field_0x78 + 4 + uVar6 * 0x10);
+      }
+      if (iVar12 < 0x7f) {
+        iVar5 = -0x7f;
+        if (-0x7f < iVar12) {
+          iVar5 = iVar12;
+        }
+        uVar4 = (ushort)iVar5;
+      }
+      else {
+        uVar4 = 0x7f;
+      }
+      if ((iVar10 < 0x7f) && (iVar10 < -0x7e)) {
+        iVar12 = -0x7f;
+      }
+      else {
+        iVar12 = 0x7f;
+        if (iVar10 < 0x7f) {
+          iVar12 = iVar10;
+        }
+      }
+      uVar7 = uVar7 + (uVar3 - 1);
+      uVar11 = uVar11 + 1;
+      *puVar13 = uVar4 & 0xff | (short)iVar12 << 8;
+      puVar13 = puVar13 + ((ulonglong)uVar3 - 1);
+    } while (uVar11 < *(uint *)&this->field_0x88);
+  }
+  return;
+}
+

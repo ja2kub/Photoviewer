@@ -1,0 +1,15 @@
+// PhotoViewer.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _eh_unwind_funclets/GhidraQ_PhotoMediaHandlerCanvas__SetIconForeColor::::l1
+#include "../../types.h"
+
+// ==========================================================================
+// GhidraQ_PhotoMediaHandlerCanvas__SetIconForeColor_dtor$0
+// Address: 18008825a   Size: 12 bytes
+// ==========================================================================
+void Gh_PhotoMediaHandlerCanvas_SetIconForeColor_l1_dtor_0(undefined8 param_1,longlong param_2)
+
+{
+  GdipUtil__SmartLockBits__dtor_SmartLockBits((SmartLockBits *)(param_2 + 0x38));
+  return;
+}
+

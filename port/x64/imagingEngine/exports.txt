@@ -1,0 +1,3 @@
+180002e90	DllCanUnloadNow
+180002ec0	DllGetClassObject
+180001700	entry

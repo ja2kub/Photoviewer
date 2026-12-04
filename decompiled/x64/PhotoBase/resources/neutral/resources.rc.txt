@@ -1,0 +1,13 @@
+// Resources decoded from PhotoBase.dll
+
+VS_VERSION_INFO VERSIONINFO
+BEGIN
+    VALUE "CompanyName", "Microsoft Corporation"
+    VALUE "FileDescription", "Photo Base Library"
+    VALUE "FileVersion", "10.0.26100.1882 (WinBuild.160101.0800)"
+    VALUE "InternalName", "PhotoBase"
+    VALUE "LegalCopyright", "© Microsoft Corporation. All rights reserved."
+    VALUE "OriginalFilename", "PhotoBase.dll"
+    VALUE "ProductName", "Microsoft® Windows® Operating System"
+    VALUE "ProductVersion", "10.0.26100.1882"
+END

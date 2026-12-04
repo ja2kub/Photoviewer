@@ -1,0 +1,18 @@
+// PhotoBase.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _eh_unwind_funclets/``eh_vector_destructor_iterator''::::l1
+#include "../../types.h"
+
+// ==========================================================================
+// ``eh_vector_destructor_iterator''::__l1::fin$0
+// Address: 180007ac8   Size: 43 bytes
+// ==========================================================================
+void ``eh_vector_destructor_iterator''::__l1::fin_0(undefined8 param_1,longlong param_2)
+
+{
+  if (*(char *)(param_2 + 0x20) == '\0') {
+    __ArrayUnwind(*(void **)(param_2 + 0x60),*(__uint64 *)(param_2 + 0x68),
+                  *(__uint64 *)(param_2 + 0x70),*(_func_void_void_ptr **)(param_2 + 0x78));
+  }
+  return;
+}
+

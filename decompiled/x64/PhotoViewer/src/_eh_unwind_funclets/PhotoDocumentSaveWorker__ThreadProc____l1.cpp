@@ -1,0 +1,31 @@
+// PhotoViewer.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _eh_unwind_funclets/`PhotoDocumentSaveWorker::ThreadProc'::::l1
+#include "../../types.h"
+
+// ==========================================================================
+// `PhotoDocumentSaveWorker::ThreadProc'::__l1::dtor$0
+// Address: 180088720   Size: 12 bytes
+// ==========================================================================
+void `PhotoDocumentSaveWorker::ThreadProc'::__l1::dtor_0(undefined8 param_1,longlong param_2)
+
+{
+  SmartCoInit::~SmartCoInit((SmartCoInit *)(param_2 + 0x48));
+  return;
+}
+
+// ==========================================================================
+// `PhotoDocumentSaveWorker::ThreadProc'::__l1::catch$2
+// Address: 180088732   Size: 88 bytes
+// ==========================================================================
+undefined8 `PhotoDocumentSaveWorker::ThreadProc'::__l1::catch_2(undefined8 param_1,longlong param_2)
+
+{
+  long lVar1;
+  
+  Base::Exception::operator_long((Exception *)(param_2 + 0x20));
+  lVar1 = Base::Exception::operator_long((Exception *)(param_2 + 0x20));
+  *(long *)(*(longlong *)(param_2 + 0x40) + 0x98) = lVar1;
+  Base::Exception::~Exception((Exception *)(param_2 + 0x20));
+  return 0;
+}
+

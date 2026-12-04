@@ -1,0 +1,11 @@
+build_*/
+*.o
+*.obj
+*.dll
+*.lib
+*.exp
+*.pdb
+*.rsp
+*.def
+__pycache__/
+_single/

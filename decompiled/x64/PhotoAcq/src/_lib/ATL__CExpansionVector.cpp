@@ -1,0 +1,142 @@
+// PhotoAcq.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _lib/ATL::CExpansionVector
+#include "../../types.h"
+
+// ==========================================================================
+// ATL::CExpansionVector::~CExpansionVector
+// Address: 1800031b4   Size: 27 bytes
+// Mangled: ??1CExpansionVector@ATL@@QEAA@XZ
+// ==========================================================================
+/* public: __cdecl ATL::CExpansionVector::~CExpansionVector(void) __ptr64 */
+
+void __thiscall ATL::CExpansionVector::~CExpansionVector(CExpansionVector *this)
+
+{
+  ClearReplacements(this);
+  CSimpleMap<unsigned_short*___ptr64,unsigned_short*___ptr64,ATL::CExpansionVectorEqualHelper>::
+  RemoveAll((CSimpleMap<unsigned_short*___ptr64,unsigned_short*___ptr64,ATL::CExpansionVectorEqualHelper>
+             *)this);
+  return;
+}
+
+// ==========================================================================
+// ATL::CExpansionVector::Add
+// Address: 1800033c4   Size: 382 bytes
+// Mangled: ?Add@CExpansionVector@ATL@@QEAAHPEBG0@Z
+// ==========================================================================
+/* public: int __cdecl ATL::CExpansionVector::Add(unsigned short const * __ptr64,unsigned short
+   const * __ptr64) __ptr64 */
+
+int __thiscall ATL::CExpansionVector::Add(CExpansionVector *this,ushort *param_1,ushort *param_2)
+
+{
+  undefined1 auVar1 [16];
+  undefined1 auVar2 [16];
+  ulonglong _DstSize;
+  int iVar3;
+  errno_t eVar4;
+  longlong lVar5;
+  __uint64 _Var6;
+  ushort *_Dst;
+  ushort *_Dst_00;
+  uint local_res20;
+  ushort *local_68;
+  ushort *local_60;
+  ushort *local_58;
+  ulonglong local_50;
+  ulonglong local_48;
+  
+  if ((param_1 == (ushort *)0x0) || (param_2 == (ushort *)0x0)) {
+    return 0;
+  }
+  local_res20 = 0;
+  lVar5 = -1;
+  do {
+    lVar5 = lVar5 + 1;
+  } while (param_1[lVar5] != 0);
+  local_48 = lVar5 * 2 + 2;
+  local_68 = (ushort *)0x0;
+  auVar1._8_8_ = 0;
+  auVar1._0_8_ = local_48;
+  _Var6 = SUB168(ZEXT816(2) * auVar1,0);
+  if (SUB168(ZEXT816(2) * auVar1,8) != 0) {
+    _Var6 = 0xffffffffffffffff;
+  }
+  _Dst = BasePrivate::New(_Var6,true);
+  local_68 = _Dst;
+  local_58 = _Dst;
+  iVar3 = ocslen(param_2);
+  _DstSize = (longlong)(iVar3 + 1) * 2;
+  local_60 = (ushort *)0x0;
+  auVar2._8_8_ = 0;
+  auVar2._0_8_ = _DstSize;
+  _Var6 = SUB168(ZEXT816(2) * auVar2,0);
+  if (SUB168(ZEXT816(2) * auVar2,8) != 0) {
+    _Var6 = 0xffffffffffffffff;
+  }
+  local_50 = _DstSize;
+  _Dst_00 = BasePrivate::New(_Var6,true);
+  local_60 = _Dst_00;
+  if ((_Dst != (ushort *)0x0) && (_Dst_00 != (ushort *)0x0)) {
+    eVar4 = memcpy_s(_Dst,local_48,param_1,local_48);
+    AtlCrtErrorCheck(eVar4);
+    eVar4 = memcpy_s(_Dst_00,_DstSize,param_2,_DstSize);
+    AtlCrtErrorCheck(eVar4);
+    iVar3 = CSimpleMap<unsigned_short*___ptr64,unsigned_short*___ptr64,ATL::CExpansionVectorEqualHelper>
+            ::Add((CSimpleMap<unsigned_short*___ptr64,unsigned_short*___ptr64,ATL::CExpansionVectorEqualHelper>
+                   *)this,&local_68,&local_60);
+    if (iVar3 != 0) {
+      _Dst = (ushort *)0x0;
+      _Dst_00 = (ushort *)0x0;
+      goto LAB_180003549;
+    }
+  }
+  local_res20 = 0x8007000e;
+LAB_180003549:
+  BasePrivate::Delete(_Dst_00);
+  BasePrivate::Delete(_Dst);
+  return ~local_res20 >> 0x1f;
+}
+
+// ==========================================================================
+// ATL::CExpansionVector::ClearReplacements
+// Address: 180003ef8   Size: 130 bytes
+// Mangled: ?ClearReplacements@CExpansionVector@ATL@@QEAAJXZ
+// ==========================================================================
+/* public: long __cdecl ATL::CExpansionVector::ClearReplacements(void) __ptr64 */
+
+long __thiscall ATL::CExpansionVector::ClearReplacements(CExpansionVector *this)
+
+{
+  int iVar1;
+  ushort **ppuVar2;
+  ulonglong in_RDX;
+  uint uVar3;
+  longlong lVar4;
+  
+  iVar1 = *(int *)&this->field_0x10;
+  uVar3 = 0;
+  if (0 < iVar1) {
+    lVar4 = 0;
+    do {
+      if (((int)uVar3 < 0) || (iVar1 <= (int)uVar3)) {
+                    /* WARNING: Subroutine does not return */
+        _AtlRaiseException(0xc000008c,(ulong)in_RDX);
+      }
+      BasePrivate::Delete(*(void **)(lVar4 + *(longlong *)this->pad_0x0));
+      in_RDX = (ulonglong)uVar3;
+      ppuVar2 = CSimpleMap<unsigned_short*___ptr64,unsigned_short*___ptr64,ATL::CExpansionVectorEqualHelper>
+                ::GetValueAt((CSimpleMap<unsigned_short*___ptr64,unsigned_short*___ptr64,ATL::CExpansionVectorEqualHelper>
+                              *)this,uVar3);
+      BasePrivate::Delete(*ppuVar2);
+      iVar1 = *(int *)&this->field_0x10;
+      uVar3 = uVar3 + 1;
+      lVar4 = lVar4 + 8;
+    } while ((int)uVar3 < iVar1);
+  }
+  CSimpleMap<unsigned_short*___ptr64,unsigned_short*___ptr64,ATL::CExpansionVectorEqualHelper>::
+  RemoveAll((CSimpleMap<unsigned_short*___ptr64,unsigned_short*___ptr64,ATL::CExpansionVectorEqualHelper>
+             *)this);
+  return 0;
+}
+

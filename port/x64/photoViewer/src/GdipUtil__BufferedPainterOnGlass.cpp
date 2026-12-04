@@ -1,0 +1,286 @@
+// PhotoViewer.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: GdipUtil__BufferedPainterOnGlass
+#include "../types.h"
+
+// ==========================================================================
+// GdipUtil__BufferedPainterOnGlass__Clear
+// Address: 180005ff0   Size: 213 bytes
+// Mangled: ?Clear@BufferedPainterOnGlass@GdipUtil@@QEAAXXZ
+// ==========================================================================
+/* public: void __cdecl GdipUtil__BufferedPainterOnGlass__Clear(void) __ptr64 */
+
+void __thiscall GdipUtil__BufferedPainterOnGlass__Clear(BufferedPainterOnGlass *self)
+
+{
+  Bitmap *pBmp = (Bitmap *)self->field_0x38;
+  if (pBmp != (Bitmap *)0x0) {
+    struct { int x, y, w, h; } rc = {
+      0, 0,
+      *(int *)&self->field_0x18 - *(int *)&self->field_0x10,
+      *(int *)((longlong)&self->field_0x18 + 4) - *(int *)((longlong)&self->field_0x10 + 4)
+    };
+    struct {
+      uint Width;
+      uint Height;
+      int Stride;
+      int PixelFormat;
+      void *Scan0;
+      ulonglong Reserved;
+    } bd;
+    memset(&bd, 0, sizeof(bd));
+    Status SVar1 = Gdiplus__Bitmap__LockBits(pBmp, (Rect *)&rc, 2, 0xe200b, (BitmapData *)&bd);
+    if (SVar1 == 0) {
+      for (int y = 0; y < rc.h; ++y) {
+        undefined4 *row = (undefined4 *)((char *)bd.Scan0 + (longlong)bd.Stride * y);
+        for (int x = 0; x < rc.w; ++x) {
+          row[x] = 0;
+        }
+      }
+      GdipBitmapUnlockBits(*(undefined8 *)((char *)pBmp + 8), &bd);
+    }
+  }
+  return;
+}
+
+// ==========================================================================
+// GdipUtil__BufferedPainterOnGlass__BufferedPainterOnGlass
+// Address: 180008c68   Size: 645 bytes
+// Mangled: ??0BufferedPainterOnGlass@GdipUtil@@QEAA@PEAUHDC__@@AEBUtagRECT@@@Z
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+/* public: __cdecl GdipUtil__BufferedPainterOnGlass__BufferedPainterOnGlass(struct HDC__ *
+   __ptr64,struct tagRECT const & __ptr64) __ptr64 */
+
+BufferedPainterOnGlass * __thiscall
+GdipUtil__BufferedPainterOnGlass__BufferedPainterOnGlass
+          (BufferedPainterOnGlass *self,HDC__ *param_1,tagRECT *param_2)
+
+{
+  undefined8 uVar1;
+  undefined8 uVar2;
+  bool bVar3;
+  uint uVar4;
+  uint uVar5;
+  undefined4 uVar6;
+  uint *puVar7;
+  Image *this_00;
+  Graphics *pGVar8;
+  longlong lVar9;
+  Graphics *this_01;
+  uint uVar10;
+  uint uVar11;
+  uint uVar12;
+  int iVar13;
+  uint uVar14;
+  Image *pIVar15;
+  undefined8 local_res8;
+  undefined8 local_res10;
+  
+  self->field_0x8 = param_1;
+  *(undefined ***)self->pad_0x0 = &GdipUtil__BufferedPainterBase___vftable_;
+  uVar1 = *(undefined8 *)param_2;
+  uVar2 = *(undefined8 *)&param_2->right;
+  *(undefined4 *)&self->field_0x20 = 0;
+  self->field_0x10 = uVar1;
+  self->field_0x18 = uVar2;
+  self->field_0x28 = 0;
+  *(undefined1 *)&self->field_0x30 = 0;
+  if ((*(int *)&self->field_0x18 <= *(int *)&self->field_0x10) ||
+     (bVar3 = false,
+     *(int *)((longlong)&self->field_0x18 + 4) <= *(int *)((longlong)&self->field_0x10 + 4))) {
+    bVar3 = true;
+    *(undefined4 *)&self->field_0x20 = 2;
+  }
+  self->field_0x38 = 0;
+  *(undefined4 *)&self->field_0x40 = 0xffffffff;
+  *(undefined ***)self->pad_0x0 =
+       &GdipUtil__WmPaintBufferedPainter__GdipUtil_BufferedPainterOnGlass___vftable_;
+  if (bVar3) {
+    return self;
+  }
+  uVar14 = *(int *)((longlong)&self->field_0x18 + 4) - *(int *)((longlong)&self->field_0x10 + 4);
+  uVar11 = 0xffffffff;
+  uVar12 = *(int *)&self->field_0x18 - *(int *)&self->field_0x10;
+  if (0 < _g_theBitmapCache) {
+    param_1 = (HDC__ *)&DAT_180097890;
+    uVar10 = 0x80097890;
+    puVar7 = &DAT_180097890;
+    for (uVar11 = 0; uVar11 < 10; uVar11 = uVar11 + 1) {
+      if (uVar12 <= *puVar7) {
+        if ((int)uVar11 < 0) goto LAB_180008d77;
+        lVar9 = (longlong)(int)uVar11;
+        if ((&DAT_1800ae450)[lVar9 * 0x10] == '\0') {
+          uVar12 = (&DAT_180097890)[lVar9];
+          (&DAT_1800ae450)[lVar9 * 0x10] = 1;
+          this_00 = *(Image **)(&DAT_1800ae448 + (ulonglong)uVar11 * 0x10);
+          pIVar15 = this_00;
+          if (this_00 == (Image *)0x0) goto LAB_180008d7a;
+          uVar10 = 0x80097890;
+          uVar4 = Gdiplus__Image__GetWidth(this_00);
+          uVar5 = Gdiplus__Image__GetHeight(this_00);
+          if ((uVar4 < uVar12) || (uVar5 < uVar14)) goto LAB_180008d7a;
+          iVar13 = 0;
+          goto LAB_180008e3b;
+        }
+        break;
+      }
+      puVar7 = puVar7 + 1;
+    }
+    uVar11 = 0xffffffff;
+  }
+LAB_180008d77:
+  uVar10 = (uint)param_1;
+  pIVar15 = (Image *)0x0;
+LAB_180008d7a:
+  this_00 = (Image *)GdipAlloc(0x18);
+  if (this_00 == (Image *)0x0) {
+    iVar13 = 3;
+  }
+  else {
+    local_res8 = 0;
+    *(undefined ***)this_00->pad_0x0 = &Gdiplus__Bitmap___vftable_;
+    uVar10 = uVar14;
+    uVar6 = GdipCreateBitmapFromScan0(uVar12,uVar14,0,0xe200b,(void *)0,&local_res8);
+    *(undefined4 *)&this_00->field_0x10 = uVar6;
+    this_00->field_0x8 = local_res8;
+    iVar13 = *(int *)&this_00->field_0x10;
+    *(undefined4 *)&this_00->field_0x10 = 0;
+    if (iVar13 == 0) {
+      if (-1 < (int)uVar11) {
+        if (pIVar15 != (Image *)0x0) {
+          (*(code *)**(undefined8 **)pIVar15->pad_0x0)(pIVar15, 1);
+        }
+        *(Image **)(&DAT_1800ae448 + (longlong)(int)uVar11 * 0x10) = this_00;
+      }
+      goto LAB_180008e3b;
+    }
+    (*(code *)**(undefined8 **)this_00->pad_0x0)(this_00, 1);
+  }
+  uVar11 = 0xffffffff;
+  this_00 = (Image *)0x0;
+LAB_180008e3b:
+  *(uint *)&self->field_0x40 = uVar11;
+  self->field_0x38 = this_00;
+  *(int *)&self->field_0x20 = iVar13;
+  if (iVar13 == 0) {
+    pGVar8 = (Graphics *)GdipAlloc(0x10);
+    if (pGVar8 == (Graphics *)0x0) {
+      pGVar8 = (Graphics *)0x0;
+    }
+    else {
+      local_res10 = 0;
+      if (this_00 != (Image *)0x0) {
+        uVar10 = (uint)&local_res10;
+        uVar6 = GdipGetImageGraphicsContext(this_00->field_0x8, &local_res10);
+        *(undefined4 *)&pGVar8->field_0x8 = uVar6;
+      }
+      *(undefined8 *)pGVar8->pad_0x0 = local_res10;
+    }
+    this_01 = (Graphics *)self->field_0x28;
+    if (this_01 != pGVar8) {
+      if (this_01 != (Graphics *)0x0) {
+        Gdiplus__Graphics___scalar_deleting_destructor_(this_01,uVar10);
+      }
+      self->field_0x28 = pGVar8;
+      this_01 = pGVar8;
+    }
+    if (this_01 == (Graphics *)0x0) {
+      *(undefined4 *)&self->field_0x20 = 3;
+    }
+    else {
+      iVar13 = *(int *)&this_01->field_0x8;
+      *(undefined4 *)&this_01->field_0x8 = 0;
+      *(int *)&self->field_0x20 = iVar13;
+      if (iVar13 == 0) {
+        GdipUtil__BufferedPainterBase__TranslateGraphics((BufferedPainterBase *)self);
+      }
+    }
+  }
+  return self;
+}
+
+// ==========================================================================
+// GdipUtil__BufferedPainterOnGlass__dtor_BufferedPainterOnGlass
+// Address: 180025b68   Size: 152 bytes
+// Mangled: ??1BufferedPainterOnGlass@GdipUtil@@QEAA@XZ
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: __cdecl GdipUtil__BufferedPainterOnGlass__dtor_BufferedPainterOnGlass(void) __ptr64 */
+
+void __thiscall
+GdipUtil__BufferedPainterOnGlass__dtor_BufferedPainterOnGlass(BufferedPainterOnGlass *self)
+
+{
+  undefined8 *this_00;
+  undefined8 *puVar1;
+  BitmapCache *this_01;
+  
+  *(undefined ***)self->pad_0x0 =
+       &GdipUtil__WmPaintBufferedPainter__GdipUtil_BufferedPainterOnGlass___vftable_;
+  if (*(char *)&self->field_0x30 == '\0') {
+    GdipUtil__BufferedPainterOnGlass__RenderToScreen(self);
+  }
+  this_00 = &self->field_0x28;
+  puVar1 = (undefined8 *)*this_00;
+  if (puVar1 != (undefined8 *)0x0) {
+    GdipDeleteGraphics(*puVar1);
+    GdipFree(puVar1);
+    *this_00 = 0;
+  }
+  this_01 = (BitmapCache *)self->field_0x38;
+  if (this_01 != (BitmapCache *)0x0) {
+    if (*(int *)&self->field_0x40 < 0) {
+      (*(code *)**(undefined8 **)this_01)(this_01,1);
+    }
+    else {
+      GdipUtilPrivate__BitmapCache__ReleaseCacheBitmap(this_01,*(int *)&self->field_0x40);
+    }
+    self->field_0x38 = 0;
+  }
+  Base__Ptr__Gdiplus_Graphics__Release((Ptr__Gdiplus_Graphics *)this_00);
+  return;
+}
+
+// ==========================================================================
+// GdipUtil__BufferedPainterOnGlass__RenderToScreen
+// Address: 180028a10   Size: 161 bytes
+// Mangled: ?RenderToScreen@BufferedPainterOnGlass@GdipUtil@@UEAAXXZ
+// ==========================================================================
+/* public: virtual void __cdecl GdipUtil__BufferedPainterOnGlass__RenderToScreen(void) __ptr64 */
+
+void __thiscall GdipUtil__BufferedPainterOnGlass__RenderToScreen(BufferedPainterOnGlass *self)
+
+{
+  bool bVar1;
+  HBITMAP__ *pHVar2;
+  HBITMAP__ *ho;
+  HBITMAP__ *local_res8;
+  
+  if (*(int *)&self->field_0x20 == 0) {
+    pHVar2 = GdipUtilPrivate__BitmapCache__CreateDib
+                       ((BitmapCache *)self,(HDC__ *)self->field_0x8,
+                        *(int *)&self->field_0x18 - *(int *)&self->field_0x10,
+                        *(int *)((longlong)&self->field_0x18 + 4) -
+                        *(int *)((longlong)&self->field_0x10 + 4));
+    ho = (HBITMAP__ *)0x0;
+    if (pHVar2 != (HBITMAP__ *)0x0) {
+      local_res8 = pHVar2;
+      bVar1 = GdipUtilPrivate__FillDib((Bitmap *)self->field_0x38,pHVar2);
+      if (bVar1) {
+        GdipUtilPrivate__DrawDib((HDC__ *)self->field_0x8,pHVar2,(tagRECT *)&self->field_0x10);
+      }
+      GdiUtil__AutoGDIObject__HBITMAP_ptr64_0_GdiUtil_DeleteObjectReleaser__Release
+                ((AutoGDIObject__HBITMAP_ptr64_0_GdiUtil_DeleteObjectReleaser *)&local_res8);
+      ho = local_res8;
+    }
+    *(undefined1 *)&self->field_0x30 = 1;
+    if (ho != (HBITMAP__ *)0x0) {
+      DeleteObject(ho);
+    }
+  }
+  return;
+}
+

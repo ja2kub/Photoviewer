@@ -1,0 +1,529 @@
+// Resources decoded from PhotoAcq.dll.mui
+
+// lang 0x415
+1146 MENU
+BEGIN
+    POPUP ""
+    BEGIN
+        MENUITEM "&Zaznacz wszystko", 1149, flags=0x0
+        MENUITEM "&Wyczyść wszystko", 1150, flags=0x0
+        MENUITEM SEPARATOR
+        MENUITEM "&Rozwiń wszystko", 1175, flags=0x0
+        MENUITEM "Zwiń wszystk&o", 1176, flags=0x80
+    END
+END
+
+// lang 0x415
+1147 MENU
+BEGIN
+    POPUP ""
+    BEGIN
+        MENUITEM "&Wybierz element", 1151, flags=0x0
+        MENUITEM "Wyczyść &element", 1152, flags=0x80
+    END
+END
+
+// lang 0x415
+1148 MENU
+BEGIN
+    POPUP ""
+    BEGIN
+        MENUITEM "&Zwiń", 1154, flags=0x0
+        MENUITEM "&Rozwiń", 1155, flags=0x0
+        MENUITEM "Zmień &nazwę grupy", 1156, flags=0x0
+        MENUITEM "Dod&aj oznakowania", 1170, flags=0x0
+        MENUITEM "Wy&bierz grupę", 1157, flags=0x0
+        MENUITEM "&Wyczyść grupę", 1158, flags=0x80
+    END
+END
+
+// lang 0x415
+995 DIALOGEX 0, 0, 307, 237
+STYLE 0x80c808c0
+CAPTION "Skanery i aparaty fotograficzne"
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "Jeśli urządzenia nie ma na liście, upewnij się, że urządzenie jest podłączone do komputera i włączone, a następnie wybierz przycisk Odśwież.", -1, "STATIC", 0x50020000, 7, 7, 292, 16
+    CONTROL "", 1078, "SysListView32", 0x5081010c, 7, 28, 292, 137
+    CONTROL "&Odśwież", 1108, "BUTTON", 0x50010000, 7, 172, 50, 14
+    CONTROL "&Dodaj urządzenie...", 999, "BUTTON", 0x50010000, 61, 172, 91, 14
+    CONTROL "&Profile skanowania", 998, "BUTTON", 0x50010000, 156, 172, 83, 14
+    CONTROL "&Właściwości", 997, "BUTTON", 0x50010001, 242, 172, 57, 14
+    CONTROL "&Zamknij", 2, "BUTTON", 0x50010000, 250, 216, 50, 14
+END
+
+// lang 0x415
+1045 DIALOGEX 0, 0, 259, 281
+STYLE 0x84c800c0
+CAPTION "Ustawienia importowania"
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "U&stawienia dla: ", 1102, "BUTTON", 0x54000007, 7, 9, 245, 175
+    CONTROL "", 1095, "COMBOBOX", 0x50210003, 69, 7, 147, 90
+    CONTROL "&Użyj lokalizacji niestandardowej i ustawień nazw", 1096, "BUTTON", 0x50010003, 16, 26, 196, 10
+    CONTROL "&Importuj do:", 1097, "STATIC", 0x50020000, 17, 44, 52, 8
+    CONTROL "", 1047, "ComboBoxEx32", 0x50210003, 69, 42, 121, 96
+    CONTROL "Pr&zeglądaj...", 1048, "BUTTON", 0x50010000, 193, 41, 50, 14
+    CONTROL "&Nazwa folderu:", 1098, "STATIC", 0x50020000, 16, 63, 52, 8
+    CONTROL "nazwa folderu", 1105, "ComboBoxEx32", 0x50210003, 69, 61, 174, 96
+    CONTROL "N&azwa pliku:", 1099, "STATIC", 0x50020000, 16, 82, 52, 8
+    CONTROL "nazwa pliku", 1106, "ComboBoxEx32", 0x50210003, 69, 80, 174, 96
+    CONTROL "Przykład:", 1110, "STATIC", 0x50028000, 16, 99, 52, 8
+    CONTROL "Statyczne", 1109, "STATIC", 0x50028000, 69, 99, 174, 8
+    CONTROL "Inne opcje:", 1101, "STATIC", 0x50020000, 16, 114, 218, 8
+    CONTROL "&Otwórz Eksploratora plików po zaimportowaniu", 1051, "BUTTON", 0x50012403, 24, 125, 218, 10
+    CONTROL "", 1052, "BUTTON", 0x50012403, 24, 137, 218, 10
+    CONTROL "O&bróć obrazy przy importowaniu", 1055, "BUTTON", 0x50012403, 24, 149, 218, 10
+    CONTROL "Zaimportuj wideo &jako wiele plików (opcja niedostępna w przypadku wideo w formacie HD)", 1056, "BUTTON", 0x50012403, 24, 161, 218, 25
+    CONTROL "<a>Zmień domyślne opcje autoodtwarzania</a>", 1094, "SysLink", 0x50030002, 7, 192, 243, 9
+    CONTROL "Przyw&róć domyślne", 1107, "BUTTON", 0x50010000, 7, 206, 80, 14
+    CONTROL "&Dodatki", 1089, "BUTTON", 0x50030000, 73, 206, 50, 14
+    CONTROL "OK", 1, "BUTTON", 0x50010001, 148, 261, 50, 14
+    CONTROL "Anuluj", 2, "BUTTON", 0x50010000, 202, 261, 50, 14
+END
+
+// lang 0x415
+1046 DIALOGEX 0, 0, 264, 300
+STYLE 0x84c800c0
+CAPTION "Ustawienia importowania"
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "U&stawienia dla: ", 1102, "BUTTON", 0x54000007, 7, 9, 249, 194
+    CONTROL "", 1095, "COMBOBOX", 0x50210003, 69, 7, 147, 90
+    CONTROL "&Użyj lokalizacji niestandardowej i ustawień nazw", 1096, "BUTTON", 0x50010003, 16, 26, 196, 10
+    CONTROL "&Importuj obrazy do:", 1097, "STATIC", 0x50020000, 10, 44, 62, 8
+    CONTROL "", 1047, "ComboBoxEx32", 0x50210003, 73, 42, 121, 96
+    CONTROL "&Przeglądaj...", 1048, "BUTTON", 0x50010000, 196, 41, 50, 14
+    CONTROL "Importu&j wideo do:", 1104, "STATIC", 0x50020000, 10, 63, 62, 8
+    CONTROL "", 1049, "ComboBoxEx32", 0x50210003, 73, 61, 121, 96
+    CONTROL "Prz&eglądaj...", 1050, "BUTTON", 0x50010000, 196, 60, 50, 14
+    CONTROL "&Nazwa folderu:", 1098, "STATIC", 0x50020000, 10, 82, 62, 8
+    CONTROL "nazwa folderu", 1105, "ComboBoxEx32", 0x50210003, 73, 80, 174, 96
+    CONTROL "N&azwa pliku:", 1099, "STATIC", 0x50020000, 10, 101, 62, 8
+    CONTROL "nazwa pliku", 1106, "ComboBoxEx32", 0x50210003, 73, 99, 174, 96
+    CONTROL "Przykład:", 1110, "STATIC", 0x50028000, 10, 118, 62, 8
+    CONTROL "Statyczne", 1109, "STATIC", 0x50028000, 73, 118, 174, 8
+    CONTROL "Inne opcje:", 1101, "STATIC", 0x50020000, 16, 133, 218, 8
+    CONTROL "&Otwórz Eksploratora plików po zaimportowaniu", 1051, "BUTTON", 0x50012403, 24, 144, 218, 10
+    CONTROL "", 1052, "BUTTON", 0x50012403, 24, 156, 218, 10
+    CONTROL "O&bróć obrazy przy importowaniu", 1055, "BUTTON", 0x50012403, 24, 168, 218, 10
+    CONTROL "Zaimportuj &wideo jako wiele plików (opcja niedostępna w przypadku wideo w formacie HD)", 1056, "BUTTON", 0x50012403, 24, 180, 218, 25
+    CONTROL "<a>Zmień domyślne opcje autoodtwarzania</a>", 1094, "SysLink", 0x50030002, 7, 211, 243, 9
+    CONTROL "Przyw&róć domyślne", 1107, "BUTTON", 0x50010000, 7, 225, 80, 14
+    CONTROL "&Dodatki", 1089, "BUTTON", 0x50030000, 73, 225, 50, 14
+    CONTROL "OK", 1, "BUTTON", 0x50010001, 148, 280, 50, 14
+    CONTROL "Anuluj", 2, "BUTTON", 0x50010000, 202, 280, 50, 14
+END
+
+// lang 0x415
+1062 DIALOGEX 0, 0, 231, 94
+STYLE 0x80ca08c0
+EXSTYLE 0x00010000
+CAPTION "<Tytuł>"
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "", 1111, "SysLink", 0x48010000, 7, 76, 146, 9
+    CONTROL "Anuluj", 1072, "BUTTON", 0x50010001, 174, 73, 50, 14
+END
+
+// lang 0x415
+1063 DIALOGEX 0, 0, 230, 66
+STYLE 0x40080c40
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "", 1001, "STATIC", 0x50000a0e, 7, 7, 60, 52
+    CONTROL "<Caption>", 1074, "STATIC", 0x5002408b, 76, 13, 147, 8
+    CONTROL "", 1000, "msctls_progress32", 0x50800000, 76, 25, 147, 9
+    CONTROL "<Caption>", 1002, "STATIC", 0x5002408b, 76, 37, 147, 8
+    CONTROL "<Caption>", 1070, "BUTTON", 0x50010003, 76, 49, 147, 10
+END
+
+// lang 0x415
+1064 DIALOGEX 0, 0, 230, 66
+STYLE 0x40080c40
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "", 1001, "STATIC", 0x50000a0e, 7, 7, 60, 52
+    CONTROL "<Caption>", 1074, "STATIC", 0x5002400c, 76, 13, 147, 8
+    CONTROL "", 1075, "COMBOBOX", 0x50210042, 76, 25, 147, 72
+END
+
+// lang 0x415
+1065 DIALOGEX 0, 0, 230, 92
+STYLE 0x80c808c0
+CAPTION "Importuj obrazy i wideo"
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "", 1001, "STATIC", 0x50000a0e, 7, 7, 60, 52
+    CONTROL "<Podpis>", 1074, "STATIC", 0x5002400c, 76, 13, 147, 8
+    CONTROL "", 1075, "COMBOBOX", 0x50210042, 76, 25, 147, 72
+    CONTROL "OK", 1, "BUTTON", 0x50010001, 119, 72, 50, 14
+    CONTROL "Anuluj", 2, "BUTTON", 0x50010000, 173, 72, 50, 14
+END
+
+// lang 0x415
+1071 DIALOGEX 0, 0, 335, 214
+STYLE 0x80c808c0
+CAPTION "Importowanie obrazów i wideo"
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "Jeśli urządzenia nie ma na liście, upewnij się, że urządzenie jest podłączone do komputera i włączone, a następnie wybierz przycisk Odśwież.", -1, "STATIC", 0x50020000, 7, 7, 292, 16
+    CONTROL "", 1078, "SysListView32", 0x5081010c, 7, 28, 320, 130
+    CONTROL "&Odśwież", 1108, "BUTTON", 0x50010000, 7, 165, 50, 14
+    CONTROL "&Importuj", 1, "BUTTON", 0x50010001, 224, 193, 50, 14
+    CONTROL "Anuluj", 2, "BUTTON", 0x50010000, 278, 193, 50, 14
+END
+
+// lang 0x415
+1105 DIALOGEX 0, 0, 291, 99
+STYLE 0x80c800c0
+CAPTION "Importowanie obrazów i wideo"
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "", 1083, "STATIC", 0x50000a07, 7, 7, 38, 31
+    CONTROL "{Error Message -- Don't Localize}", 1084, "STATIC", 0x50020080, 49, 7, 236, 8
+    CONTROL "Co chcesz zrobić?", 1085, "STATIC", 0x50020000, 49, 15, 236, 8
+    CONTROL "&Spróbuj ponownie", 1080, "BUTTON", 0x50010009, 57, 30, 220, 10
+    CONTROL "&Pomiń ten plik", 1081, "BUTTON", 0x50000009, 57, 42, 220, 10
+    CONTROL "Pomiń &wszystkie pliki z błędami", 1082, "BUTTON", 0x50000009, 57, 54, 220, 10
+    CONTROL "&Kontynuuj", 1, "BUTTON", 0x50030001, 180, 78, 50, 14
+    CONTROL "Anuluj", 2, "BUTTON", 0x50010000, 234, 78, 50, 14
+    CONTROL "", 996, "STATIC", 0x40000010, 7, 72, 277, 1
+END
+
+// lang 0x415
+1107 DIALOGEX 0, 0, 256, 166
+STYLE 0x80c800c8
+CAPTION "Importowanie wtyczek"
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "Do&stępne wtyczki:", -1, "STATIC", 0x50020000, 7, 7, 185, 8
+    CONTROL "", 1087, "SysListView32", 0x5081c90d, 7, 17, 242, 93
+    CONTROL "Przenieś w &górę", 1090, "BUTTON", 0x50010000, 7, 117, 58, 14
+    CONTROL "Przenieś w &dół", 1091, "BUTTON", 0x50010000, 68, 117, 58, 14
+    CONTROL "&Ustawienia...", 1088, "BUTTON", 0x50010000, 129, 117, 58, 14
+    CONTROL "OK", 1, "BUTTON", 0x50030001, 145, 145, 50, 14
+    CONTROL "Anuluj", 2, "BUTTON", 0x50010000, 199, 145, 50, 14
+END
+
+// lang 0x415
+1112 DIALOGEX 0, 0, 257, 237
+STYLE 0x44000040
+EXSTYLE 0x00010000
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "U&stawienia dla: ", 1102, "BUTTON", 0x54000007, 7, 9, 245, 175
+    CONTROL "", 1095, "COMBOBOX", 0x50210003, 69, 7, 147, 90
+    CONTROL "&Użyj lokalizacji niestandardowej i ustawień nazw", 1096, "BUTTON", 0x50010003, 16, 26, 196, 10
+    CONTROL "&Importuj do:", 1097, "STATIC", 0x50020000, 17, 44, 52, 8
+    CONTROL "", 1047, "ComboBoxEx32", 0x50210003, 69, 42, 121, 96
+    CONTROL "&Przeglądaj...", 1048, "BUTTON", 0x50010000, 193, 41, 50, 14
+    CONTROL "&Nazwa folderu:", 1098, "STATIC", 0x50020000, 16, 63, 52, 8
+    CONTROL "nazwa folderu", 1105, "ComboBoxEx32", 0x50210003, 69, 61, 174, 96
+    CONTROL "N&azwa pliku:", 1099, "STATIC", 0x50020000, 16, 82, 52, 8
+    CONTROL "nazwa pliku", 1106, "ComboBoxEx32", 0x50210003, 69, 80, 174, 96
+    CONTROL "Przykład:", 1110, "STATIC", 0x50028000, 16, 99, 52, 8
+    CONTROL "Statyczne", 1109, "STATIC", 0x50024000, 69, 99, 174, 8
+    CONTROL "Inne opcje:", 1101, "STATIC", 0x50020000, 16, 114, 218, 8
+    CONTROL "&Otwórz Eksploratora plików po zaimportowaniu plików", 1051, "BUTTON", 0x50012403, 24, 125, 218, 10
+    CONTROL "", 1052, "BUTTON", 0x50012403, 24, 137, 218, 10
+    CONTROL "O&bróć zdjęcia podczas importowania", 1055, "BUTTON", 0x50012403, 24, 149, 218, 10
+    CONTROL "Zaimportuj &wideo jako wiele plików (opcja niedostępna w przypadku wideo w formacie HD)", 1056, "BUTTON", 0x50012403, 24, 161, 218, 25
+    CONTROL "<a>Zmień domyślne opcje autoodtwarzania</a>", 1094, "SysLink", 0x50030002, 7, 192, 243, 9
+    CONTROL "Przyw&róć domyślne", 1107, "BUTTON", 0x50010000, 7, 206, 80, 14
+    CONTROL "&Dodatki", 1089, "BUTTON", 0x50030000, 73, 206, 50, 14
+END
+
+// lang 0x415
+1113 DIALOGEX 0, 0, 261, 256
+STYLE 0x44000040
+EXSTYLE 0x00010000
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+    CONTROL "U&stawienia dla: ", 1102, "BUTTON", 0x54000007, 7, 9, 245, 194
+    CONTROL "", 1095, "COMBOBOX", 0x50210003, 69, 7, 147, 90
+    CONTROL "&Użyj lokalizacji niestandardowej i ustawień nazw", 1096, "BUTTON", 0x50010003, 16, 26, 196, 10
+    CONTROL "&Importuj obrazy do:", 1097, "STATIC", 0x50020000, 11, 44, 66, 8
+    CONTROL "", 1047, "ComboBoxEx32", 0x50210003, 73, 42, 121, 96
+    CONTROL "&Przeglądaj...", 1048, "BUTTON", 0x50010000, 196, 41, 50, 14
+    CONTROL "Importu&j wideo do:", 1104, "STATIC", 0x50020000, 11, 63, 66, 8
+    CONTROL "", 1049, "ComboBoxEx32", 0x50210003, 73, 61, 121, 96
+    CONTROL "Prz&eglądaj...", 1050, "BUTTON", 0x50010000, 196, 60, 50, 14
+    CONTROL "&Nazwa folderu:", 1098, "STATIC", 0x50020000, 10, 81, 58, 8
+    CONTROL "nazwa folderu", 1105, "ComboBoxEx32", 0x50210003, 73, 80, 174, 96
+    CONTROL "N&azwa pliku:", 1099, "STATIC", 0x50020000, 10, 82, 52, 8
+    CONTROL "nazwa pliku", 1106, "ComboBoxEx32", 0x50210003, 69, 80, 174, 96
+    CONTROL "Przykład:", 1110, "STATIC", 0x50028000, 10, 118, 52, 8
+    CONTROL "Statyczne", 1109, "STATIC", 0x50024000, 69, 99, 174, 8
+    CONTROL "Inne opcje:", 1101, "STATIC", 0x50020000, 10, 133, 218, 8
+    CONTROL "&Otwórz Eksploratora plików po zaimportowaniu plików", 1051, "BUTTON", 0x50012403, 24, 144, 218, 10
+    CONTROL "", 1052, "BUTTON", 0x50012403, 24, 156, 218, 10
+    CONTROL "O&bróć zdjęcia podczas importowania", 1055, "BUTTON", 0x50012403, 24, 168, 218, 10
+    CONTROL "Zaimportuj &wideo jako wiele plików (opcja niedostępna w przypadku wideo w formacie HD)", 1056, "BUTTON", 0x50012403, 24, 180, 218, 25
+    CONTROL "<a>Zmień domyślne opcje autoodtwarzania</a>", 1094, "SysLink", 0x50030002, 7, 211, 243, 9
+    CONTROL "Przyw&róć domyślne", 1107, "BUTTON", 0x50010000, 7, 225, 80, 14
+    CONTROL "&Dodatki", 1089, "BUTTON", 0x50030000, 73, 2225, 50, 14
+END
+
+// lang 0x415
+1115 DIALOGEX 0, 0, 340, 119
+STYLE 0x80ca0840
+CAPTION "<Title>"
+FONT 9, "Segoe UI", 400, 0, 0x0
+BEGIN
+END
+
+STRINGTABLE // block 7, lang 0x415
+BEGIN
+    102, "Importowanie elementu %1!u! z %2!u!"
+    103, "Poniższa wtyczka spowodowała awarię i zostanie wyłączona:\n\n%s"
+    105, "&Znakuj te obrazy (opcjonalne):"
+    106, "Importuj obrazy i wideo"
+    109, "Właściwości tego elementu są niedostępne."
+    110, "Lokalizowanie obrazów i wideo"
+    111, "Wymazywanie elementu %1!u! z %2!u!"
+END
+
+STRINGTABLE // block 8, lang 0x415
+BEGIN
+    113, "Wymazywanie obrazów i wideo"
+    114, "Nie znaleziono żadnych nowych obrazów ani wideo na tym urządzeniu"
+    115, "Podczas wymazywania obrazów i wideo wystąpił następujący błąd:\n%s"
+    116, "Co najmniej jeden plik został skopiowany do komputera. Czy chcesz usunąć skopiowane pliki?"
+    117, "Czy na pewno chcesz anulować importowanie?"
+    119, "Nie można usunąć co najmniej jednego z zaimportowanych elementów. Ostatni błąd:\n%s"
+    120, "Urządzenie:\n\n%s\n\njest już używane przez „%s”.\n\nJeśli jest już otwarte inne okno Importowanie obrazów i wideo, zamknij je i spróbuj ponownie."
+    121, "Urządzenie:\n\n%s\n\njest już używane."
+    122, "Wymaż obrazy i wideo z urządzenia po skopiowaniu ich do komputera."
+    123, "Nie można uruchomić importowania obrazów z powodu następującego błędu:\n%s"
+    125, "Cyfrowe kamery wideo"
+    126, "Ta wtyczka nie ma żadnych opcji konfiguracji"
+    127, "Wystąpił błąd podczas wyświetlania ustawień konfiguracji."
+END
+
+STRINGTABLE // block 9, lang 0x415
+BEGIN
+    128, "Importowanie wtyczek"
+    129, "Wybierz lokalizację, w której mają być przechowywane obrazy i wideo:"
+    130, "Podczas wymazywania pliku %s wystąpił następujący błąd:\n%s"
+    131, "Aby umożliwić wprowadzenie tych zmian, zamknij importowanie obrazów i wideo, a następnie uruchom je ponownie."
+    132, "Nie można połączyć się z urządzeniem z powodu następującego błędu:\n\n%s"
+    133, "Wprowadzono nieprawidłowe polecenie."
+END
+
+STRINGTABLE // block 19, lang 0x415
+BEGIN
+    300, "Podczas importowania wystąpił następujący błąd:\n%s"
+    301, "Dokładny błąd jest nieznany. Zanotuj kod tego błędu, ponieważ może się przydać przy poszukiwaniu dodatkowej pomocy w rozwiązaniu tego problemu: %X.\n"
+END
+
+STRINGTABLE // block 20, lang 0x415
+BEGIN
+    304, "Podczas wyszukiwania obrazów i wideo do importowania wystąpił następujący błąd:\n%s"
+    305, "Podczas importowania pliku %s wystąpił następujący błąd:\n%s"
+END
+
+STRINGTABLE // block 26, lang 0x415
+BEGIN
+    400, "Importuj obrazy i wideo"
+    401, "System Windows"
+END
+
+STRINGTABLE // block 44, lang 0x415
+BEGIN
+    700, "Data zaimportowania + Nazwa"
+    701, "Data wykonania + Nazwa"
+    702, "Zakres dat wykonania + Nazwa"
+    703, "Nazwa + Data zaimportowania"
+END
+
+STRINGTABLE // block 45, lang 0x415
+BEGIN
+    704, "Nazwa + Data wykonania"
+    705, "Nazwa + Zakres dat wykonania"
+    706, "Nazwa"
+    707, "Pobrane albumy\\Nazwa właściciela\\Nazwa albumu"
+    708, "Pobrane albumy\\Nazwa albumu"
+    709, "(Brak)"
+    710, "Nazwa"
+    711, "Oryginalna nazwa pliku"
+    712, "Oryginalna nazwa pliku (z zachowaniem folderów)"
+    713, "Nazwa albumu"
+    714, "Nazwa + Data wykonania"
+    715, "Data wykonania + Nazwa"
+    716, "Nazwa + Data/Godzina wykonania"
+    717, "Data/Godzina wykonania + Nazwa"
+END
+
+STRINGTABLE // block 51, lang 0x415
+BEGIN
+    800, "{DATE_ACQUIRED} Himalaje"
+    801, "{DATE_TAKEN_2} Himalaje"
+    802, "{DATE_TAKEN_1} - {DATE_TAKEN_2} Himalaje"
+    803, "Himalaje {DATE_ACQUIRED}"
+    804, "Himalaje {DATE_TAKEN_2}"
+    805, "Himalaje {DATE_TAKEN_1} - {DATE_TAKEN_2}"
+    806, "Himalaje"
+    807, "Downloaded Albums\\Owner\\Asia"
+    808, "Downloaded Albums\\Asia"
+    809, "Himalaje 001.JPG"
+    810, "DSC_1234.JPG"
+    811, "Folder\\DSC_1234.JPG"
+    812, "Azja 001.JPG"
+    813, "Himalaje {DATE_TAKEN_1} 11.35.33.JPG"
+    814, "{DATE_TAKEN_1} 11.35.33 Himalaje.JPG"
+    815, "Himalaje {DATE_TAKEN_1} 001.JPG"
+END
+
+STRINGTABLE // block 52, lang 0x415
+BEGIN
+    816, "{DATE_TAKEN_1} Himalaje 001.JPG"
+END
+
+STRINGTABLE // block 65, lang 0x415
+BEGIN
+    1036, "Aparaty fotograficzne i urządzenia przenośne"
+    1037, "Dyski CD i DVD"
+    1038, "Skanery"
+    1039, "Kamery wideo"
+END
+
+STRINGTABLE // block 66, lang 0x415
+BEGIN
+    1040, "Pobieranie albumu"
+END
+
+STRINGTABLE // block 71, lang 0x415
+BEGIN
+    1120, "&Dalej"
+    1121, "I&mportuj"
+    1122, "<a>Więcej opcji</a>"
+    1133, "Element %u"
+    1134, "%1!s! %2!s!"
+END
+
+STRINGTABLE // block 72, lang 0x415
+BEGIN
+    1143, "Zaznacz wszystkie elementy w tej grupie"
+    1144, "Rozwiń grupę"
+    1145, "Zwiń grupę"
+END
+
+STRINGTABLE // block 73, lang 0x415
+BEGIN
+    1163, "Wyszukiwanie obrazów i wideo..."
+    1164, "Liczba znalezionych nowych obrazów i wideo: %d"
+    1165, "Wybierz grupy, które chcesz zaimportować"
+    1166, "Importowanie obrazów i wideo..."
+    1167, "Wyświetl wszystkie elementy: %d"
+END
+
+STRINGTABLE // block 74, lang 0x415
+BEGIN
+    1168, "Dodaj oz&nakowania"
+    1169, "Wprowadź nazwę"
+    1172, "Ten znak nie jest dozwolony w nazwie oznakowania"
+    1173, "Wyczyść wszystkie elementy w tej grupie"
+    1177, "Dodaj oznakowania, aby ułatwić znajdowanie obrazów i wideo. Przykład: tata; surfing; plaża"
+    1178, "%1!s! do %2!s!"
+    1179, "%1!s!, %2!s! do %3!s!"
+    1180, "%1!s!, %2!s!"
+    1181, "Informacje o dacie i godzinie są niedostępne"
+    1182, "Anuluj"
+    1183, "&Wstecz"
+END
+
+STRINGTABLE // block 75, lang 0x415
+BEGIN
+    1184, "Znaleziono %d nowe zdjęcie lub wideo"
+    1185, "Liczba znalezionych zdjęć lub wideo: %d"
+    1186, "Obrazy i wideo są grupowane według daty i godziny. Każda grupa jest zapisywana w innym folderze."
+    1189, "Zaimportuj teraz &wszystkie nowe elementy"
+    1190, "&Przeglądaj, organizuj i grupuj elementy, które mają zostać zaimportowane"
+    1194, "Wybierz grupę"
+    1195, "Folder nie istnieje. Wybierz inną lokalizację."
+    1196, "Nie można importować do tego folderu. Wybierz inną lokalizację."
+    1197, "Nie można importować plików wideo na dysk sieciowy. Wybierz inną lokalizację."
+    1198, "Wyświetl 1 element"
+END
+
+STRINGTABLE // block 76, lang 0x415
+BEGIN
+    1200, "Przesuń suwak, aby zmienić czas między grupami."
+    1201, "1 godzina między grupami"
+    1203, "Godzin między grupami: %.1f"
+    1204, "1 dzień między grupami"
+    1205, "Dni między grupami: %u"
+    1206, "Wszystkie elementy w jednej grupie"
+    1207, "Elementy: 1"
+    1208, "Elementy: %u"
+    1209, "Grupy: 1"
+    1210, "Grupy: %u"
+    1211, "%1!s! wybranych w %2!s!"
+    1212, "Dopas&uj grupy:"
+    1213, "Ten element został już zaimportowany."
+    1214, "Ten element zawiera załącznik."
+    1215, "Ten element zawiera załączniki."
+END
+
+STRINGTABLE // block 77, lang 0x415
+BEGIN
+    1220, "&Po zakończeniu importowania usuń pliki z urządzenia"
+    1221, "&Po zakończeniu importowania usuń pliki z zapisywanych dysków CD i DVD"
+    1222, "Ustawienia dla"
+END
+
+STRINGTABLE // block 80, lang 0x415
+BEGIN
+    1270, "&Wymaż po zaimportowaniu"
+    1271, "Liczba znalezionych obrazów i wideo: %d"
+END
+
+STRINGTABLE // block 82, lang 0x415
+BEGIN
+    1301, "Skanery i aparaty fotograficzne"
+    1302, "Inne urządzenia"
+    1303, "Nieznane urządzenie"
+    1304, "Importowane obrazy i wideo"
+    1305, "Importuj obrazy i wideo"
+    1306, "Obrazy i pliki wideo poprzednio zsynchronizowane z tym urządzeniem nie zostały zaimportowane. Można skopiować je ręcznie za pomocą Eksploratora plików."
+    1307, "Wyszukiwanie w"
+    1308, "Wybierz lokalizację, w której zostaną zapisane obrazy:"
+    1309, "Wybierz lokalizację, w której zostanie zapisane wideo:"
+END
+
+STRINGTABLE // block 88, lang 0x415
+BEGIN
+    1402, "Godzin między grupami: %u"
+END
+
+STRINGTABLE // block 90, lang 0x415
+BEGIN
+    1439, "Zwiń wszystki&e"
+END
+
+STRINGTABLE // block 91, lang 0x415
+BEGIN
+    1440, "&Rozwiń wszystkie"
+    1441, "&Zaznacz wszystko"
+END
+
+MESSAGETABLE
+BEGIN
+    0x30000001, "Uruchom\r\n"
+    0x30000002, "Zatrzymaj\r\n"
+    0x50000004, "Informacje\r\n"
+    0x90000001, "Microsoft-Windows-PhotoAcq\r\n"
+END
+
+VS_VERSION_INFO VERSIONINFO
+BEGIN
+    VALUE "CompanyName", "Microsoft Corporation"
+    VALUE "FileDescription", "Pozyskiwanie fotografii"
+    VALUE "FileVersion", "10.0.26100.1 (WinBuild.160101.0800)"
+    VALUE "InternalName", "PhotoAcq"
+    VALUE "LegalCopyright", "© Microsoft Corporation. Wszelkie prawa zastrzeżone."
+    VALUE "OriginalFilename", "PhotoAcq.dll.mui"
+    VALUE "ProductName", "System operacyjny Microsoft® Windows®"
+    VALUE "ProductVersion", "10.0.26100.1"
+END

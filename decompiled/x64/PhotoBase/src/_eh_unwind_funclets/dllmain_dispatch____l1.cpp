@@ -1,0 +1,17 @@
+// PhotoBase.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _eh_unwind_funclets/`dllmain_dispatch'::::l1
+#include "../../types.h"
+
+// ==========================================================================
+// `dllmain_dispatch'::__l1::filt$0
+// Address: 180007a8c   Size: 53 bytes
+// ==========================================================================
+void `dllmain_dispatch'::__l1::filt_0(undefined8 *param_1,longlong param_2)
+
+{
+  __scrt_dllmain_exception_filter
+            (*(undefined8 *)(param_2 + 0x60),*(int *)(param_2 + 0x68),
+             *(undefined8 *)(param_2 + 0x70),dllmain_crt_dispatch,*(undefined4 *)*param_1,param_1);
+  return;
+}
+

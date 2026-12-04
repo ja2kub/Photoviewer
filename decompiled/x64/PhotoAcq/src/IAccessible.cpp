@@ -1,0 +1,100 @@
+// PhotoAcq.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: IAccessible
+#include "../types.h"
+
+// ==========================================================================
+// IAccessible::`vcall'{96,{flat}}'_}'
+// Address: 18004d760   Size: 12 bytes
+// Mangled: ??_9IAccessible@@$BGA@AA
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* [thunk]: __cdecl IAccessible::`vcall'{96,{flat}}' }' */
+
+void __thiscall IAccessible::_vcall__96__flat______(IAccessible *this)
+
+{
+  (**(code **)(*(longlong *)this + 0x60))();
+  return;
+}
+
+// ==========================================================================
+// IAccessible::`vcall'{104,{flat}}'_}'
+// Address: 18004d780   Size: 12 bytes
+// Mangled: ??_9IAccessible@@$BGI@AA
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* [thunk]: __cdecl IAccessible::`vcall'{104,{flat}}' }' */
+
+void __thiscall IAccessible::_vcall__104__flat______(IAccessible *this)
+
+{
+  (**(code **)(*(longlong *)this + 0x68))();
+  return;
+}
+
+// ==========================================================================
+// IAccessible::`vcall'{112,{flat}}'_}'
+// Address: 18004d7a0   Size: 12 bytes
+// Mangled: ??_9IAccessible@@$BHA@AA
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* [thunk]: __cdecl IAccessible::`vcall'{112,{flat}}' }' */
+
+void __thiscall IAccessible::_vcall__112__flat______(IAccessible *this)
+
+{
+  (**(code **)(*(longlong *)this + 0x70))();
+  return;
+}
+
+// ==========================================================================
+// IAccessible::`vcall'{120,{flat}}'_}'
+// Address: 18004d7c0   Size: 12 bytes
+// Mangled: ??_9IAccessible@@$BHI@AA
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* [thunk]: __cdecl IAccessible::`vcall'{120,{flat}}' }' */
+
+void __thiscall IAccessible::_vcall__120__flat______(IAccessible *this)
+
+{
+  (**(code **)(*(longlong *)this + 0x78))();
+  return;
+}
+
+// ==========================================================================
+// IAccessible::`vcall'{136,{flat}}'_}'
+// Address: 18004d7e0   Size: 15 bytes
+// Mangled: ??_9IAccessible@@$BII@AA
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* [thunk]: __cdecl IAccessible::`vcall'{136,{flat}}' }' */
+
+void __thiscall IAccessible::_vcall__136__flat______(IAccessible *this)
+
+{
+  (**(code **)(*(longlong *)this + 0x88))();
+  return;
+}
+
+// ==========================================================================
+// IAccessible::`vcall'{160,{flat}}'_}'
+// Address: 18004d800   Size: 15 bytes
+// Mangled: ??_9IAccessible@@$BKA@AA
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* [thunk]: __cdecl IAccessible::`vcall'{160,{flat}}' }' */
+
+void __thiscall IAccessible::_vcall__160__flat______(IAccessible *this)
+
+{
+  (**(code **)(*(longlong *)this + 0xa0))();
+  return;
+}
+

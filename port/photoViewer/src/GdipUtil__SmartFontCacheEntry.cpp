@@ -1,0 +1,53 @@
+// PhotoViewer.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: GdipUtil::SmartFontCacheEntry
+#include "../compat.h"
+
+// ==========================================================================
+// GdipUtil::SmartFontCacheEntry::operator_class_Gdiplus::Font*
+// Address: 10042426   Size: 35 bytes
+// Mangled: ??BSmartFontCacheEntry@GdipUtil@@QAEPAVFont@Gdiplus@@XZ
+// ==========================================================================
+/* public: __thiscall GdipUtil::SmartFontCacheEntry::operator class Gdiplus::Font *(void) */
+
+Font * __thiscall
+GdipUtil__SmartFontCacheEntry__operator_class_Gdiplus__Font_(SmartFontCacheEntry *self)
+
+{
+  FontCacheEntry *this_00;
+  
+  this_00 = *(FontCacheEntry **)self;
+  if (this_00 == (FontCacheEntry *)0x0) {
+    return (Font *)0x0;
+  }
+  if (this_00->pad_0x0[4] == '\0') {
+    this_00->pad_0x0[4] = 1;
+    GdipUtilPrivate_FontCacheEntry_CreateFontW(this_00);
+  }
+  return *(Font **)&this_00->field_0x8;
+}
+
+// ==========================================================================
+// GdipUtil::(void (*)(void))0
+// Address: 1007406c   Size: 35 bytes
+// Mangled: ??1SmartFontCacheEntry@GdipUtil@@QAE@XZ
+// ==========================================================================
+/* public: __thiscall GdipUtil__SmartFontCacheEntry__dtor_SmartFontCacheEntry(void) */
+
+void __thiscall GdipUtil__SmartFontCacheEntry__dtor_SmartFontCacheEntry(SmartFontCacheEntry *self)
+
+{
+  int *piVar1;
+  
+  piVar1 = *(int **)self;
+  if (piVar1 != (int *)0x0) {
+    *piVar1 = *piVar1 + -1;
+    if (*piVar1 == 0) {
+      Base__Ptr_Gdiplus_Font__Release((Ptr_Gdiplus_Font *)(piVar1 + 2));
+      *(undefined1 *)(piVar1 + 1) = 0;
+    }
+    *(undefined4 *)self = 0;
+  }
+  return;
+}
+
+

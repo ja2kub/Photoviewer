@@ -1,0 +1,2603 @@
+10001008	type_info::vftable_meta_ptr	pointer
+1000100c	??_7type_info@@6B@	pointer[1]
+1000100c	type_info::vftable	pointer[1]
+1000100c	type_info::`vftable'	pointer[1]
+10001010	__load_config_used	IMAGE_LOAD_CONFIG_DIRECTORY32
+100010d4	??_7?$CComObject@VShellEaselDropTarget@@@ATL@@6BIObjectWithSite@@@	undefined *
+100010d4	ATL::CComObject<ShellEaselDropTarget>::`vftable'{for_`IObjectWithSite'}	undefined *
+100010e8	??_7?$CComObject@VShellEaselDropTarget@@@ATL@@6BIInitializeWithFile@@@	undefined *
+100010e8	ATL::CComObject<ShellEaselDropTarget>::`vftable'{for_`IInitializeWithFile'}	undefined *
+100010f8	??_7?$CComObject@VShellEaselDropTarget@@@ATL@@6BIDropTarget@@@	undefined *
+100010f8	ATL::CComObject<ShellEaselDropTarget>::`vftable'{for_`IDropTarget'}	undefined *
+10001118	??_7?$CComObject@VShellEaselLocalServer@@@ATL@@6BIObjectWithSite@@@	undefined *
+10001118	ATL::CComObject<ShellEaselLocalServer>::`vftable'{for_`IObjectWithSite'}	undefined *
+1000112c	??_7?$CComObject@VShellEaselLocalServer@@@ATL@@6BIInitializeWithFile@@@	undefined *
+1000112c	ATL::CComObject<ShellEaselLocalServer>::`vftable'{for_`IInitializeWithFile'}	undefined *
+1000113c	??_7?$CComObject@VShellEaselLocalServer@@@ATL@@6BIDropTarget@@@	undefined *
+1000113c	ATL::CComObject<ShellEaselLocalServer>::`vftable'{for_`IDropTarget'}	undefined *
+1000115c	??_7?$CComObject@VTweakerModeControl@@@ATL@@6BITweakerDisplayEventSink@@@	undefined *
+1000115c	ATL::CComObject<TweakerModeControl>::`vftable'{for_`ITweakerDisplayEventSink'}	undefined *
+1000116c	??_7?$CComObject@VTweakerModeControl@@@ATL@@6BIMultiPageEventSink@@@	undefined *
+1000116c	ATL::CComObject<TweakerModeControl>::`vftable'{for_`IMultiPageEventSink'}	undefined *
+10001180	??_7?$CComObject@VTweakerModeControl@@@ATL@@6BIInitializable@@@	undefined *
+10001180	ATL::CComObject<TweakerModeControl>::`vftable'{for_`IInitializable'}	undefined *
+1000118c	??_7?$CComObject@VTweakerModeControl@@@ATL@@6BIDisplayControlEventSink@@@	undefined *
+1000118c	ATL::CComObject<TweakerModeControl>::`vftable'{for_`IDisplayControlEventSink'}	undefined *
+100011a8	??_7?$CComObject@VTweakerModeControl@@@ATL@@6BIModeControlCommon@@@	undefined *
+100011a8	ATL::CComObject<TweakerModeControl>::`vftable'{for_`IModeControlCommon'}	undefined *
+100011c0	??_7?$CComObject@VTweakerModeControl@@@ATL@@6BITweakerEasel@@@	undefined *
+100011c0	ATL::CComObject<TweakerModeControl>::`vftable'{for_`ITweakerEasel'}	undefined *
+100011f0	??_7?$CComObject@VSlideshowModeControl@@@ATL@@6BIInitializable@@@	undefined *
+100011f0	ATL::CComObject<SlideshowModeControl>::`vftable'{for_`IInitializable'}	undefined *
+100011fc	??_7?$CComObject@VSlideshowModeControl@@@ATL@@6BIDisplayControlEventSink@@@	undefined *
+100011fc	ATL::CComObject<SlideshowModeControl>::`vftable'{for_`IDisplayControlEventSink'}	undefined *
+10001218	??_7?$CComObject@VSlideshowModeControl@@@ATL@@6BIModeControlCommon@@@	undefined *
+10001218	ATL::CComObject<SlideshowModeControl>::`vftable'{for_`IModeControlCommon'}	undefined *
+10001230	??_7?$CComObject@VSlideshowModeControl@@@ATL@@6BIModeControlSlideshowSettings@@@	undefined *
+10001230	ATL::CComObject<SlideshowModeControl>::`vftable'{for_`IModeControlSlideshowSettings'}	undefined *
+1000124c	??_7?$CComObject@VSlideshowModeControl@@@ATL@@6BIModeControlAudioVideo@@@	undefined *
+1000124c	ATL::CComObject<SlideshowModeControl>::`vftable'{for_`IModeControlAudioVideo'}	undefined *
+10001264	??_7?$CComObject@VSlideshowModeControl@@@ATL@@6BISlideshowEasel@@@	undefined *
+10001264	ATL::CComObject<SlideshowModeControl>::`vftable'{for_`ISlideshowEasel'}	undefined *
+10001294	??_7?$CComObject@VSlideshowUserInterface@@@ATL@@6BIInitializable@@@	undefined *
+10001294	ATL::CComObject<SlideshowUserInterface>::`vftable'{for_`IInitializable'}	undefined *
+100012a0	??_7?$CComObject@VSlideshowUserInterface@@@ATL@@6BIModularWindowUIControl@@@	undefined *
+100012a0	ATL::CComObject<SlideshowUserInterface>::`vftable'{for_`IModularWindowUIControl'}	undefined *
+100012bc	??_7?$CComObject@VSlideshowUserInterface@@@ATL@@6BISlideshowCustomAccessibleHandler@@@	undefined *
+100012bc	ATL::CComObject<SlideshowUserInterface>::`vftable'{for_`ISlideshowCustomAccessibleHandler'}	undefined *
+100012f8	??_7?$CComObject@VSlideshowUserInterface@@@ATL@@6BISlideshowFrameController@@@	undefined *
+100012f8	ATL::CComObject<SlideshowUserInterface>::`vftable'{for_`ISlideshowFrameController'}	undefined *
+1000135c	??_7?$CComObject@VSlideshowUserInterface@@@ATL@@6BIUserInterfaceSlideshowSettings@@@	undefined *
+1000135c	ATL::CComObject<SlideshowUserInterface>::`vftable'{for_`IUserInterfaceSlideshowSettings'}	undefined *
+10001374	??_7?$CComObject@VSlideshowUserInterface@@@ATL@@6BIUserInterfaceAudioVideo@@@	undefined *
+10001374	ATL::CComObject<SlideshowUserInterface>::`vftable'{for_`IUserInterfaceAudioVideo'}	undefined *
+10001390	??_7?$CComObject@VSlideshowUserInterface@@@ATL@@6BISlideshowUserInterface@@@	undefined *
+10001390	ATL::CComObject<SlideshowUserInterface>::`vftable'{for_`ISlideshowUserInterface'}	undefined *
+100013ac	??_7?$CComObject@VSlideshowUserInterface@@@ATL@@6BIUserInterfaceCommon@@@	undefined *
+100013ac	ATL::CComObject<SlideshowUserInterface>::`vftable'{for_`IUserInterfaceCommon'}	undefined *
+100013e0	??_7?$CComObject@VCPhotoVerbs@@@ATL@@6BIExplorerCommandState@@@	undefined *
+100013e0	ATL::CComObject<CPhotoVerbs>::`vftable'{for_`IExplorerCommandState'}	undefined *
+100013f0	??_7?$CComObject@VCPhotoVerbs@@@ATL@@6BIObjectWithSite@@@	undefined *
+100013f0	ATL::CComObject<CPhotoVerbs>::`vftable'{for_`IObjectWithSite'}	undefined *
+10001404	??_7?$CComObject@VCPhotoVerbs@@@ATL@@6BIDropTarget@@@	undefined *
+10001404	ATL::CComObject<CPhotoVerbs>::`vftable'{for_`IDropTarget'}	undefined *
+10001420	??_7?$CComObject@VCPhotoVerbs@@@ATL@@6BIShellExtInit@@@	undefined *
+10001420	ATL::CComObject<CPhotoVerbs>::`vftable'{for_`IShellExtInit'}	undefined *
+10001430	??_7?$CComObject@VCPhotoVerbs@@@ATL@@6BIContextMenu@@@	undefined *
+10001430	ATL::CComObject<CPhotoVerbs>::`vftable'{for_`IContextMenu'}	undefined *
+1000144c	??_7?$CComObject@VCVideoVerbs@@@ATL@@6BIExplorerCommandState@@@	undefined *
+1000144c	ATL::CComObject<CVideoVerbs>::`vftable'{for_`IExplorerCommandState'}	undefined *
+1000145c	??_7?$CComObject@VCVideoVerbs@@@ATL@@6BIObjectWithSite@@@	undefined *
+1000145c	ATL::CComObject<CVideoVerbs>::`vftable'{for_`IObjectWithSite'}	undefined *
+10001470	??_7?$CComObject@VCVideoVerbs@@@ATL@@6BIDropTarget@@@	undefined *
+10001470	ATL::CComObject<CVideoVerbs>::`vftable'{for_`IDropTarget'}	undefined *
+1000148c	??_7?$CComObject@VCVideoVerbs@@@ATL@@6BIShellExtInit@@@	undefined *
+1000148c	ATL::CComObject<CVideoVerbs>::`vftable'{for_`IShellExtInit'}	undefined *
+1000149c	??_7?$CComObject@VCVideoVerbs@@@ATL@@6BIContextMenu@@@	undefined *
+1000149c	ATL::CComObject<CVideoVerbs>::`vftable'{for_`IContextMenu'}	undefined *
+100014b8	??_7?$CComObject@VCAutoplay@@@ATL@@6B@	undefined *
+100014b8	ATL::CComObject<CAutoplay>::`vftable'	undefined *
+100014d8	??_7CComClassFactory@ATL@@6B@	undefined *
+100014d8	ATL::CComClassFactory::`vftable'	undefined *
+100014ec	??_7?$CComObjectCached@VCComClassFactory@ATL@@@ATL@@6B@	undefined *
+100014ec	ATL::CComObjectCached<ATL::CComClassFactory>::`vftable'	undefined *
+10001500	??_7CAppModule@WTL@@6B@	undefined *
+10001500	WTL::CAppModule::`vftable'	undefined *
+10001528	??_7CComModule@ATL@@6B@	undefined *
+10001528	ATL::CComModule::`vftable'	undefined *
+10001550	??_7?$BaseChildImpl@VNavigationPane@@V?$CWindowImpl@VNavigationPane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@6BIModularWindowBaseChild@@@	undefined *
+10001550	??_7IDisplayControlEventSink@@6B@	undefined *
+10001550	??_7?$BaseChildImpl@VPhotoMediaHandlerCanvas@@V?$CWindowImpl@VPhotoMediaHandlerCanvas@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0A@@3@@ATL@@@ModularWindow@@6BIModularWindowBaseChild@@@	undefined *
+10001550	??_7?$BaseChildImpl@VCommandBar@ModularWindow@@V?$CWindowImpl@VCommandBar@ModularWindow@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@4@@ATL@@@ModularWindow@@6BIModularWindowBaseChild@@@	undefined *
+10001550	??_7?$BaseChildImpl@VNavigationBar@@V?$CWindowImpl@VNavigationBar@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@6BIModularWindowBaseChild@@@	undefined *
+10001550	??_7ISlideshowUserInterface@@6B@	undefined *
+10001550	??_7?$BaseChildImpl@VPagePane@@V?$CWindowImpl@VPagePane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@6BIModularWindowBaseChild@@@	undefined *
+10001550	??_7IModularWindowBaseChild@@6B@	undefined *
+10001550	??_7IShellListIterator@@6B@	undefined *
+10001550	??_7IUserInterfaceAudioVideo@@6B@	undefined *
+10001550	??_7IModularWindowUIControl@@6B@	undefined *
+10001550	ModularWindow::BaseChildImpl<NavigationPane,ATL::CWindowImpl<NavigationPane,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>_>::`vftable'{for_`IModularWindowBaseChild'}	undefined *
+10001550	IDisplayControlEventSink::`vftable'	undefined *
+1000156c	??_7IImagePhodeo@@6B@	undefined *
+1000156c	??_7IEaselSlideshowFrame@@6B@	undefined *
+1000156c	??_7IVideoPhodeo@@6B@	undefined *
+1000156c	??_7IZoomable@@6B@	undefined *
+1000156c	??_7ISlideshowCustomAccessibleHandler@@6B@	undefined *
+1000156c	IImagePhodeo::`vftable'	undefined *
+100015a8	??_7ISlideshowFrameController@@6B@	undefined *
+100015a8	ISlideshowFrameController::`vftable'	undefined *
+1000160c	??_7IEaselPhodeoExternalTriggers@@6B@	undefined *
+1000160c	??_7IMultiPage@@6B@	undefined *
+1000160c	??_7IEaselPhodeoEventSink@@6B@	undefined *
+1000160c	??_7IUserInterfaceSlideshowSettings@@6B@	undefined *
+1000160c	IEaselPhodeoExternalTriggers::`vftable'	undefined *
+10001624	??_7IUserInterfaceCommon@@6B@	undefined *
+10001624	IUserInterfaceCommon::`vftable'	undefined *
+10001658	?_entries@?1??_GetEntries@SlideshowModeControl@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	
+10001658	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_SlideshowModeControl::_GetEntries(void)'::__l2::_entries	
+100016a0	??_7IModularWindowUIControlState@@6B@	undefined *
+100016a0	??_7IModularWindowHwnd@@6B@	undefined *
+100016a0	??_7ITweakerDisplayEventSink@@6B@	undefined *
+100016a0	??_7IDocumentEventSink@@6B@	undefined *
+100016a0	??_7?$BaseChildImpl@VPhotoMediaHandlerCanvas@@V?$CWindowImpl@VPhotoMediaHandlerCanvas@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0A@@3@@ATL@@@ModularWindow@@6BIModularWindowHwnd@@@	undefined *
+100016a0	??_7?$BaseChildImpl@VCommandBar@ModularWindow@@V?$CWindowImpl@VCommandBar@ModularWindow@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@4@@ATL@@@ModularWindow@@6BIModularWindowHwnd@@@	undefined *
+100016a0	??_7IPhotoDocumentEventSink@@6B@	undefined *
+100016a0	??_7?$BaseChildImpl@VPagePane@@V?$CWindowImpl@VPagePane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@6BIModularWindowHwnd@@@	undefined *
+100016a0	??_7IListIteratorEventSink@@6B@	undefined *
+100016a0	??_7?$BaseChildImpl@VNavigationBar@@V?$CWindowImpl@VNavigationBar@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@6BIModularWindowHwnd@@@	undefined *
+100016a0	??_7?$BaseChildImpl@VNavigationPane@@V?$CWindowImpl@VNavigationPane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@6BIModularWindowHwnd@@@	undefined *
+100016a0	??_7IModularWindowCapabilities@@6B@	undefined *
+100016a0	??_7IShellEasel@@6B@	undefined *
+100016a0	??_7IEaselFrameHWnd@@6B@	undefined *
+100016a0	IModularWindowUIControlState::`vftable'	undefined *
+100016a0	ModularWindow::BaseChildImpl<PhotoMediaHandlerCanvas,ATL::CWindowImpl<PhotoMediaHandlerCanvas,ATL::CWindow,ATL::CWinTraits<1107296256,0>_>_>::`vftable'{for_`IModularWindowHwnd'}	undefined *
+100016b0	??_7IModeControlCommon@@6B@	undefined *
+100016b0	??_7IModularWindowSimpleFrame@@6B@	undefined *
+100016b0	??_7ITemporaryTaskDisable@ModularWindow@@6B@	undefined *
+100016b0	??_7IListManager@@6B@	undefined *
+100016b0	??_7IMediaHandlerEventSink@@6B@	undefined *
+100016b0	??_7IMultiPageEventSink@@6B@	undefined *
+100016b0	IModeControlCommon::`vftable'	undefined *
+100016c4	??_7INavigationPane@@6B@	undefined *
+100016c4	??_7ITweakerEasel@@6B@	undefined *
+100016c4	INavigationPane::`vftable'	undefined *
+100016f0	?_entries@?1??_GetEntries@TweakerModeControl@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+100016f0	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_TweakerModeControl::_GetEntries(void)'::__l2::_entries	pointer
+1000172c	??_7CRegObject@ATL@@6B@	undefined *
+1000172c	ATL::CRegObject::`vftable'	undefined *
+10001744	??_7IShellItemWatcherEventSink@@6B@	undefined *
+10001744	??_7IInitializable@@6B@	undefined *
+10001744	??_7PhotoDocument@@6BIEaselPhodeoDisplayState@@@	undefined *
+10001744	IShellItemWatcherEventSink::`vftable'	undefined *
+10001744	PhotoDocument::`vftable'{for_`IEaselPhodeoDisplayState'}	undefined *
+10001750	?c@?1??WinbaseIsolationAwarePrivatetRgCebPnQQeRff_xReaRYQP_QYY@@9@4@4UIsolationAwarePrivate_pBAFGnAG_zBqHyr_vAsB@@B	undefined *
+10001760	??_7?$CComObject@VShellImagePhodeo@@@ATL@@6BIInitializable@@@	undefined *
+10001760	ATL::CComObject<ShellImagePhodeo>::`vftable'{for_`IInitializable'}	undefined *
+1000176c	??_7?$CComObject@VShellImagePhodeo@@@ATL@@6BIImagePhodeo@@@	undefined *
+1000176c	ATL::CComObject<ShellImagePhodeo>::`vftable'{for_`IImagePhodeo'}	undefined *
+100017a8	??_7?$CComObject@VShellImagePhodeo@@@ATL@@6BIEaselPhodeoExternalTriggers@@@	undefined *
+100017a8	ATL::CComObject<ShellImagePhodeo>::`vftable'{for_`IEaselPhodeoExternalTriggers'}	undefined *
+100017c0	??_7?$CComObject@VShellImagePhodeo@@@ATL@@6BShellPhodeo@@@	pointer
+100017c0	ATL::CComObject<ShellImagePhodeo>::`vftable'{for_`ShellPhodeo'}	pointer
+100017c4	??_7?$CComObject@VShellVideoPhodeo@@@ATL@@6BIInitializable@@@	undefined *
+100017c4	ATL::CComObject<ShellVideoPhodeo>::`vftable'{for_`IInitializable'}	undefined *
+100017d0	??_7?$CComObject@VShellVideoPhodeo@@@ATL@@6BIVideoPhodeo@@@	undefined *
+100017d0	ATL::CComObject<ShellVideoPhodeo>::`vftable'{for_`IVideoPhodeo'}	undefined *
+1000180c	??_7?$CComObject@VShellVideoPhodeo@@@ATL@@6BIEaselPhodeoExternalTriggers@@@	undefined *
+1000180c	ATL::CComObject<ShellVideoPhodeo>::`vftable'{for_`IEaselPhodeoExternalTriggers'}	undefined *
+10001824	??_7?$CComObject@VShellVideoPhodeo@@@ATL@@6BShellPhodeo@@@	pointer
+10001824	ATL::CComObject<ShellVideoPhodeo>::`vftable'{for_`ShellPhodeo'}	pointer
+10001828	??_7?$CComObject@VShellHost@@@ATL@@6BIInitializable@@@	undefined *
+10001828	ATL::CComObject<ShellHost>::`vftable'{for_`IInitializable'}	undefined *
+10001834	??_7?$CComObject@VShellHost@@@ATL@@6BIEaselHost@@@	undefined *
+10001834	ATL::CComObject<ShellHost>::`vftable'{for_`IEaselHost'}	undefined *
+10001858	??_7?$CComObject@VModularWindowClient@@@ATL@@6BIInitializable@@@	undefined *
+10001858	ATL::CComObject<ModularWindowClient>::`vftable'{for_`IInitializable'}	undefined *
+10001864	??_7?$CComObject@VModularWindowClient@@@ATL@@6BIModularWindowClient@@@	undefined *
+10001864	ATL::CComObject<ModularWindowClient>::`vftable'{for_`IModularWindowClient'}	undefined *
+100018a4	??_7?$CComObject@VLightweightFrameWindow@@@ATL@@6B?$FrameImpl@VLightweightFrameWindow@@VCWindow@ATL@@V?$CWinTraits@$0CMPAAAA@$0BAA@@3@@ModularWindow@@@	undefined *
+100018a4	ATL::CComObject<LightweightFrameWindow>::`vftable'{for_`ModularWindow::FrameImpl<LightweightFrameWindow,ATL::CWindow,ATL::CWinTraits<47120384,256>_>'}	undefined *
+100018b8	??_7?$CComObject@VLightweightFrameWindow@@@ATL@@6BIInitializable@@@	undefined *
+100018b8	ATL::CComObject<LightweightFrameWindow>::`vftable'{for_`IInitializable'}	undefined *
+100018c4	??_7?$CComObject@VLightweightFrameWindow@@@ATL@@6BITemporaryTaskDisable@ModularWindow@@@	undefined *
+100018c4	ATL::CComObject<LightweightFrameWindow>::`vftable'{for_`ModularWindow::ITemporaryTaskDisable'}	undefined *
+100018d8	??_7?$CComObject@VLightweightFrameWindow@@@ATL@@6BIModularWindowSimpleFrame@@@	undefined *
+100018d8	ATL::CComObject<LightweightFrameWindow>::`vftable'{for_`IModularWindowSimpleFrame'}	undefined *
+100018ec	??_7?$CComObject@VLightweightFrameWindow@@@ATL@@6BIModularWindowUIControl@@@	undefined *
+100018ec	ATL::CComObject<LightweightFrameWindow>::`vftable'{for_`IModularWindowUIControl'}	undefined *
+10001908	??_7?$CComObject@VShellListIterator@@@ATL@@6B?$CWindowImpl@VShellListIterator@@VCWindow@ATL@@V?$CWinTraits@$0FGAAAAAA@$0A@@3@@1@@	undefined *
+10001908	ATL::CComObject<ShellListIterator>::`vftable'{for_`ATL::CWindowImpl<ShellListIterator,ATL::CWindow,ATL::CWinTraits<1442840576,0>_>'}	undefined *
+10001918	??_7?$CComObject@VShellListIterator@@@ATL@@6BIShellItemWatcherEventSink@@@	undefined *
+10001918	ATL::CComObject<ShellListIterator>::`vftable'{for_`IShellItemWatcherEventSink'}	undefined *
+10001924	??_7?$CComObject@VShellListIterator@@@ATL@@6BIInitializable@@@	undefined *
+10001924	ATL::CComObject<ShellListIterator>::`vftable'{for_`IInitializable'}	undefined *
+10001930	??_7?$CComObject@VShellListIterator@@@ATL@@6BIEaselPhodeoEventSink@@@	undefined *
+10001930	ATL::CComObject<ShellListIterator>::`vftable'{for_`IEaselPhodeoEventSink'}	undefined *
+10001948	??_7?$CComObject@VShellListIterator@@@ATL@@6BIShellListIterator@@@	undefined *
+10001948	ATL::CComObject<ShellListIterator>::`vftable'{for_`IShellListIterator'}	undefined *
+10001964	??_7?$CComObject@VShellListIterator@@@ATL@@6BIListIterator@@@	undefined *
+10001964	ATL::CComObject<ShellListIterator>::`vftable'{for_`IListIterator'}	undefined *
+100019ac	??_7?$CComObject@VShellListManager@@@ATL@@6BIInitializable@@@	undefined *
+100019ac	ATL::CComObject<ShellListManager>::`vftable'{for_`IInitializable'}	undefined *
+100019b8	??_7?$CComObject@VShellListManager@@@ATL@@6BINamespaceWalkCB2@@@	undefined *
+100019b8	ATL::CComObject<ShellListManager>::`vftable'{for_`INamespaceWalkCB2'}	undefined *
+100019d8	??_7?$CComObject@VShellListManager@@@ATL@@6BIListManager@@@	undefined *
+100019d8	ATL::CComObject<ShellListManager>::`vftable'{for_`IListManager'}	undefined *
+100019f0	??_7?$CComObject@VShellEasel@@@ATL@@6BIInitializable@@@	undefined *
+100019f0	ATL::CComObject<ShellEasel>::`vftable'{for_`IInitializable'}	undefined *
+100019fc	??_7?$CComObject@VShellEasel@@@ATL@@6BIModularWindowCapabilities@@@	undefined *
+100019fc	ATL::CComObject<ShellEasel>::`vftable'{for_`IModularWindowCapabilities'}	undefined *
+10001a0c	??_7?$CComObject@VShellEasel@@@ATL@@6BIModularWindowHwnd@@@	undefined *
+10001a0c	ATL::CComObject<ShellEasel>::`vftable'{for_`IModularWindowHwnd'}	undefined *
+10001a1c	??_7?$CComObject@VShellEasel@@@ATL@@6BIModularWindow@@@	undefined *
+10001a1c	ATL::CComObject<ShellEasel>::`vftable'{for_`IModularWindow'}	undefined *
+10001a74	??_7?$CComObject@VShellEasel@@@ATL@@6BIShellEasel@@@	undefined *
+10001a74	ATL::CComObject<ShellEasel>::`vftable'{for_`IShellEasel'}	undefined *
+10001a88	??_7VerbThreadProc@@6B@	undefined *
+10001a88	VerbThreadProc::`vftable'	undefined *
+10001aa4	??_7IListIterator@@6B@	undefined *
+10001aa4	IListIterator::`vftable'	undefined *
+10001aec	??_7IsExistingObjectHelper@@6B@	pointer
+10001aec	IsExistingObjectHelper::`vftable'	pointer
+10001af4	??_7OpenThreadProc@@6B@	undefined *
+10001af4	OpenThreadProc::`vftable'	undefined *
+10001b10	??_7IModularWindow@@6B@	undefined *
+10001b10	IModularWindow::`vftable'	undefined *
+10001b68	??_7RefCountBase@Base@@6B@	pointer
+10001b68	Base::RefCountBase::`vftable'	pointer
+10001b6c	?c@?1??CommctrlIsolationAwarePrivatetRgCebPnQQeRff_pbZPgYQP_QYY@@9@4@4UIsolationAwarePrivate_pBAFGnAG_zBqHyr_vAsB@@B	undefined *
+10001b7c	?c@?1??CommdlgIsolationAwarePrivatetRgCebPnQQeRff_pbZQYTQP_QYY@@9@4@4UIsolationAwarePrivate_pBAFGnAG_zBqHyr_vAsB@@B	undefined *
+10001b8c	??_7NotificationWindow@ShellItemWatcher@@6B@	undefined *
+10001b8c	ShellItemWatcher::NotificationWindow::`vftable'	undefined *
+10001b9c	??_7ShellItemWatcherCookie@@6BRefCountBase@Base@@@	pointer
+10001b9c	ShellItemWatcherCookie::`vftable'{for_`Base::RefCountBase'}	pointer
+10001ba0	??_7ShellItemWatcherCookie@@6BIShellItemWatcherCookie@@@	pointer
+10001ba0	ShellItemWatcherCookie::`vftable'{for_`IShellItemWatcherCookie'}	pointer
+10001ba8	??_7?$CComObject@VLockObject@@@ATL@@6B@	undefined *
+10001ba8	ATL::CComObject<LockObject>::`vftable'	undefined *
+10001bb8	??_7ProcessLock@@6B@	pointer
+10001bb8	ProcessLock::`vftable'	pointer
+10001bbc	??_7?$CComObject@VTweakerDisplay@@@ATL@@6B?$CWindowImpl@VTweakerDisplay@@VCWindow@ATL@@V?$CWinTraits@$0FGAAAAAA@$0A@@3@@1@@	undefined *
+10001bbc	ATL::CComObject<TweakerDisplay>::`vftable'{for_`ATL::CWindowImpl<TweakerDisplay,ATL::CWindow,ATL::CWinTraits<1442840576,0>_>'}	undefined *
+10001bcc	??_7?$CComObject@VTweakerDisplay@@@ATL@@6BIInitializable@@@	undefined *
+10001bcc	ATL::CComObject<TweakerDisplay>::`vftable'{for_`IInitializable'}	undefined *
+10001bd8	??_7?$CComObject@VTweakerDisplay@@@ATL@@6BIMediaHandlerEventSink@@@	undefined *
+10001bd8	ATL::CComObject<TweakerDisplay>::`vftable'{for_`IMediaHandlerEventSink'}	undefined *
+10001bec	??_7?$CComObject@VTweakerDisplay@@@ATL@@6BIListIteratorEventSink@@@	undefined *
+10001bec	ATL::CComObject<TweakerDisplay>::`vftable'{for_`IListIteratorEventSink'}	undefined *
+10001bfc	??_7?$CComObject@VTweakerDisplay@@@ATL@@6BIEaselPhodeoEventSink@@@	undefined *
+10001bfc	ATL::CComObject<TweakerDisplay>::`vftable'{for_`IEaselPhodeoEventSink'}	undefined *
+10001c14	??_7?$CComObject@VTweakerDisplay@@@ATL@@6BIMultiPageEventSink@@@	undefined *
+10001c14	ATL::CComObject<TweakerDisplay>::`vftable'{for_`IMultiPageEventSink'}	undefined *
+10001c28	??_7?$CComObject@VTweakerDisplay@@@ATL@@6BIDocumentEventSink@@@	undefined *
+10001c28	ATL::CComObject<TweakerDisplay>::`vftable'{for_`IDocumentEventSink'}	undefined *
+10001c38	??_7?$CComObject@VTweakerDisplay@@@ATL@@6BIMultiPage@@@	undefined *
+10001c38	ATL::CComObject<TweakerDisplay>::`vftable'{for_`IMultiPage'}	undefined *
+10001c50	??_7?$CComObject@VTweakerDisplay@@@ATL@@6BITweakerDisplay@@@	undefined *
+10001c50	ATL::CComObject<TweakerDisplay>::`vftable'{for_`ITweakerDisplay'}	undefined *
+10001cac	??_7?$CComObject@VSimpleSlideshowDisplay@@@ATL@@6B?$CWindowImpl@VSimpleSlideshowDisplay@@VCWindow@ATL@@V?$CWinTraits@$0FGAAAAAA@$0A@@3@@1@@	undefined *
+10001cac	ATL::CComObject<SimpleSlideshowDisplay>::`vftable'{for_`ATL::CWindowImpl<SimpleSlideshowDisplay,ATL::CWindow,ATL::CWinTraits<1442840576,0>_>'}	undefined *
+10001cbc	??_7?$CComObject@VSimpleSlideshowDisplay@@@ATL@@6BIListIteratorEventSink@@@	undefined *
+10001cbc	ATL::CComObject<SimpleSlideshowDisplay>::`vftable'{for_`IListIteratorEventSink'}	undefined *
+10001ccc	??_7?$CComObject@VSimpleSlideshowDisplay@@@ATL@@6BIInitializable@@@	undefined *
+10001ccc	ATL::CComObject<SimpleSlideshowDisplay>::`vftable'{for_`IInitializable'}	undefined *
+10001cd8	??_7?$CComObject@VSimpleSlideshowDisplay@@@ATL@@6BICanvasView@@@	undefined *
+10001cd8	ATL::CComObject<SimpleSlideshowDisplay>::`vftable'{for_`ICanvasView'}	undefined *
+10001cfc	??_7?$CComObject@VSimpleSlideshowDisplay@@@ATL@@6BISlideshowDisplay@@@	undefined *
+10001cfc	ATL::CComObject<SimpleSlideshowDisplay>::`vftable'{for_`ISlideshowDisplay'}	undefined *
+10001d88	??_7ICanvasView@@6B@	undefined *
+10001d88	ICanvasView::`vftable'	undefined *
+10001dac	??_7ISlideshowDisplay@@6B@	undefined *
+10001dac	ISlideshowDisplay::`vftable'	undefined *
+10001e38	??_7HatchBrush@Gdiplus@@6B@	pointer
+10001e38	??_7PathGradientBrush@Gdiplus@@6B@	pointer
+10001e38	??_7TextureBrush@Gdiplus@@6B@	pointer
+10001e38	??_7SolidBrush@Gdiplus@@6B@	pointer
+10001e38	??_7LinearGradientBrush@Gdiplus@@6B@	pointer
+10001e38	??_7Brush@Gdiplus@@6B@	pointer
+10001e38	Gdiplus::HatchBrush::`vftable'	pointer
+10001e40	??_7?$CComObject@VMediaHandlerFrame@@@ATL@@6B@	undefined *
+10001e40	ATL::CComObject<MediaHandlerFrame>::`vftable'	undefined *
+10001e60	??_7?$CComObject@VPhotoMediaHandler@@@ATL@@6B@	undefined *
+10001e60	ATL::CComObject<PhotoMediaHandler>::`vftable'	undefined *
+10001ea0	??_7ITweakerDisplay@@6B@	undefined *
+10001ea0	ITweakerDisplay::`vftable'	undefined *
+10001efc	??_7?$CComObject@VPhotoDocument@@@ATL@@6B?$CWindowImpl@VPhotoDocument@@VCWindow@ATL@@V?$CWinTraits@$0FGAAAAAA@$0A@@3@@1@@	undefined *
+10001efc	ATL::CComObject<PhotoDocument>::`vftable'{for_`ATL::CWindowImpl<PhotoDocument,ATL::CWindow,ATL::CWinTraits<1442840576,0>_>'}	undefined *
+10001f0c	??_7?$CComObject@VPhotoDocument@@@ATL@@6BIEaselPhodeoDisplayState@@@	undefined *
+10001f0c	ATL::CComObject<PhotoDocument>::`vftable'{for_`IEaselPhodeoDisplayState'}	undefined *
+10001f18	??_7?$CComObject@VPhotoDocument@@@ATL@@6BIMultiPage@@@	undefined *
+10001f18	ATL::CComObject<PhotoDocument>::`vftable'{for_`IMultiPage'}	undefined *
+10001f30	??_7?$CComObject@VPhotoDocument@@@ATL@@6BIRotateable@@@	undefined *
+10001f30	ATL::CComObject<PhotoDocument>::`vftable'{for_`IRotateable'}	undefined *
+10001f48	??_7?$CComObject@VPhotoDocument@@@ATL@@6BICachedDocument@@@	undefined *
+10001f48	ATL::CComObject<PhotoDocument>::`vftable'{for_`ICachedDocument'}	undefined *
+10001f5c	??_7?$CComObject@VPhotoDocument@@@ATL@@6BIPhotoDocument@@@	undefined *
+10001f5c	ATL::CComObject<PhotoDocument>::`vftable'{for_`IPhotoDocument'}	undefined *
+10001fc4	??_7?$CComObject@VPhotoMediaHandlerCanvas@@@ATL@@6BIMultiPageEventSink@@@	undefined *
+10001fc4	ATL::CComObject<PhotoMediaHandlerCanvas>::`vftable'{for_`IMultiPageEventSink'}	undefined *
+10001fd8	??_7?$CComObject@VPhotoMediaHandlerCanvas@@@ATL@@6BIPhotoDocumentEventSink@@@	undefined *
+10001fd8	ATL::CComObject<PhotoMediaHandlerCanvas>::`vftable'{for_`IPhotoDocumentEventSink'}	undefined *
+10001fe8	??_7?$CComObject@VPhotoMediaHandlerCanvas@@@ATL@@6BIDocumentEventSink@@@	undefined *
+10001fe8	ATL::CComObject<PhotoMediaHandlerCanvas>::`vftable'{for_`IDocumentEventSink'}	undefined *
+10001ff8	??_7?$CComObject@VPhotoMediaHandlerCanvas@@@ATL@@6BIZoomable@@@	undefined *
+10001ff8	ATL::CComObject<PhotoMediaHandlerCanvas>::`vftable'{for_`IZoomable'}	undefined *
+10002034	??_7?$CComObject@VPhotoMediaHandlerCanvas@@@ATL@@6BIPhotoMediaHandlerCanvas@@@	undefined *
+10002034	ATL::CComObject<PhotoMediaHandlerCanvas>::`vftable'{for_`IPhotoMediaHandlerCanvas'}	undefined *
+1000206c	??_7?$CComObject@VPhotoMediaHandlerCanvas@@@ATL@@6BIModularWindowHwnd@@@	undefined *
+1000206c	ATL::CComObject<PhotoMediaHandlerCanvas>::`vftable'{for_`IModularWindowHwnd'}	undefined *
+1000207c	??_7?$CComObject@VPhotoMediaHandlerCanvas@@@ATL@@6BIModularWindowBaseChild@@@	undefined *
+1000207c	ATL::CComObject<PhotoMediaHandlerCanvas>::`vftable'{for_`IModularWindowBaseChild'}	undefined *
+10002098	??_7?$CComObject@VPhotoMediaHandlerCanvas@@@ATL@@6B?$CWindowImpl@VPhotoMediaHandlerCanvas@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0A@@3@@1@@	undefined *
+10002098	ATL::CComObject<PhotoMediaHandlerCanvas>::`vftable'{for_`ATL::CWindowImpl<PhotoMediaHandlerCanvas,ATL::CWindow,ATL::CWinTraits<1107296256,0>_>'}	undefined *
+100020ac	??_7PhotoMediaHandler@@6B@	undefined *
+100020ac	PhotoMediaHandler::`vftable'	undefined *
+100020e8	?_entries@?1??_GetEntries@PhotoMediaHandlerCanvas@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+100020e8	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_PhotoMediaHandlerCanvas::_GetEntries(void)'::__l2::_entries	pointer
+10002148	??_7BufferedPainter@GdipUtil@@6B@	pointer
+10002148	??_7?$WmPaintBufferedPainter@VBufferedPainter@GdipUtil@@@GdipUtil@@6B@	pointer
+10002148	GdipUtil::BufferedPainter::`vftable'	pointer
+1000214c	??_7Bitmap@Gdiplus@@6B@	pointer
+1000214c	??_7Image@Gdiplus@@6B@	pointer
+1000214c	Gdiplus::Bitmap::`vftable'	pointer
+10002154	??_7IPhotoMediaHandlerCanvas@@6B@	undefined *
+10002154	IPhotoMediaHandlerCanvas::`vftable'	undefined *
+1000218c	??_7IModularWindowChild@@6B@	undefined *
+1000218c	IModularWindowChild::`vftable'	undefined *
+100021b4	??_7?$BaseChildImpl@VPagePane@@V?$CWindowImpl@VPagePane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@6B?$CWindowImpl@VPagePane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@	undefined *
+100021b4	??_7?$BaseChildImpl@VNavigationBar@@V?$CWindowImpl@VNavigationBar@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@6B?$CWindowImpl@VNavigationBar@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@	undefined *
+100021b4	??_7?$BaseChildImpl@VPhotoMediaHandlerCanvas@@V?$CWindowImpl@VPhotoMediaHandlerCanvas@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0A@@3@@ATL@@@ModularWindow@@6B?$CWindowImpl@VPhotoMediaHandlerCanvas@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0A@@3@@ATL@@@	undefined *
+100021b4	??_7?$BaseChildImpl@VNavigationPane@@V?$CWindowImpl@VNavigationPane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@6B?$CWindowImpl@VNavigationPane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@	undefined *
+100021b4	ModularWindow::BaseChildImpl<PagePane,ATL::CWindowImpl<PagePane,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>_>::`vftable'{for_`ATL::CWindowImpl<PagePane,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>'}	undefined *
+100021b4	ModularWindow::BaseChildImpl<NavigationBar,ATL::CWindowImpl<NavigationBar,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>_>::`vftable'{for_`ATL::CWindowImpl<NavigationBar,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>'}	undefined *
+100021b4	ModularWindow::BaseChildImpl<PhotoMediaHandlerCanvas,ATL::CWindowImpl<PhotoMediaHandlerCanvas,ATL::CWindow,ATL::CWinTraits<1107296256,0>_>_>::`vftable'{for_`ATL::CWindowImpl<PhotoMediaHandlerCanvas,ATL::CWindow,ATL::CWinTraits<1107296256,0>_>'}	undefined *
+100021b4	ModularWindow::BaseChildImpl<NavigationPane,ATL::CWindowImpl<NavigationPane,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>_>::`vftable'{for_`ATL::CWindowImpl<NavigationPane,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>'}	undefined *
+100021c8	??_7PhotoMediaHandlerCanvas@@6BIMultiPageEventSink@@@	undefined *
+100021c8	PhotoMediaHandlerCanvas::`vftable'{for_`IMultiPageEventSink'}	undefined *
+100021dc	??_7PhotoMediaHandlerCanvas@@6BIPhotoDocumentEventSink@@@	undefined *
+100021dc	PhotoMediaHandlerCanvas::`vftable'{for_`IPhotoDocumentEventSink'}	undefined *
+100021ec	??_7PhotoMediaHandlerCanvas@@6BIDocumentEventSink@@@	undefined *
+100021ec	PhotoMediaHandlerCanvas::`vftable'{for_`IDocumentEventSink'}	undefined *
+100021fc	??_7PhotoMediaHandlerCanvas@@6BIZoomable@@@	undefined *
+100021fc	PhotoMediaHandlerCanvas::`vftable'{for_`IZoomable'}	undefined *
+10002238	??_7PhotoMediaHandlerCanvas@@6BIPhotoMediaHandlerCanvas@@@	undefined *
+10002238	PhotoMediaHandlerCanvas::`vftable'{for_`IPhotoMediaHandlerCanvas'}	undefined *
+10002270	??_7PhotoMediaHandlerCanvas@@6BIModularWindowHwnd@@@	undefined *
+10002270	??_7CommandBar@ModularWindow@@6BIModularWindowHwnd@@@	undefined *
+10002270	PhotoMediaHandlerCanvas::`vftable'{for_`IModularWindowHwnd'}	undefined *
+10002280	??_7PhotoMediaHandlerCanvas@@6BIModularWindowBaseChild@@@	undefined *
+10002280	PhotoMediaHandlerCanvas::`vftable'{for_`IModularWindowBaseChild'}	undefined *
+1000229c	??_7PhotoMediaHandlerCanvas@@6B?$CWindowImpl@VPhotoMediaHandlerCanvas@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0A@@3@@ATL@@@	undefined *
+1000229c	PhotoMediaHandlerCanvas::`vftable'{for_`ATL::CWindowImpl<PhotoMediaHandlerCanvas,ATL::CWindow,ATL::CWinTraits<1107296256,0>_>'}	undefined *
+100022b0	??_7GdiException@Base@@6B@	pointer
+100022b0	Base::GdiException::`vftable'	pointer
+100022b4	??_7?$CComObject@VPhotoDocumentLoadWorker@@@ATL@@6BThread@Base@@@	pointer
+100022b4	ATL::CComObject<PhotoDocumentLoadWorker>::`vftable'{for_`Base::Thread'}	pointer
+100022bc	??_7?$CComObject@VPhotoDocumentLoadWorker@@@ATL@@6BIProgressCallback@@@	undefined *
+100022bc	ATL::CComObject<PhotoDocumentLoadWorker>::`vftable'{for_`IProgressCallback'}	undefined *
+100022cc	??_7?$CComObject@VPhotoDocumentLoadWorker@@@ATL@@6BIPhotoDocumentLoadWorker@@@	undefined *
+100022cc	ATL::CComObject<PhotoDocumentLoadWorker>::`vftable'{for_`IPhotoDocumentLoadWorker'}	undefined *
+10002314	??_7?$CComObject@VPhotoDocumentSaveWorker@@@ATL@@6BThread@Base@@@	pointer
+10002314	ATL::CComObject<PhotoDocumentSaveWorker>::`vftable'{for_`Base::Thread'}	pointer
+1000231c	??_7?$CComObject@VPhotoDocumentSaveWorker@@@ATL@@6BIProgressCallback@@@	undefined *
+1000231c	ATL::CComObject<PhotoDocumentSaveWorker>::`vftable'{for_`IProgressCallback'}	undefined *
+1000232c	??_7?$CComObject@VPhotoDocumentSaveWorker@@@ATL@@6BIPhotoDocumentSaveWorker@@@	undefined *
+1000232c	ATL::CComObject<PhotoDocumentSaveWorker>::`vftable'{for_`IPhotoDocumentSaveWorker'}	undefined *
+10002358	??_7File@Base@@6B@	pointer
+10002358	Base::File::`vftable'	pointer
+10002364	??_7PhotoDocument@@6B?$CWindowImpl@VPhotoDocument@@VCWindow@ATL@@V?$CWinTraits@$0FGAAAAAA@$0A@@3@@ATL@@@	undefined *
+10002364	PhotoDocument::`vftable'{for_`ATL::CWindowImpl<PhotoDocument,ATL::CWindow,ATL::CWinTraits<1442840576,0>_>'}	undefined *
+10002374	??_7PhotoDocument@@6BIMultiPage@@@	undefined *
+10002374	PhotoDocument::`vftable'{for_`IMultiPage'}	undefined *
+1000238c	??_7PhotoDocument@@6BIRotateable@@@	undefined *
+1000238c	PhotoDocument::`vftable'{for_`IRotateable'}	undefined *
+100023a4	??_7PhotoDocument@@6BICachedDocument@@@	undefined *
+100023a4	PhotoDocument::`vftable'{for_`ICachedDocument'}	undefined *
+100023b8	??_7PhotoDocument@@6BIPhotoDocument@@@	undefined *
+100023b8	PhotoDocument::`vftable'{for_`IPhotoDocument'}	undefined *
+10002420	??_7PrivateAutoPerfTrace@WPP@@6B@	pointer
+10002420	WPP::PrivateAutoPerfTrace::`vftable'	pointer
+10002424	??_7WorkerGarbageCollector@@6BRefCountBase@Base@@@	pointer
+10002424	WorkerGarbageCollector::`vftable'{for_`Base::RefCountBase'}	pointer
+10002428	??_7WorkerGarbageCollector@@6B?$CWindowImpl@VWorkerGarbageCollector@@VCWindow@ATL@@V?$CWinTraits@$0FGAAAAAA@$0A@@3@@ATL@@@	undefined *
+10002428	WorkerGarbageCollector::`vftable'{for_`ATL::CWindowImpl<WorkerGarbageCollector,ATL::CWindow,ATL::CWinTraits<1442840576,0>_>'}	undefined *
+10002438	??_7PhotoDocumentSaveWorker@@6BThread@Base@@@	pointer
+10002438	PhotoDocumentSaveWorker::`vftable'{for_`Base::Thread'}	pointer
+10002440	??_7PhotoDocumentSaveWorker@@6BIProgressCallback@@@	undefined *
+10002440	PhotoDocumentSaveWorker::`vftable'{for_`IProgressCallback'}	undefined *
+10002450	??_7PhotoDocumentSaveWorker@@6BIPhotoDocumentSaveWorker@@@	undefined *
+10002450	PhotoDocumentSaveWorker::`vftable'{for_`IPhotoDocumentSaveWorker'}	undefined *
+1000247c	??_7Thread@Base@@6B@	pointer
+1000247c	Base::Thread::`vftable'	pointer
+10002484	??_7PhotoDocumentLoadWorker@@6BThread@Base@@@	pointer
+10002484	PhotoDocumentLoadWorker::`vftable'{for_`Base::Thread'}	pointer
+1000248c	??_7PhotoDocumentLoadWorker@@6BIProgressCallback@@@	undefined *
+1000248c	PhotoDocumentLoadWorker::`vftable'{for_`IProgressCallback'}	undefined *
+1000249c	??_7PhotoDocumentLoadWorker@@6BIPhotoDocumentLoadWorker@@@	undefined *
+1000249c	PhotoDocumentLoadWorker::`vftable'{for_`IPhotoDocumentLoadWorker'}	undefined *
+100024e4	??_7?$CComTearOffObject@V?$EnumVariantTearOff@VSlideshowFrameWindow@@@AccPrivate@UIBase@@@ATL@@6B@	undefined *
+100024e4	ATL::CComTearOffObject<UIBase::AccPrivate::EnumVariantTearOff<SlideshowFrameWindow>_>::`vftable'	undefined *
+10002500	?_entries@?1??_GetEntries@?$AccessibleProxy@VSlideshowFrameWindow@@@AccPrivate@UIBase@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU56@B	pointer
+10002500	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_UIBase::AccPrivate::AccessibleProxy<SlideshowFrameWindow>::_GetEntries(void)'::__l2::_entries	pointer
+1000253c	??_7?$CComObject@VSlideshowFrameWindow@@@ATL@@6BCMessageFilter@WTL@@@	pointer
+1000253c	ATL::CComObject<SlideshowFrameWindow>::`vftable'{for_`WTL::CMessageFilter'}	pointer
+10002540	??_7?$CComObject@VSlideshowFrameWindow@@@ATL@@6BIInitializable@@@	undefined *
+10002540	ATL::CComObject<SlideshowFrameWindow>::`vftable'{for_`IInitializable'}	undefined *
+1000254c	??_7?$CComObject@VSlideshowFrameWindow@@@ATL@@6BIEaselFrameInternal@@@	undefined *
+1000254c	ATL::CComObject<SlideshowFrameWindow>::`vftable'{for_`IEaselFrameInternal'}	undefined *
+1000256c	??_7?$CComObject@VSlideshowFrameWindow@@@ATL@@6BIEaselFrameHWnd@@@	undefined *
+1000256c	ATL::CComObject<SlideshowFrameWindow>::`vftable'{for_`IEaselFrameHWnd'}	undefined *
+1000257c	??_7?$CComObject@VSlideshowFrameWindow@@@ATL@@6BIEaselSlideshowFrame@@@	undefined *
+1000257c	ATL::CComObject<SlideshowFrameWindow>::`vftable'{for_`IEaselSlideshowFrame'}	undefined *
+100025b8	??_7?$CComObject@VSlideshowFrameWindow@@@ATL@@6B?$CFrameWindowImpl@VSlideshowFrameWindow@@VCWindow@ATL@@V?$CWinTraits@$0GMPAAAA@$0EABAA@@3@@WTL@@@	undefined *
+100025b8	ATL::CComObject<SlideshowFrameWindow>::`vftable'{for_`WTL::CFrameWindowImpl<SlideshowFrameWindow,ATL::CWindow,ATL::CWinTraits<114229248,262400>_>'}	undefined *
+100025c8	??_7?$CComObject@V?$AccessibleProxy@VSlideshowFrameWindow@@@AccPrivate@UIBase@@@ATL@@6BIAccIdentity@@@	undefined *
+100025c8	ATL::CComObject<UIBase::AccPrivate::AccessibleProxy<SlideshowFrameWindow>_>::`vftable'{for_`IAccIdentity'}	undefined *
+100025d8	??_7?$CComObject@V?$AccessibleProxy@VSlideshowFrameWindow@@@AccPrivate@UIBase@@@ATL@@6B?$IDispatchImpl@UIAccessible@@$1?_GUID_618736e0_3c3d_11cf_810c_00aa00389b71@@3U__s_GUID@@B$1?m_libid@CAtlModule@ATL@@2U_GUID@@A$00$0A@VCComTypeInfoHolder@ATL@@@1@@	undefined *
+100025d8	ATL::CComObject<UIBase::AccPrivate::AccessibleProxy<SlideshowFrameWindow>_>::`vftable'{for_`ATL::IDispatchImpl<IAccessible,&struct___s_GUID_const__GUID_618736e0_3c3d_11cf_810c_00aa00389b71,&public:_static_struct__GUID_ATL::CAtlModule::m_libid,1,0,ATL::CComTypeInfoHolder>'}	undefined *
+1000264c	??_7BufferedPainterBase@GdipUtil@@6B@	pointer
+1000264c	??_7ISplitButtonCallBack@UIControls@@6B@	pointer
+1000264c	??_7CMessageFilter@WTL@@6B@	pointer
+1000264c	GdipUtil::BufferedPainterBase::`vftable'	pointer
+10002650	??_7IEaselFrameInternal@@6B@	undefined *
+10002650	??_7IZoomableEventSink@@6B@	undefined *
+10002650	IEaselFrameInternal::`vftable'	undefined *
+10002670	??_7SlideshowBackgroundWindow@@6B@	undefined *
+10002670	SlideshowBackgroundWindow::`vftable'	undefined *
+10002680	??_7CommandBar@ModularWindow@@6BISplitButtonCallBack@UIControls@@@	pointer
+10002680	??_7?$CComObject@VCommandBar@ModularWindow@@@ATL@@6BISplitButtonCallBack@UIControls@@@	pointer
+10002680	ModularWindow::CommandBar::`vftable'{for_`UIControls::ISplitButtonCallBack'}	pointer
+10002684	??_7?$CComObject@VCommandBar@ModularWindow@@@ATL@@6BITemporaryTaskDisable@ModularWindow@@@	undefined *
+10002684	ATL::CComObject<ModularWindow::CommandBar>::`vftable'{for_`ModularWindow::ITemporaryTaskDisable'}	undefined *
+10002698	??_7?$CComObject@VCommandBar@ModularWindow@@@ATL@@6BIModularWindowUIControlState@@@	undefined *
+10002698	ATL::CComObject<ModularWindow::CommandBar>::`vftable'{for_`IModularWindowUIControlState'}	undefined *
+100026a8	??_7?$CComObject@VCommandBar@ModularWindow@@@ATL@@6BIModularWindowUIControl@@@	undefined *
+100026a8	ATL::CComObject<ModularWindow::CommandBar>::`vftable'{for_`IModularWindowUIControl'}	undefined *
+100026c4	??_7?$CComObject@VCommandBar@ModularWindow@@@ATL@@6BIModularWindowChild@@@	undefined *
+100026c4	ATL::CComObject<ModularWindow::CommandBar>::`vftable'{for_`IModularWindowChild'}	undefined *
+100026ec	??_7?$CComObject@VCommandBar@ModularWindow@@@ATL@@6BIModularWindowHwnd@@@	undefined *
+100026ec	ATL::CComObject<ModularWindow::CommandBar>::`vftable'{for_`IModularWindowHwnd'}	undefined *
+100026fc	??_7?$CComObject@VCommandBar@ModularWindow@@@ATL@@6BIModularWindowBaseChild@@@	undefined *
+100026fc	ATL::CComObject<ModularWindow::CommandBar>::`vftable'{for_`IModularWindowBaseChild'}	undefined *
+10002718	??_7?$CComObject@VCommandBar@ModularWindow@@@ATL@@6B?$CWindowImpl@VCommandBar@ModularWindow@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@4@@1@@	undefined *
+10002718	ATL::CComObject<ModularWindow::CommandBar>::`vftable'{for_`ATL::CWindowImpl<ModularWindow::CommandBar,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>'}	undefined *
+1000272c	??_7?$CComObject@VPagePane@@@ATL@@6BIModularWindowUIControl@@@	undefined *
+1000272c	ATL::CComObject<PagePane>::`vftable'{for_`IModularWindowUIControl'}	undefined *
+10002748	??_7?$CComObject@VPagePane@@@ATL@@6BIModularWindowChild@@@	undefined *
+10002748	ATL::CComObject<PagePane>::`vftable'{for_`IModularWindowChild'}	undefined *
+10002770	??_7?$CComObject@VPagePane@@@ATL@@6BIModularWindowHwnd@@@	undefined *
+10002770	ATL::CComObject<PagePane>::`vftable'{for_`IModularWindowHwnd'}	undefined *
+10002780	??_7?$CComObject@VPagePane@@@ATL@@6BIModularWindowBaseChild@@@	undefined *
+10002780	ATL::CComObject<PagePane>::`vftable'{for_`IModularWindowBaseChild'}	undefined *
+1000279c	??_7?$CComObject@VPagePane@@@ATL@@6B?$CWindowImpl@VPagePane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@1@@	undefined *
+1000279c	ATL::CComObject<PagePane>::`vftable'{for_`ATL::CWindowImpl<PagePane,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>'}	undefined *
+100027b0	??_7?$CComObject@VNavigationPane@@@ATL@@6BIModularWindowUIControl@@@	undefined *
+100027b0	ATL::CComObject<NavigationPane>::`vftable'{for_`IModularWindowUIControl'}	undefined *
+100027cc	??_7?$CComObject@VNavigationPane@@@ATL@@6BINavigationPane@@@	undefined *
+100027cc	ATL::CComObject<NavigationPane>::`vftable'{for_`INavigationPane'}	undefined *
+100027f8	??_7?$CComObject@VNavigationPane@@@ATL@@6BIModularWindowHwnd@@@	undefined *
+100027f8	ATL::CComObject<NavigationPane>::`vftable'{for_`IModularWindowHwnd'}	undefined *
+10002808	??_7?$CComObject@VNavigationPane@@@ATL@@6BIModularWindowBaseChild@@@	undefined *
+10002808	ATL::CComObject<NavigationPane>::`vftable'{for_`IModularWindowBaseChild'}	undefined *
+10002824	??_7?$CComObject@VNavigationPane@@@ATL@@6B?$CWindowImpl@VNavigationPane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@1@@	undefined *
+10002824	ATL::CComObject<NavigationPane>::`vftable'{for_`ATL::CWindowImpl<NavigationPane,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>'}	undefined *
+10002838	??_7?$WmPaintBufferedPainter@VBufferedPainterOnGlass@GdipUtil@@@GdipUtil@@6B@	pointer
+10002838	??_7BufferedPainterOnGlass@GdipUtil@@6B@	pointer
+10002838	GdipUtil::WmPaintBufferedPainter<GdipUtil::BufferedPainterOnGlass>::`vftable'	pointer
+1000283c	?_entries@?1??_GetEntries@PagePane@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+1000283c	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_PagePane::_GetEntries(void)'::__l2::_entries	pointer
+1000286c	?_entries@?1??_GetEntries@NavigationPane@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+1000286c	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_NavigationPane::_GetEntries(void)'::__l2::_entries	pointer
+100028a8	?_entries@?1??_GetEntries@CommandBar@ModularWindow@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU45@B	pointer
+100028a8	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ModularWindow::CommandBar::_GetEntries(void)'::__l2::_entries	pointer
+100028fc	??_7?$CComObject@VPaintContextHWnd@@@ATL@@6BIInitializable@@@	undefined *
+100028fc	ATL::CComObject<PaintContextHWnd>::`vftable'{for_`IInitializable'}	undefined *
+10002908	??_7?$CComObject@VPaintContextHWnd@@@ATL@@6BIPaintContextHWnd@@@	undefined *
+10002908	ATL::CComObject<PaintContextHWnd>::`vftable'{for_`IPaintContextHWnd'}	undefined *
+10002920	??_7?$CComObject@VPrintContextHWnd@@@ATL@@6BIInitializable@@@	undefined *
+10002920	ATL::CComObject<PrintContextHWnd>::`vftable'{for_`IInitializable'}	undefined *
+1000292c	??_7?$CComObject@VPrintContextHWnd@@@ATL@@6BIPrintContextHWnd@@@	undefined *
+1000292c	ATL::CComObject<PrintContextHWnd>::`vftable'{for_`IPrintContextHWnd'}	undefined *
+10002940	??_7CMessageLoop@WTL@@6B@	pointer
+10002940	WTL::CMessageLoop::`vftable'	pointer
+10002948	??_7AssociatedAppInfo@OpenWithHelper@@6B@	pointer
+10002948	OpenWithHelper::AssociatedAppInfo::`vftable'	pointer
+1000294c	??_7IconFromShellCache@UIBase@@6B@	undefined *
+1000294c	UIBase::IconFromShellCache::`vftable'	undefined *
+10002960	??_7Icon@UIBase@@6B@	undefined *
+10002960	UIBase::Icon::`vftable'	undefined *
+10002974	??_7?$CComTearOffObject@V?$EnumVariantTearOff@VButtonEx@UIControls@@@AccPrivate@UIBase@@@ATL@@6B@	undefined *
+10002974	ATL::CComTearOffObject<UIBase::AccPrivate::EnumVariantTearOff<UIControls::ButtonEx>_>::`vftable'	undefined *
+10002990	?_entries@?1??_GetEntries@?$AccessibleProxy@VButtonEx@UIControls@@@AccPrivate@UIBase@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU56@B	pointer
+10002990	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_UIBase::AccPrivate::AccessibleProxy<UIControls::ButtonEx>::_GetEntries(void)'::__l2::_entries	pointer
+100029cc	??_7?$CComObject@V?$AccessibleProxy@VButtonEx@UIControls@@@AccPrivate@UIBase@@@ATL@@6BIAccIdentity@@@	undefined *
+100029cc	ATL::CComObject<UIBase::AccPrivate::AccessibleProxy<UIControls::ButtonEx>_>::`vftable'{for_`IAccIdentity'}	undefined *
+100029dc	??_7?$CComObject@V?$AccessibleProxy@VButtonEx@UIControls@@@AccPrivate@UIBase@@@ATL@@6B?$IDispatchImpl@UIAccessible@@$1?_GUID_618736e0_3c3d_11cf_810c_00aa00389b71@@3U__s_GUID@@B$1?m_libid@CAtlModule@ATL@@2U_GUID@@A$00$0A@VCComTypeInfoHolder@ATL@@@1@@	undefined *
+100029dc	ATL::CComObject<UIBase::AccPrivate::AccessibleProxy<UIControls::ButtonEx>_>::`vftable'{for_`ATL::IDispatchImpl<IAccessible,&struct___s_GUID_const__GUID_618736e0_3c3d_11cf_810c_00aa00389b71,&public:_static_struct__GUID_ATL::CAtlModule::m_libid,1,0,ATL::CComTypeInfoHolder>'}	undefined *
+10002a50	??_7?$ButtonExTransparentBack@VCommandBarButton@@@UIControls@@6BWantWmMouseLeave@UIBase@@@	pointer
+10002a50	UIControls::ButtonExTransparentBack<CommandBarButton>::`vftable'{for_`UIBase::WantWmMouseLeave'}	pointer
+10002a54	??_7?$ButtonExTransparentBack@VCommandBarButton@@@UIControls@@6BShowFocusSetter@UIBase@@@	pointer
+10002a54	UIControls::ButtonExTransparentBack<CommandBarButton>::`vftable'{for_`UIBase::ShowFocusSetter'}	pointer
+10002a58	??_7?$ButtonExTransparentBack@VCommandBarButton@@@UIControls@@6B?$CWindowImpl@VButtonEx@UIControls@@VCWindow@ATL@@V?$CWinTraits@$0FEABAAAA@$0A@@4@@ATL@@@	undefined *
+10002a58	UIControls::ButtonExTransparentBack<CommandBarButton>::`vftable'{for_`ATL::CWindowImpl<UIControls::ButtonEx,ATL::CWindow,ATL::CWinTraits<1409351680,0>_>'}	undefined *
+10002a80	??_7CommandBar@ModularWindow@@6BITemporaryTaskDisable@1@@	undefined *
+10002a80	ModularWindow::CommandBar::`vftable'{for_`ModularWindow::ITemporaryTaskDisable'}	undefined *
+10002a94	??_7CommandBar@ModularWindow@@6BIModularWindowUIControlState@@@	undefined *
+10002a94	ModularWindow::CommandBar::`vftable'{for_`IModularWindowUIControlState'}	undefined *
+10002aa4	??_7CommandBar@ModularWindow@@6BIModularWindowUIControl@@@	undefined *
+10002aa4	ModularWindow::CommandBar::`vftable'{for_`IModularWindowUIControl'}	undefined *
+10002ac0	??_7CommandBar@ModularWindow@@6BIModularWindowChild@@@	undefined *
+10002ac0	ModularWindow::CommandBar::`vftable'{for_`IModularWindowChild'}	undefined *
+10002ae8	??_7CommandBar@ModularWindow@@6BIModularWindowBaseChild@@@	undefined *
+10002ae8	ModularWindow::CommandBar::`vftable'{for_`IModularWindowBaseChild'}	undefined *
+10002b04	??_7CommandBar@ModularWindow@@6B?$CWindowImpl@VCommandBar@ModularWindow@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@4@@ATL@@@	undefined *
+10002b04	ModularWindow::CommandBar::`vftable'{for_`ATL::CWindowImpl<ModularWindow::CommandBar,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>'}	undefined *
+10002b18	??_7ContextMenu@ModularWindow@@6BITemporaryTaskDisable@1@@	undefined *
+10002b18	ModularWindow::ContextMenu::`vftable'{for_`ModularWindow::ITemporaryTaskDisable'}	undefined *
+10002b2c	??_7ContextMenu@ModularWindow@@6BIModularWindowUIControl@@@	undefined *
+10002b2c	ModularWindow::ContextMenu::`vftable'{for_`IModularWindowUIControl'}	undefined *
+10002b48	??_7ContextMenu@ModularWindow@@6BRefCountBaseMultiThreaded@Base@@@	pointer
+10002b48	ModularWindow::ContextMenu::`vftable'{for_`Base::RefCountBaseMultiThreaded'}	pointer
+10002b4c	??_7ContextMenu@ModularWindow@@6B?$CWindowImpl@VContextMenu@ModularWindow@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@4@@ATL@@@	undefined *
+10002b4c	ModularWindow::ContextMenu::`vftable'{for_`ATL::CWindowImpl<ModularWindow::ContextMenu,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>'}	undefined *
+10002b5c	??_7?$CComObject@VNavigationBar@@@ATL@@6BIModularWindowUIControl@@@	undefined *
+10002b5c	ATL::CComObject<NavigationBar>::`vftable'{for_`IModularWindowUIControl'}	undefined *
+10002b78	??_7?$CComObject@VNavigationBar@@@ATL@@6BIZoomableEventSink@@@	undefined *
+10002b78	ATL::CComObject<NavigationBar>::`vftable'{for_`IZoomableEventSink'}	undefined *
+10002b98	??_7?$CComObject@VNavigationBar@@@ATL@@6BINavigationBar@@@	undefined *
+10002b98	ATL::CComObject<NavigationBar>::`vftable'{for_`INavigationBar'}	undefined *
+10002bcc	??_7?$CComObject@VNavigationBar@@@ATL@@6BIModularWindowHwnd@@@	undefined *
+10002bcc	ATL::CComObject<NavigationBar>::`vftable'{for_`IModularWindowHwnd'}	undefined *
+10002bdc	??_7?$CComObject@VNavigationBar@@@ATL@@6BIModularWindowBaseChild@@@	undefined *
+10002bdc	ATL::CComObject<NavigationBar>::`vftable'{for_`IModularWindowBaseChild'}	undefined *
+10002bf8	??_7?$CComObject@VNavigationBar@@@ATL@@6B?$CWindowImpl@VNavigationBar@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@1@@	undefined *
+10002bf8	ATL::CComObject<NavigationBar>::`vftable'{for_`ATL::CWindowImpl<NavigationBar,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>'}	undefined *
+10002c10	?_entries@?1??_GetEntries@NavigationBar@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10002c10	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_NavigationBar::_GetEntries(void)'::__l2::_entries	pointer
+10002c58	??_7INavigationBar@@6B@	undefined *
+10002c58	INavigationBar::`vftable'	undefined *
+10002c8c	??_7?$ButtonExTransparentBack@VNavBarBitMapOnlyButton@@@UIControls@@6BWantWmMouseLeave@UIBase@@@	pointer
+10002c8c	UIControls::ButtonExTransparentBack<NavBarBitMapOnlyButton>::`vftable'{for_`UIBase::WantWmMouseLeave'}	pointer
+10002c90	??_7?$ButtonExTransparentBack@VNavBarBitMapOnlyButton@@@UIControls@@6BShowFocusSetter@UIBase@@@	pointer
+10002c90	UIControls::ButtonExTransparentBack<NavBarBitMapOnlyButton>::`vftable'{for_`UIBase::ShowFocusSetter'}	pointer
+10002c94	??_7?$ButtonExTransparentBack@VNavBarBitMapOnlyButton@@@UIControls@@6B?$CWindowImpl@VButtonEx@UIControls@@VCWindow@ATL@@V?$CWinTraits@$0FEABAAAA@$0A@@4@@ATL@@@	undefined *
+10002c94	UIControls::ButtonExTransparentBack<NavBarBitMapOnlyButton>::`vftable'{for_`ATL::CWindowImpl<UIControls::ButtonEx,ATL::CWindow,ATL::CWinTraits<1409351680,0>_>'}	undefined *
+10002cbc	??_7ButtonEx@UIControls@@6BWantWmMouseLeave@UIBase@@@	pointer
+10002cbc	??_7BitMapOnlyButtonTransparentBack@UIControls@@6BWantWmMouseLeave@UIBase@@@	pointer
+10002cbc	UIControls::ButtonEx::`vftable'{for_`UIBase::WantWmMouseLeave'}	pointer
+10002cc0	??_7BitMapOnlyButtonTransparentBack@UIControls@@6BShowFocusSetter@UIBase@@@	pointer
+10002cc0	??_7ButtonEx@UIControls@@6BShowFocusSetter@UIBase@@@	pointer
+10002cc0	UIControls::BitMapOnlyButtonTransparentBack::`vftable'{for_`UIBase::ShowFocusSetter'}	pointer
+10002cc4	??_7BitMapOnlyButtonTransparentBack@UIControls@@6B?$CWindowImpl@VButtonEx@UIControls@@VCWindow@ATL@@V?$CWinTraits@$0FEABAAAA@$0A@@4@@ATL@@@	undefined *
+10002cc4	UIControls::BitMapOnlyButtonTransparentBack::`vftable'{for_`ATL::CWindowImpl<UIControls::ButtonEx,ATL::CWindow,ATL::CWinTraits<1409351680,0>_>'}	undefined *
+10002cec	??_7?$StaticTextExTransparentBack@VPaneStaticText@@@UIControls@@6B@	undefined *
+10002cec	UIControls::StaticTextExTransparentBack<PaneStaticText>::`vftable'	undefined *
+10002d04	??_7ShowFocusSetter@UIBase@@6B@	pointer
+10002d04	UIBase::ShowFocusSetter::`vftable'	pointer
+10002d08	??_7WantWmMouseLeave@UIBase@@6B@	pointer
+10002d08	UIBase::WantWmMouseLeave::`vftable'	pointer
+10002d0c	??_7?$CComObject@V?$CComEnum@UIEnumVARIANT@@$1?IID_IEnumVARIANT@@3U_GUID@@BUtagVARIANT@@V?$_Copy@UtagVARIANT@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@6B@	undefined *
+10002d0c	ATL::CComObject<ATL::CComEnum<IEnumVARIANT,&struct__GUID_const_IID_IEnumVARIANT,tagVARIANT,ATL::_Copy<tagVARIANT>,ATL::CComMultiThreadModel>_>::`vftable'	undefined *
+10002d2c	??_7ButtonEx@UIControls@@6B?$CWindowImpl@VButtonEx@UIControls@@VCWindow@ATL@@V?$CWinTraits@$0FEABAAAA@$0A@@4@@ATL@@@	undefined *
+10002d2c	UIControls::ButtonEx::`vftable'{for_`ATL::CWindowImpl<UIControls::ButtonEx,ATL::CWindow,ATL::CWinTraits<1409351680,0>_>'}	undefined *
+10002d54	??_7SplitButtonEx@UIControls@@6BWantWmMouseLeave@UIBase@@@	pointer
+10002d54	UIControls::SplitButtonEx::`vftable'{for_`UIBase::WantWmMouseLeave'}	pointer
+10002d58	??_7SplitButtonEx@UIControls@@6BShowFocusSetter@UIBase@@@	pointer
+10002d58	UIControls::SplitButtonEx::`vftable'{for_`UIBase::ShowFocusSetter'}	pointer
+10002d5c	??_7SplitButtonEx@UIControls@@6B?$CWindowImpl@VButtonEx@UIControls@@VCWindow@ATL@@V?$CWinTraits@$0FEABAAAA@$0A@@4@@ATL@@@	undefined *
+10002d5c	UIControls::SplitButtonEx::`vftable'{for_`ATL::CWindowImpl<UIControls::ButtonEx,ATL::CWindow,ATL::CWinTraits<1409351680,0>_>'}	undefined *
+10002d84	??_7PopupSlider@UIControls@@6B@	undefined *
+10002d84	UIControls::PopupSlider::`vftable'	undefined *
+10002d94	??_7PopupSliderTrackBar@UIControlsPrivate@@6B@	undefined *
+10002d94	UIControlsPrivate::PopupSliderTrackBar::`vftable'	undefined *
+10002da4	??_7StaticTextEx@UIControls@@6B@	undefined *
+10002da4	UIControls::StaticTextEx::`vftable'	undefined *
+10002dbc	??_7CRotateThreadProc@@6B@	pointer
+10002dbc	CRotateThreadProc::`vftable'	pointer
+10002dc4	??_7CRunVerbOnThread@@6B@	pointer
+10002dc4	CRunVerbOnThread::`vftable'	pointer
+10002e88	??_7CReadOnlyStreamOnStaticMemory@@6BRefCountBase@Base@@@	pointer
+10002e88	CReadOnlyStreamOnStaticMemory::`vftable'{for_`Base::RefCountBase'}	pointer
+10002e8c	??_7CReadOnlyStreamOnStaticMemory@@6BIStream@@@	undefined *
+10002e8c	CReadOnlyStreamOnStaticMemory::`vftable'{for_`IStream'}	undefined *
+10002ec4	??_7TempFile@Base@@6B@	undefined *
+10002ec4	Base::TempFile::`vftable'	undefined *
+10002ed0	?_entries@?1??_GetEntries@CComClassFactory@ATL@@SGPBU_ATL_INTMAP_ENTRY@3@XZ@4QBU43@B	pointer
+10002ed0	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ATL::CComClassFactory::_GetEntries(void)'::__l2::_entries	pointer
+10002ee8	?_entries@?1??_GetEntries@CAutoplay@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10002ee8	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_CAutoplay::_GetEntries(void)'::__l2::_entries	pointer
+10002f00	?_entries@?1??_GetEntries@CVideoVerbs@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10002f00	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_CVideoVerbs::_GetEntries(void)'::__l2::_entries	pointer
+10002f40	?_entries@?1??_GetEntries@CPhotoVerbs@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10002f40	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_CPhotoVerbs::_GetEntries(void)'::__l2::_entries	pointer
+10002f88	?_entries@?1??_GetEntries@SlideshowUserInterface@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10002f88	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_SlideshowUserInterface::_GetEntries(void)'::__l2::_entries	pointer
+10002fe8	?_entries@?1??_GetEntries@ModeControlCommon@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10002fe8	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ModeControlCommon::_GetEntries(void)'::__l2::_entries	pointer
+1000300c	?_entries@?1??_GetEntries@ShellEaselDropTarget@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+1000300c	?_entries@?1??_GetEntries@ShellEaselLocalServer@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+1000300c	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ShellEaselDropTarget::_GetEntries(void)'::__l2::_entries	pointer
+10003040	?map@?1??HKeyFromString@CRegParser@ATL@@KGPAUHKEY__@@PAG@Z@4QBUkeymap@?1??123@KGPAU4@0@Z@B	pointer
+10003040	`protected:_static_struct_HKEY__*___stdcall_ATL::CRegParser::HKeyFromString(unsigned_short*)'::__l2::map	pointer
+100030b0	?map@?1??VTFromRegType@CRegParser@ATL@@KGHPBGAAG@Z@4QBUtypemap@?1??123@KGH01@Z@B	pointer
+100030b0	`protected:_static_int___stdcall_ATL::CRegParser::VTFromRegType(unsigned_short_const*,unsigned_short&)'::__l2::map	pointer
+100030d0	?rgszNeverDelete@CRegParser@ATL@@1QBQBGB	pointer
+100030d0	ATL::CRegParser::rgszNeverDelete	pointer
+10003100	?_entries@?1??_GetEntries@ShellEasel@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10003100	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ShellEasel::_GetEntries(void)'::__l2::_entries	pointer
+1000313c	?_entries@?1??_GetEntries@ShellHost@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+1000313c	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ShellHost::_GetEntries(void)'::__l2::_entries	pointer
+10003160	?_entries@?1??_GetEntries@ShellListManager@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10003160	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ShellListManager::_GetEntries(void)'::__l2::_entries	pointer
+1000319c	?_entries@?1??_GetEntries@ShellListIterator@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+1000319c	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ShellListIterator::_GetEntries(void)'::__l2::_entries	pointer
+100031cc	?_entries@?1??_GetEntries@ShellVideoPhodeo@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+100031cc	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ShellVideoPhodeo::_GetEntries(void)'::__l2::_entries	pointer
+10003208	?_entries@?1??_GetEntries@ShellImagePhodeo@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10003208	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ShellImagePhodeo::_GetEntries(void)'::__l2::_entries	pointer
+10003244	?_entries@?1??_GetEntries@LightweightFrameWindow@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10003244	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_LightweightFrameWindow::_GetEntries(void)'::__l2::_entries	pointer
+10003280	?_entries@?1??_GetEntries@ModularWindowClient@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10003280	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ModularWindowClient::_GetEntries(void)'::__l2::_entries	pointer
+10003298	?_entries@?1??_GetEntries@LockObject@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10003298	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_LockObject::_GetEntries(void)'::__l2::_entries	pointer
+100032b0	?_entries@?1??_GetEntries@TweakerDisplay@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+100032b0	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_TweakerDisplay::_GetEntries(void)'::__l2::_entries	pointer
+10003328	?_entries@?1??_GetEntries@SimpleSlideshowDisplay@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10003328	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_SimpleSlideshowDisplay::_GetEntries(void)'::__l2::_entries	pointer
+10003364	?_entries@?1??_GetEntries@PhotoMediaHandler@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10003364	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_PhotoMediaHandler::_GetEntries(void)'::__l2::_entries	pointer
+1000337c	?_entries@?1??_GetEntries@MediaHandlerFrame@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	_ATL_INTMAP_ENTRY *
+1000337c	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_MediaHandlerFrame::_GetEntries(void)'::__l2::_entries	_ATL_INTMAP_ENTRY *
+10003394	?_entries@?1??_GetEntries@?$BaseChildImpl@VPhotoMediaHandlerCanvas@@V?$CWindowImpl@VPhotoMediaHandlerCanvas@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0A@@3@@ATL@@@ModularWindow@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU45@B	pointer
+10003394	?_entries@?1??_GetEntries@?$BaseChildImpl@VNavigationPane@@V?$CWindowImpl@VNavigationPane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU45@B	pointer
+10003394	?_entries@?1??_GetEntries@?$BaseChildImpl@VPagePane@@V?$CWindowImpl@VPagePane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU45@B	pointer
+10003394	?_entries@?1??_GetEntries@?$BaseChildImpl@VNavigationBar@@V?$CWindowImpl@VNavigationBar@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU45@B	pointer
+10003394	?_entries@?1??_GetEntries@?$BaseChildImpl@VCommandBar@ModularWindow@@V?$CWindowImpl@VCommandBar@ModularWindow@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@4@@ATL@@@ModularWindow@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU45@B	pointer
+10003394	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ModularWindow::BaseChildImpl<PhotoMediaHandlerCanvas,ATL::CWindowImpl<PhotoMediaHandlerCanvas,ATL::CWindow,ATL::CWinTraits<1107296256,0>_>_>::_GetEntries(void)'::__l2::_entries	pointer
+100033b8	?_entries@?1??_GetEntries@PhotoDocument@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+100033b8	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_PhotoDocument::_GetEntries(void)'::__l2::_entries	pointer
+1000340c	?_entries@?1??_GetEntries@PhotoDocumentSaveWorker@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+1000340c	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_PhotoDocumentSaveWorker::_GetEntries(void)'::__l2::_entries	pointer
+1000343c	?_entries@?1??_GetEntries@PhotoDocumentLoadWorker@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+1000343c	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_PhotoDocumentLoadWorker::_GetEntries(void)'::__l2::_entries	pointer
+1000346c	?_entries@?1??_GetEntries@?$EnumVariantTearOff@VSlideshowFrameWindow@@@AccPrivate@UIBase@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU56@B	pointer
+1000346c	?_entries@?1??_GetEntries@?$EnumVariantTearOff@VButtonEx@UIControls@@@AccPrivate@UIBase@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU56@B	pointer
+1000346c	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_UIBase::AccPrivate::EnumVariantTearOff<SlideshowFrameWindow>::_GetEntries(void)'::__l2::_entries	pointer
+10003484	?_entries@?1??_GetEntries@SlideshowFrameWindow@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+10003484	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_SlideshowFrameWindow::_GetEntries(void)'::__l2::_entries	pointer
+100034b4	?_entries@?1??_GetEntries@PrintContextHWnd@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	_ATL_INTMAP_ENTRY *
+100034b4	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_PrintContextHWnd::_GetEntries(void)'::__l2::_entries	_ATL_INTMAP_ENTRY *
+100034e4	?_entries@?1??_GetEntries@PaintContextHWnd@@SGPBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B	pointer
+100034e4	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_PaintContextHWnd::_GetEntries(void)'::__l2::_entries	pointer
+10003574	?_entries@?1??_GetEntries@?$CComEnum@UIEnumVARIANT@@$1?IID_IEnumVARIANT@@3U_GUID@@BUtagVARIANT@@V?$_Copy@UtagVARIANT@@@ATL@@VCComMultiThreadModel@6@@ATL@@SGPBU_ATL_INTMAP_ENTRY@3@XZ@4QBU43@B	pointer
+10003574	`public:_static_struct_ATL::_ATL_INTMAP_ENTRY_const*___stdcall_ATL::CComEnum<IEnumVARIANT,&struct__GUID_const_IID_IEnumVARIANT,tagVARIANT,ATL::_Copy<tagVARIANT>,ATL::CComMultiThreadModel>::_GetEntries(void)'::__l2::_entries	pointer
+100035ac	__tls_used	IMAGE_THUNK_DATA32
+100035c4	??_R4type_info@@6B@	RTTICompleteObjectLocator
+100035c4	type_info::RTTI_Complete_Object_Locator	RTTICompleteObjectLocator
+100035c4	type_info::`RTTI_Complete_Object_Locator'	RTTICompleteObjectLocator
+100035d8	??_R3type_info@@8	RTTIClassHierarchyDescriptor
+100035d8	type_info::RTTI_Class_Hierarchy_Descriptor	RTTIClassHierarchyDescriptor
+100035d8	type_info::`RTTI_Class_Hierarchy_Descriptor'	RTTIClassHierarchyDescriptor
+100035e8	??_R2type_info@@8	RTTIBaseClassDescriptor *[1]
+100035e8	type_info::RTTI_Base_Class_Array	RTTIBaseClassDescriptor *[1]
+100035e8	type_info::`RTTI_Base_Class_Array'	RTTIBaseClassDescriptor *[1]
+100035f0	??_R1A@?0A@EA@type_info@@8	RTTIBaseClassDescriptor
+100035f0	type_info::RTTI_Base_Class_Descriptor_at_(0,-1,0,64)	RTTIBaseClassDescriptor
+100035f0	type_info::`RTTI_Base_Class_Descriptor_at_(0,-1,0,64)'	RTTIBaseClassDescriptor
+1000360c	___xc_a	undefined
+1000367c	___xc_z	undefined
+10003680	___xi_a	undefined
+10003684	___PLEASE_LINK_WITH_legacy_stdio_wide_specifiers.lib	undefined *
+10003688	___scrt_stdio_legacy_msvcrt_compatibility	undefined *
+10003690	___xi_z	undefined
+10003694	___xl_a	undefined
+10003698	___xl_z	undefined
+1000369c	___xp_a	undefined
+100036a0	___xp_z	undefined
+100036a4	___xt_a	undefined
+100036a8	___xt_z	undefined
+100036ac	GuardCFFunctionTable	GuardCfgTableEntry[1125]
+100036ac	___guard_fids_table	GuardCfgTableEntry[1125]
+10004ca8	GuardCFAddressTakenIatTable	ImageBaseOffset32
+10004ca8	___guard_iat_table	ImageBaseOffset32
+10004cb0	__pDefaultRawDllMain	undefined4
+10004cb0	__pRawDllMain	undefined4
+10004cc0	__sz_PhotoBase_dll	TerminatedCString
+10004cd0	_GUID_NULL	undefined4
+10004ce0	_IID_IAccessible	undefined
+10004cf0	_CLSID_StdComponentCategoriesMgr	undefined
+10004d00	??_C@_1EC@JIJBPKFM@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@	unicode
+10004d00	u_api-ms-win-core	unicode
+10004d44	??_C@_1BK@MGMFAEKH@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@	unicode
+10004d44	u_kernel32.dll	unicode
+10004d60	??_C@_0BJ@JEBJOJFJ@SleepConditionVariableCS@	TerminatedCString
+10004d60	s_SleepConditionVariableCS	TerminatedCString
+10004d7c	??_C@_0BJ@PGPPEPCC@WakeAllConditionVariable@	TerminatedCString
+10004d7c	s_WakeAllConditionVariable	TerminatedCString
+10004d98	_CLSID_FTItemContainer	undefined
+10004da8	_IID_IFolderView	
+10004db8	_CLSID_NamespaceWalker	undefined
+10004dc8	_IID_ISequentialStream	undefined4
+10004dd8	_IID_IStream	undefined4
+10004de8	_IID_IDataObject	undefined
+10004df8	_IID_IEnumVARIANT	undefined
+10004e08	_IID_IUnknown	undefined4
+10004e18	_IID_IClassFactory	undefined
+10004e28	_CLSID_CDBurn	undefined
+10004e38	_CLSID_PublishDropTarget	
+10004e48	_IID_IDropTarget	undefined
+10004e58	_IID_IWICBitmapEncoderInfo	undefined
+10004e68	??_C@_17LLMMEOJD@?$AAV?$AAa?$AAl@	unicode
+10004e68	u_Val	unicode
+10004e70	??_C@_1BI@JFAIJMHL@?$AAF?$AAo?$AAr?$AAc?$AAe?$AAR?$AAe?$AAm?$AAo?$AAv?$AAe@	unicode
+10004e70	u_ForceRemove	unicode
+10004e88	??_C@_1BC@GCKHIPE@?$AAN?$AAo?$AAR?$AAe?$AAm?$AAo?$AAv?$AAe@	unicode
+10004e88	u_NoRemove	unicode
+10004e9c	??_C@_1O@JDLOHAN@?$AAD?$AAe?$AAl?$AAe?$AAt?$AAe@	unicode
+10004e9c	u_Delete	unicode
+10004eac	_CLSID_StdGlobalInterfaceTable	undefined
+10004ebc	??_C@_1CA@MBLECNJJ@?$AAP?$AAh?$AAo?$AAt?$AAo?$AAV?$AAi?$AAe?$AAw?$AAe?$AAr?$AA?4?$AAd?$AAl?$AAl@	unicode
+10004ebc	u_PhotoViewer.dll	unicode
+10004edc	__GUID_00000001_0000_0000_c000_000000000046	undefined
+10004eec	__GUID_0002e012_0000_0000_c000_000000000046	undefined
+10004efc	??_C@_1CK@IFBKBFAA@?$AA?2?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAd?$AA?5?$AAC?$AAa?$AAt?$AAe?$AAg@	unicode
+10004efc	u_\Required_Categ	unicode
+10004f28	??_C@_1O@FHBGLCIO@?$AAC?$AAL?$AAS?$AAI?$AAD?$AA?2@	unicode
+10004f28	u_CLSID\	unicode
+10004f38	??_C@_1DA@BIHALFED@?$AA?2?$AAI?$AAm?$AAp?$AAl?$AAe?$AAm?$AAe?$AAn?$AAt?$AAe?$AAd?$AA?5?$AAC?$AAa@	unicode
+10004f38	u_\Implemented_Ca	unicode
+10004f68	__GUID_00000146_0000_0000_c000_000000000046	undefined
+10004f78	??_C@_11LOCGONAA@@	unicode
+10004f78	u_	unicode
+10004f7c	??_C@_1M@PPPPCDEP@?$AAA?$AAP?$AAP?$AAI?$AAD@	unicode
+10004f7c	u_APPID	unicode
+10004f88	_WPP_ThisDir_CTLGUID_COMPONENTNAMEPerfTraceProvider	
+10004f98	_WPP_ThisDir_CTLGUID_COMPONENTNAMEDebugTraceProvider	
+10004fa8	_PIX_PHOTOVIEWER_PERF_TRACE_GUID	undefined
+10004fb8	__GUID_bddacb60_7657_47ae_8445_d23e1acf82ae	
+10004fc8	__GUID_000214e8_0000_0000_c000_000000000046	undefined
+10004fd8	__GUID_000214e4_0000_0000_c000_000000000046	undefined
+10004fe8	_CLSID_AutoplayForViewer	undefined
+10004ff8	_CLSID_VideoVerbs	undefined
+10005008	_CLSID_PhotoVerbs	undefined
+10005018	__GUID_15cb63b9_92cb_407b_b526_2613a856cc52	undefined
+10005028	__GUID_97d6c7b1_1dc4_4f38_a31f_ac997c312419	undefined
+10005038	__GUID_c707fcb0_3c02_49e1_93f8_78bccc804e9c	undefined
+10005048	__GUID_998e00f7_4c8a_4cb1_b36c_7fdb8dc629a2	undefined
+10005058	__GUID_86990ff0_57f1_4b17_9bdf_35ecb633f1e0	undefined
+10005068	__GUID_949a033b_54a1_40a7_bb74_e99ad7ebbd62	undefined
+10005078	__GUID_01fd2293_b283_11d9_aa5a_00065b846093	undefined
+10005088	__GUID_01fd2292_b283_11d9_aa5a_00065b846093	undefined
+10005098	__GUID_3f37c70a_572d_46f9_8196_de5dde354783	undefined
+100050a8	__GUID_1953bd18_d2ec_4b6f_bc38_e1679ef3ccc9	
+100050b8	__GUID_400632ba_9f57_43c4_a1e6_52110fd2535a	undefined
+100050c8	__GUID_9ec7fdc9_f499_4b8f_8ee0_1935d1e82ff8	undefined
+100050d8	_CLSID_SlideshowUserInterface	undefined
+100050e8	__GUID_090ae93b_d270_4a65_8afb_fdbf9368b627	undefined
+100050f8	__GUID_6cad8ed6_f0f8_48a5_aeb5_b461044e29ee	undefined
+10005108	??_C@_1O@MNLDABAF@?$AAM?$AAo?$AAd?$AAu?$AAl?$AAe@	unicode
+10005108	u_Module	unicode
+10005118	??_C@_1BG@JBACFMF@?$AAM?$AAo?$AAd?$AAu?$AAl?$AAe?$AA_?$AAR?$AAa?$AAw@	unicode
+10005118	u_Module_Raw	unicode
+10005130	??_C@_1BC@KAILKFFG@?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY@	unicode
+10005130	u_REGISTRY	unicode
+10005144	??_C@_19NCHLBIN@?$AAH?$AAK?$AAC?$AAR@	unicode
+10005144	u_HKCR	unicode
+10005150	??_C@_19JAPAIJDE@?$AAH?$AAK?$AAC?$AAU@	unicode
+10005150	u_HKCU	unicode
+1000515c	??_C@_19PEALEEJB@?$AAH?$AAK?$AAL?$AAM@	unicode
+1000515c	u_HKLM	unicode
+10005168	??_C@_17PJOJPMPB@?$AAH?$AAK?$AAU@	unicode
+10005168	u_HKU	unicode
+10005170	??_C@_19PNBHMJPL@?$AAH?$AAK?$AAP?$AAD@	unicode
+10005170	u_HKPD	unicode
+1000517c	??_C@_19GFFAIJHG@?$AAH?$AAK?$AAD?$AAD@	unicode
+1000517c	u_HKDD	unicode
+10005188	??_C@_19OFICIBHH@?$AAH?$AAK?$AAC?$AAC@	unicode
+10005188	u_HKCC	unicode
+10005194	??_C@_1CE@PACHPJFI@?$AAH?$AAK?$AAE?$AAY?$AA_?$AAC?$AAL?$AAA?$AAS?$AAS?$AAE?$AAS?$AA_?$AAR?$AAO@	unicode
+10005194	u_HKEY_CLASSES_RO	unicode
+100051b8	??_C@_1CE@HLHNCBPM@?$AAH?$AAK?$AAE?$AAY?$AA_?$AAC?$AAU?$AAR?$AAR?$AAE?$AAN?$AAT?$AA_?$AAU?$AAS@	unicode
+100051b8	u_HKEY_CURRENT_US	unicode
+100051dc	??_C@_1CG@GFBEANJL@?$AAH?$AAK?$AAE?$AAY?$AA_?$AAL?$AAO?$AAC?$AAA?$AAL?$AA_?$AAM?$AAA?$AAC?$AAH@	unicode
+100051dc	u_HKEY_LOCAL_MACH	unicode
+10005204	??_C@_1BG@BGODANIO@?$AAH?$AAK?$AAE?$AAY?$AA_?$AAU?$AAS?$AAE?$AAR?$AAS@	unicode
+10005204	u_HKEY_USERS	unicode
+1000521c	??_C@_1CM@KHNNAOIC@?$AAH?$AAK?$AAE?$AAY?$AA_?$AAP?$AAE?$AAR?$AAF?$AAO?$AAR?$AAM?$AAA?$AAN?$AAC@	unicode
+1000521c	u_HKEY_PERFORMANC	unicode
+10005248	??_C@_1BM@HAGMMHIA@?$AAH?$AAK?$AAE?$AAY?$AA_?$AAD?$AAY?$AAN?$AA_?$AAD?$AAA?$AAT?$AAA@	unicode
+10005248	u_HKEY_DYN_DATA	unicode
+10005264	??_C@_1CI@BBJOACGG@?$AAH?$AAK?$AAE?$AAY?$AA_?$AAC?$AAU?$AAR?$AAR?$AAE?$AAN?$AAT?$AA_?$AAC?$AAO@	unicode
+10005264	u_HKEY_CURRENT_CO	unicode
+1000528c	??_C@_13HADIAKP@?$AAS@	unicode
+1000528c	u_S	unicode
+10005290	??_C@_13LHMFKAAD@?$AAM@	unicode
+10005290	u_M	unicode
+10005294	??_C@_13MKMNOPIJ@?$AAD@	unicode
+10005294	u_D	unicode
+10005298	??_C@_13OPKGLAFF@?$AAB@	unicode
+10005298	u_B	unicode
+1000529c	??_C@_1M@EJNEECMJ@?$AAA?$AAp?$AAp?$AAI?$AAD@	unicode
+1000529c	u_AppID	unicode
+100052a8	??_C@_1M@KANJNLFF@?$AAC?$AAL?$AAS?$AAI?$AAD@	unicode
+100052a8	u_CLSID	unicode
+100052b4	??_C@_1CK@OEKPKBNA@?$AAC?$AAo?$AAm?$AAp?$AAo?$AAn?$AAe?$AAn?$AAt?$AA?5?$AAC?$AAa?$AAt?$AAe?$AAg@	unicode
+100052b4	u_Component_Categ	unicode
+100052e0	??_C@_1BC@NKMMNMGL@?$AAF?$AAi?$AAl?$AAe?$AAT?$AAy?$AAp?$AAe@	unicode
+100052e0	u_FileType	unicode
+100052f4	??_C@_1BE@EKPAFMCP@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe@	unicode
+100052f4	u_Interface	unicode
+10005308	??_C@_1BC@MAICEHGI@?$AAH?$AAa?$AAr?$AAd?$AAw?$AAa?$AAr?$AAe@	unicode
+10005308	u_Hardware	unicode
+1000531c	??_C@_19HLLLM@?$AAM?$AAi?$AAm?$AAe@	unicode
+1000531c	u_Mime	unicode
+10005328	??_C@_17OMAOINJK@?$AAS?$AAA?$AAM@	unicode
+10005328	u_SAM	unicode
+10005330	??_C@_1BC@IBECJAAI@?$AAS?$AAE?$AAC?$AAU?$AAR?$AAI?$AAT?$AAY@	unicode
+10005330	u_SECURITY	unicode
+10005344	??_C@_1O@GBFINDKL@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM@	unicode
+10005344	u_SYSTEM	unicode
+10005354	??_C@_1BC@EAHCMADO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe@	unicode
+10005354	u_Software	unicode
+10005368	??_C@_1BA@JIHHIEDE@?$AAT?$AAy?$AAp?$AAe?$AAL?$AAi?$AAb@	unicode
+10005368	u_TypeLib	unicode
+10005378	??_C@_1FC@DBDBPMB@?$AAA?$AAP?$AAI?$AA?9?$AAM?$AAS?$AA?9?$AAW?$AAi?$AAn?$AA?9?$AAC?$AAo?$AAr?$AAe@	unicode
+10005378	u_API-MS-Win-Core	unicode
+100053cc	??_C@_0BA@LILAPHGE@RegDeleteKeyExW@	TerminatedCString
+100053cc	s_RegDeleteKeyExW	TerminatedCString
+100053dc	??_C@_1BK@JHLNAEJL@?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@	unicode
+100053dc	u_advapi32.dll	unicode
+100053f8	??_C@_0O@BJCLIAAA@RegDeleteKeyW@	TerminatedCString
+100053f8	s_RegDeleteKeyW	TerminatedCString
+10005408	__GUID_fc4801a3_2ba9_11cf_a229_00aa003d7352	undefined
+10005418	__GUID_b7d14566_0509_4cce_a71f_0a554233bd9b	undefined
+10005428	__GUID_00000122_0000_0000_c000_000000000046	undefined
+10005438	_CLSID_PhotoViewerLocalServer	undefined
+10005448	_CLSID_PhotoViewerDropTarget	undefined
+10005458	__GUID_066128bb_b234_49ed_8735_981ba9a7c488	undefined4
+10005468	??_C@_0N@IMINIHMJ@QueryActCtxW@	TerminatedCString
+10005468	s_QueryActCtxW	TerminatedCString
+10005478	??_C@_0BD@GIGEJCNH@GetModuleHandleExW@	TerminatedCString
+10005478	s_GetModuleHandleExW	TerminatedCString
+1000548c	??_C@_0O@JKAFBCMB@CreateActCtxW@	TerminatedCString
+1000548c	s_CreateActCtxW	TerminatedCString
+1000549c	??_C@_0BJ@MGNMALIC@FindActCtxSectionStringW@	TerminatedCString
+1000549c	s_FindActCtxSectionStringW	TerminatedCString
+100054b8	??_C@_0P@CECBPMJL@ActivateActCtx@	TerminatedCString
+100054b8	s_ActivateActCtx	TerminatedCString
+100054c8	?debugString@?4??IsolationAwarePrivatenPgViNgRzlnPgpgk@@9@4@4QBDB	string
+10005504	??_C@_1BK@BFMCNHEO@?$AAC?$AAo?$AAm?$AAc?$AAt?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@	unicode
+10005504	u_Comctl32.dll	unicode
+10005520	??_C@_1BK@EJBALEBG@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@	unicode
+10005520	u_Kernel32.dll	unicode
+1000553c	??_C@_0N@HAOHNMDE@Kernel32?4dll@	TerminatedCString
+1000553c	s_Kernel32.dll	TerminatedCString
+1000554c	??_C@_0BB@NPIOCCPF@DeactivateActCtx@	TerminatedCString
+1000554c	s_DeactivateActCtx	TerminatedCString
+10005560	__GUID_00000000_0000_0000_c000_000000000046	undefined
+10005570	_CLSID_SlideshowEasel	undefined4
+10005580	_CLSID_TweakerEasel	undefined4
+10005590	_IID_IEaselControl	undefined
+100055a0	_PKEY_AppUserModel_RelaunchDisplayNameResource	undefined
+100055b4	_PKEY_AppUserModel_PreventPinning	undefined
+100055c8	_PKEY_AppUserModel_ID	undefined
+100055dc	_PKEY_Photo_Orientation	undefined4
+100055f0	_PKEY_Size	undefined
+10005604	_PKEY_ItemTypeText	undefined
+10005618	_PKEY_ItemType	undefined
+1000562c	_GUID_WICPixelFormat48bppRGB	undefined4
+1000563c	_GUID_WICPixelFormat32bppBGRA	undefined
+1000564c	_GUID_WICPixelFormat24bppBGR	undefined4
+1000565c	_GUID_WICPixelFormat16bppGray	undefined4
+1000566c	_GUID_WICPixelFormat8bppGray	undefined4
+1000567c	_GUID_WICPixelFormatBlackWhite	undefined4
+1000568c	_GUID_WICPixelFormat8bppIndexed	undefined4
+1000569c	_GUID_WICPixelFormat4bppIndexed	undefined4
+100056ac	_GUID_WICPixelFormat2bppIndexed	undefined4
+100056bc	_GUID_WICPixelFormat1bppIndexed	undefined4
+100056cc	_GUID_WICPixelFormatDontCare	undefined4
+100056dc	_GUID_ContainerFormatRaw	undefined4
+100056ec	_GUID_ContainerFormatHeif	undefined4
+100056fc	_GUID_ContainerFormatAdng	undefined4
+1000570c	_GUID_ContainerFormatWmp	undefined4
+1000571c	_GUID_ContainerFormatGif	undefined4
+1000572c	_GUID_ContainerFormatTiff	undefined4
+1000573c	_GUID_ContainerFormatJpeg	undefined4
+1000574c	_GUID_VendorMicrosoft	
+1000575c	_CLSID_WICImagingFactory2	undefined
+1000576c	_GUID_ATLVer70	undefined
+1000577c	??_C@_06JBKGCNBB@Delete@	TerminatedCString
+1000577c	s_Delete	TerminatedCString
+10005784	??_C@_0BB@DIADEFJJ@GetSaveFileNameW@	TerminatedCString
+10005784	s_GetSaveFileNameW	TerminatedCString
+10005798	??_C@_1BK@JHKPKIHE@?$AAC?$AAo?$AAm?$AAd?$AAl?$AAg?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@	unicode
+10005798	u_Comdlg32.dll	unicode
+100057b4	??_C@_0N@BLDGONPB@Comdlg32?4dll@	TerminatedCString
+100057b4	s_Comdlg32.dll	TerminatedCString
+100057c4	??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ@	unicode
+100057c4	u_(null)	unicode
+100057d8	??_C@_1FO@BJJAKKKM@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@	unicode
+100057d8	u_Software\Micros	unicode
+10005838	??_C@_13PBOLBIIK@?$AA$@	unicode
+10005838	u_$	unicode
+1000583c	??_C@_13PJJBFPED@?$AA?$DL@	unicode
+1000583c	u_;	unicode
+10005840	??_C@_13DEFPDAGF@?$AA?0@	unicode
+10005840	u_,	unicode
+10005844	??_C@_15KIOHKAAB@?$AA?$CK?$AA?4@	unicode
+10005844	u_*.	unicode
+1000584c	??_C@_1O@POFBHMNK@?$AAi?$AAm?$AAa?$AAg?$AAe?$AA?1@	unicode
+1000584c	u_image/	unicode
+1000585c	??_C@_1DM@MBOMBCMD@?$AAM?$AAa?$AAx?$AAN?$AAe?$AAt?$AAw?$AAo?$AAr?$AAk?$AAT?$AAi?$AAm?$AAe?$AAo@	unicode
+1000585c	u_MaxNetworkTimeo	unicode
+10005898	??_C@_1CA@FLLAMPCN@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAR?$AAo?$AAt?$AAa?$AAt?$AAe?$AA?3?$AA?$CF?$AAs@	unicode
+10005898	u_Local\Rotate:%s	unicode
+100058b8	?s_anPrimes@?1??PickSize@?$CAtlMap@PBUIUnknown@@V?$CComQIPtr@VIEaselPhodeoDisplayState@@$1?_GUID_401107d5_c2d0_4a7f_941a_bf7ebc060444@@3U__s_GUID@@B@ATL@@V?$CElementTraits@PBUIUnknown@@@3@V?$CComQIPtrElementTraits@VIEaselPhodeoDisplayState@@$1?_GUID_401107d5_c2d0_4a7f_941a_bf7ebc060444@@3U__s_GUID@@B@3@@ATL@@ABEII@Z@4QBIB	uint *
+100058b8	?s_anPrimes@?1??PickSize@?$CAtlMap@VString@Base@@VCComBSTR@ATL@@V?$CElementTraits@VString@Base@@@4@V?$CElementTraits@VCComBSTR@ATL@@@4@@ATL@@ABEII@Z@4QBIB	uint *
+100058b8	?s_anPrimes@?1??PickSize@?$CAtlMap@KKV?$CElementTraits@K@ATL@@V12@@ATL@@ABEII@Z@4QBIB	uint *
+100058b8	?s_anPrimes@?1??PickSize@?$CAtlMap@IV?$CBitmapT@$00@WTL@@V?$CElementTraits@I@ATL@@V?$CElementTraits@V?$CBitmapT@$00@WTL@@@4@@ATL@@ABEII@Z@4QBIB	uint *
+100058b8	?s_anPrimes@?1??PickSize@?$CAtlMap@W4ModularWindowCommand@@W4TaskState@TaskModelState@ModularWindow@@V?$CElementTraits@W4ModularWindowCommand@@@ATL@@V?$CElementTraits@W4TaskState@TaskModelState@ModularWindow@@@6@@ATL@@ABEII@Z@4QBIB	uint *
+100058b8	?s_anPrimes@?1??PickSize@?$CAtlMap@IW4ModularWindowCommand@@V?$CElementTraits@I@ATL@@V?$CElementTraits@W4ModularWindowCommand@@@3@@ATL@@ABEII@Z@4QBIB	uint *
+100058b8	`private:_unsigned_int___thiscall_ATL::CAtlMap<IUnknown_const*,ATL::CComQIPtr<IEaselPhodeoDisplayState,&struct___s_GUID_const__GUID_401107d5_c2d0_4a7f_941a_bf7ebc060444>,ATL::CElementTraits<IUnknown_const*>,ATL::CComQIPtrElementTraits<IEaselPhodeoDisplayState,&struct___s_GUID_const__GUID_401107d5_c2d0_4a7f_941a_bf7ebc060444>_>::PickSize(unsigned_int)const_'::__l2::s_anPrimes	uint *
+100059ac	__GUID_808857c2_5e86_405d_b0d5_4d38bfdfe1a4	
+100059bc	__GUID_c4bd78b0_f54c_4cdc_b8c1_54fa5b002860	undefined
+100059cc	??_C@_1O@GBFKGNEO@?$AAA?$AAT?$AAL?$AA?3?$AA?$CF?$AAp@	unicode
+100059cc	u_ATL:%p	unicode
+100059dc	__GUID_7e9fb0d3_919f_4307_ab2e_9b1860310c93	undefined
+100059ec	__GUID_0000010e_0000_0000_c000_000000000046	undefined
+100059fc	__GUID_ebbc7c04_315e_11d2_b62f_006097df5bd4	undefined
+10005a0c	__GUID_b63ea76d_1f85_456f_a19c_48159efa858b	undefined
+10005a1c	__GUID_cde725b0_ccc9_4519_917e_325d72fab4ce	
+10005a2c	__GUID_57ced8a7_3f4a_432c_9350_30f24483f74f	undefined
+10005a3c	??_C@_0BF@IABGBOLM@InitCommonControlsEx@	TerminatedCString
+10005a3c	s_InitCommonControlsEx	TerminatedCString
+10005a54	__GUID_0000000c_0000_0000_c000_000000000046	undefined
+10005a64	__GUID_0c904b4a_164a_4d81_92d9_a5fc866f7fb8	undefined
+10005a74	__GUID_000214f9_0000_0000_c000_000000000046	undefined
+10005a84	__GUID_7f73be3f_fb79_493c_a6c7_7ee14e245841	undefined
+10005a94	__GUID_85bf52a4_b27e_4e0a_ae55_04f221583e69	undefined
+10005aa4	__GUID_e83e6f95_6de6_4c4c_907f_7ceac0f36960	undefined
+10005ab4	__GUID_f22c6a77_f375_4c59_ae70_989847b0c999	undefined
+10005ac4	__GUID_9b9d738d_35da_4c1f_a3bf_0aa622e77ef6	undefined
+10005ad4	__GUID_6e7ae527_d3fc_4a73_8ffa_2d6ccef9e229	undefined
+10005ae4	__GUID_7ac7492b_c38e_438a_87db_68737844ff70	undefined
+10005af4	__GUID_d92995f8_cf5e_4a76_bf59_ead39ea2b97e	
+10005b04	__GUID_260773aa_9af9_442f_b728_d5f753ef2762	undefined
+10005b14	__GUID_57810f05_4d84_404c_ae43_60ab78abcf3c	undefined
+10005b24	__GUID_89601cef_3086_42a8_b533_9aba2edfde18	undefined
+10005b34	__GUID_ad182f93_d0d5_4295_af74_3e94e36f8c1a	undefined
+10005b44	__GUID_ffa02126_f4d1_4b04_9d26_4d8020a5eca0	undefined
+10005b54	__GUID_328d53dc_7a31_42da_a373_238fb43f0fa5	undefined
+10005b64	__GUID_42f490a9_316e_45e1_a43d_5f3ede253c85	undefined
+10005b74	__GUID_0a130c84_dacf_41d4_8ad4_fc4a0f0e2fee	undefined
+10005b84	__GUID_f7801fcd_931f_4cde_b5d8_3302032c9141	undefined4
+10005b94	__GUID_a9417bf9_6297_4ac8_84cb_938dbeadcd98	undefined
+10005ba4	__GUID_43826d1e_e718_42ee_bc55_a1e261c37bfe	
+10005bb4	??_C@_0N@LDJIAKLH@Comctl32?4dll@	TerminatedCString
+10005bb4	s_Comctl32.dll	TerminatedCString
+10005bc4	__GUID_0dc45015_b6a8_4ed4_abdb_ed783aba3883	undefined
+10005bd8	??_C@_1EA@HJLJIMGE@?$AAH?$AAE?$AAL?$AAP?$AA_?$AAE?$AAN?$AAT?$AAR?$AAY?$AA_?$AAI?$AAD?$AA_?$AAE@	unicode
+10005bd8	u_HELP_ENTRY_ID_E	unicode
+10005c18	??_C@_1EA@FEODEBBM@?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AAB?$AAa@	unicode
+10005c18	u_ChangeDesktopBa	unicode
+10005c58	__GUID_91b4df1a_0b19_44b6_9362_63bce5d5128a	undefined
+10005c68	__GUID_bd462ee3_4fdc_4c82_8f68_10af70d8f6ba	undefined
+10005c78	__GUID_c7061507_0070_4aad_8548_fd93e8221e42	undefined
+10005c88	__GUID_8b39cf88_257a_497f_b632_57f90bc4aa08	undefined
+10005c98	__GUID_0d618042_cbe0_4477_98e7_4c7d29cdfdf7	
+10005ca8	__GUID_ec773f4a_43b2_40a3_89da_04c99c4c971a	undefined
+10005cb8	__GUID_66a467f7_1dea_4bf8_9a5a_b3820c8f6a3a	undefined
+10005cc8	__GUID_f1e7a4f8_feb9_4797_9012_c0c3d478dfa4	
+10005cd8	??_C@_19PMKMMIL@?$AAM?$AAu?$AAt?$AAe@	unicode
+10005cd8	u_Mute	unicode
+10005ce4	??_C@_1BA@EIALLKNM@?$AAS?$AAh?$AAu?$AAf?$AAf?$AAl?$AAe@	unicode
+10005ce4	u_Shuffle	unicode
+10005cf4	??_C@_19DKFNPKD@?$AAL?$AAo?$AAo?$AAp@	unicode
+10005cf4	u_Loop	unicode
+10005d00	??_C@_1M@ENPAGEJG@?$AAS?$AAp?$AAe?$AAe?$AAd@	unicode
+10005d00	u_Speed	unicode
+10005d10	??_C@_1EC@KIGODIKB@?$AAS?$AAL?$AAI?$AAD?$AAE?$AAS?$AAH?$AAO?$AAW?$AA_?$AAR?$AAE?$AAM?$AAO?$AAT@	unicode
+10005d10	u_SLIDESHOW_REMOT	unicode
+10005d54	??_C@_1DK@JJJMBCBO@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAP?$AAh?$AAo?$AAt?$AAo?$AAG?$AAa?$AAl@	unicode
+10005d54	u_WindowsPhotoGal	unicode
+10005d90	??_C@_1GE@GLPJKBOE@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@	unicode
+10005d90	u_Software\Micros	unicode
+10005df4	__GUID_e2fdbf8c_7fdc_4ab9_a79a_352310db782e	undefined
+10005e04	__GUID_4a0fc214_3368_4714_92ec_beb7a189f1bf	undefined
+10005e14	__GUID_01fd2291_b283_11d9_aa5a_00065b846093	undefined
+10005e24	??_C@_17PMGKNIMI@?$AAP?$AAN?$AAG@	unicode
+10005e24	u_PNG	unicode
+10005e2c	__GUID_c7c9a638_bd05_4434_847a_75b813a31767	
+10005e3c	__GUID_c9ac7d83_3867_4f53_a3a6_97c5aaf651b2	
+10005e4c	__GUID_da5058bd_961f_4382_98d6_f4000b019d9a	
+10005e5c	__GUID_5a847b22_4932_4ec8_98e2_75e5d3a821df	undefined
+10005e6c	??_C@_1CA@DGPHAOGL@?$AAL?$AAa?$AAs?$AAt?$AAR?$AAu?$AAn?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs@	unicode
+10005e6c	u_LastRunSettings	unicode
+10005e8c	??_C@_15BHOFONJE@?$AA?$CF?$AAX@	unicode
+10005e8c	u_%X	unicode
+10005e94	??_C@_1BE@EGNIOLCA@?$AAC?$AAa?$AAc?$AAh?$AAe?$AAS?$AAi?$AAz?$AAe@	unicode
+10005e94	u_CacheSize	unicode
+10005ea8	__GUID_e2c10a63_113c_46f3_86dd_fae67e722f30	undefined
+10005eb8	__GUID_1a9b01f3_9401_4e10_abca_0824c5dcd203	
+10005ec8	__GUID_031500bd_733e_4720_9fc6_234985c71bf4	undefined
+10005ed8	__GUID_46a955fc_e84e_4299_b219_55b475a03018	undefined
+10005ee8	__GUID_401107d5_c2d0_4a7f_941a_bf7ebc060444	
+10005f1c	__GUID_96f5a38c_c054_4785_a689_e8418b582d43	
+10005f2c	__GUID_a0c163cc_b911_4546_83bb_de6608ee95b6	
+10005f3c	??_C@_1CE@BDIEDGDE@?$AAI?$AAm?$AAa?$AAg?$AAi?$AAn?$AAg?$AAE?$AAn?$AAg?$AAi?$AAn?$AAe?$AA?4?$AAd@	unicode
+10005f3c	u_ImagingEngine.d	unicode
+10005f60	__GUID_e87d4e9c_769e_4790_9bbb_9e4eda5f8f40	undefined
+10005f90	??_C@_1CG@NKDAOIK@?$AAP?$AAh?$AAo?$AAt?$AAo?$AAs?$AA_?$AAP?$AAh?$AAo?$AAt?$AAo?$AAC?$AAa?$AAn@	unicode
+10005f90	u_Photos_PhotoCan	unicode
+10005fb8	__GUID_35b73ffe_1931_45b8_a8d1_4314e1374ae9	undefined
+10005fc8	__GUID_13174a54_f94e_4e6d_b93a_dd7e43971d74	undefined
+10005fd8	__GUID_78ff2a91_27fc_45f4_b379_9dd5be9ceba7	
+10005fe8	__GUID_e6e01625_1094_4d01_aabd_a6394190679e	undefined
+10005ff8	??_C@_1CA@NNFNNANG@?$AAB?$AAa?$AAc?$AAk?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAC?$AAo?$AAl?$AAo?$AAr@	unicode
+10005ff8	u_BackgroundColor	unicode
+10006018	??_C@_1BE@OPLPGHDG@?$AAT?$AAe?$AAx?$AAt?$AAC?$AAo?$AAl?$AAo?$AAr@	unicode
+10006018	u_TextColor	unicode
+1000602c	__GUID_cfab7e02_7a9d_42e4_960c_7f11380e0b9e	
+1000603c	__GUID_ba06dedc_f049_4d3e_a8dd_ef2d74d104be	undefined
+1000604c	__GUID_d1d84c36_e8b1_4895_837e_4262651841e6	undefined
+1000605c	__GUID_2aedea54_4502_4b00_b594_d9b502f669d1	undefined
+1000606c	__GUID_e279e4ed_e0e7_4651_b17a_0216ea7f1f03	undefined
+1000607c	??_C@_1DC@MAMGHIDG@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?4?$AAP?$AAh?$AAo?$AAt?$AAo?$AA?4?$AAO?$AAr@	unicode
+1000607c	u_System.Photo.Or	unicode
+100060b0	??_C@_1CC@OCOHNDAH@?$AAS?$AAt?$AAr?$AAe?$AAt?$AAc?$AAh?$AAT?$AAh?$AAu?$AAm?$AAb?$AAn?$AAa?$AAi@	unicode
+100060b0	u_StretchThumbnai	unicode
+100060d4	??_C@_1CM@LKCIOPJO@?$AAU?$AAs?$AAe?$AAE?$AAm?$AAb?$AAe?$AAd?$AAd?$AAe?$AAd?$AAT?$AAh?$AAu?$AAm@	unicode
+100060d4	u_UseEmbeddedThum	unicode
+10006100	??_C@_1CK@JMGHCHMO@?$AAD?$AAb?$AAl?$AAC?$AAl?$AAk?$AAJ?$AAp?$AAg?$AAP?$AAr?$AAe?$AAv?$AAi?$AAe@	unicode
+10006100	u_DblClkJpgPrevie	unicode
+1000612c	??_C@_1BI@ECOBPEEB@?$AAP?$AAr?$AAe?$AAv?$AAi?$AAe?$AAw?$AAM?$AAo?$AAd?$AAe@	unicode
+1000612c	u_PreviewMode	unicode
+10006144	__GUID_e8eda601_3d48_431a_ab44_69059be88bbe	undefined
+10006154	__GUID_44a1c582_7404_4eb5_95cc_f09001b3bb0a	
+10006164	__GUID_f676c15d_596a_4ce2_8234_33996f445db1	undefined
+10006174	__GUID_ec5ec8a9_c395_4314_9c77_54d7a935ff70	
+10006184	__GUID_50ef4544_ac9f_4a8e_b21b_8a26180db13f	
+10006194	__GUID_9ab391c3_facf_4d47_a097_13d09ef1e3c0	
+100061a4	__GUID_dbfa699e_5669_4d81_8cda_6abd1c85b4f8	undefined
+100061b4	__GUID_13f6fbe4_ad84_4c7b_a104_be554ae70b6c	undefined
+100061c4	__GUID_da5f8724_8b43_4c76_a3cd_3993cbb1559c	undefined
+100061d4	__GUID_91d12eb7_5fdd_49ba_ad91_1ad5f5827123	undefined
+100061e8	?kaBits@?BE@??GetWICPixelFormatChannelDepth@CodecUtil@@YGIPAUIWICImagingFactory@@ABU_GUID@@@Z@4QBIB	uint *
+100061e8	`unsigned_int___stdcall_CodecUtil::GetWICPixelFormatChannelDepth(IWICImagingFactory*,_GUID_const&)'::__l20::kaBits	uint *
+10006228	__GUID_8a87781b_39a7_4a1f_aab3_a39b9c34a7d9	undefined
+10006238	??_C@_1GK@MNJBPMEC@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAP?$AAh?$AAo?$AAt?$AAo?$AAD?$AAo?$AAc?$AAu@	unicode
+10006238	u_Local\PhotoDocu	unicode
+100062a4	__GUID_00020404_0000_0000_c000_000000000046	undefined
+100062b4	__GUID_7852b78d_1cfd_41c1_a615_9c0c85960b5f	undefined
+100062c4	__GUID_00020400_0000_0000_c000_000000000046	undefined
+100062d4	__GUID_618736e0_3c3d_11cf_810c_00aa00389b71	undefined
+100062e4	??_C@_0O@OGDGDABE@DllGetVersion@	TerminatedCString
+100062e4	s_DllGetVersion	TerminatedCString
+100062f4	??_C@_1BK@JKBHGHPP@?$AAc?$AAo?$AAm?$AAc?$AAt?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@	unicode
+100062f4	u_comctl32.dll	unicode
+10006310	__GUID_00020412_0000_0000_c000_000000000046	undefined
+10006320	__GUID_00020401_0000_0000_c000_000000000046	undefined
+10006330	__GUID_cfa2c973_b47e_4c69_badf_ff4f1226e7e3	undefined
+10006340	??_C@_1CE@BHILNMIK@?$AAP?$AAh?$AAo?$AAt?$AAo?$AAs?$AA_?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AAB@	unicode
+10006340	u_Photos_CommandB	unicode
+10006364	??_C@_1CM@KFHAFBLE@?$AAP?$AAh?$AAo?$AAt?$AAo?$AAs?$AA_?$AAN?$AAa?$AAv?$AAi?$AAg?$AAa?$AAt?$AAi@	unicode
+10006364	u_Photos_Navigati	unicode
+10006390	??_C@_1BG@KNJNOHKI@?$AAM?$AAa?$AAi?$AAn?$AAW?$AAn?$AAd?$AAP?$AAo?$AAs@	unicode
+10006390	u_MainWndPos	unicode
+100063a8	??_C@_1DC@JFCLANNC@?$AAP?$AAh?$AAo?$AAt?$AAo?$AA_?$AAL?$AAi?$AAg?$AAh?$AAt?$AAw?$AAe?$AAi?$AAg@	unicode
+100063a8	u_Photo_Lightweig	unicode
+100063dc	??_C@_1DM@KKCFMPNB@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAW?$AAi?$AAn?$AAd?$AAo@	unicode
+100063dc	u_Microsoft.Windo	unicode
+10006418	__GUID_886d8eeb_8cf2_4446_8d02_cdba1dbdcf99	undefined
+10006430	__GUID_b643a5fc_7290_418a_8fc1_986b207b3687	undefined
+10006440	__GUID_b729aed1_f844_462e_971b_c5bad0422432	
+10006450	??_C@_1DI@EFNFDIGE@?$AAP?$AAh?$AAo?$AAt?$AAo?$AA_?$AAS?$AAl?$AAi?$AAd?$AAe?$AAs?$AAh?$AAo?$AAw@	
+10006450	u_Photo_Slideshow	
+10006488	??_C@_1FK@IGJEKLCE@?$AAP?$AAH?$AAO?$AAT?$AAO?$AA_?$AAS?$AAL?$AAI?$AAD?$AAE?$AAS?$AAH?$AAO?$AAW@	
+10006488	u_PHOTO_SLIDESHOW	
+100064e4	__GUID_aaa4592b_d0f4_4eef_bf6b_8a48915c7d8c	
+100064f4	__GUID_da7b0875_667e_43c0_9385_063b9214f630	undefined
+10006504	__GUID_8cec5884_07a1_11d9_b15e_000d56bfe6ee	undefined
+10006518	?kszHelpTopicEasel@@3QBGB	unicode
+10006518	kszHelpTopicEasel	unicode
+10006590	?kszHelpTopicBasicModeSlideshow@@3QBGB	unicode
+10006590	kszHelpTopicBasicModeSlideshow	unicode
+10006608	?kszHelpTopicCorruptMetadata@@3QBGB	unicode
+10006608	kszHelpTopicCorruptMetadata	unicode
+1000667c	??_C@_0O@ECMCPBEG@PhotoBase?4dll@	TerminatedCString
+1000667c	s_PhotoBase.dll	TerminatedCString
+1000668c	??_C@_1BM@MNPGJDBM@?$AAP?$AAh?$AAo?$AAt?$AAo?$AAB?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@	unicode
+1000668c	u_PhotoBase.dll	unicode
+100066a8	??_C@_0BC@JDLGBILA@DllGetClassObject@	TerminatedCString
+100066a8	s_DllGetClassObject	TerminatedCString
+100066bc	__GUID_973810ae_9599_4b88_9e4d_6ee98c9552da	undefined
+100066cc	??_C@_1BI@BNFKGMFK@?$AAs?$AAh?$AAe?$AAl?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@	unicode
+100066cc	u_shell32.dll	unicode
+100066e4	??_C@_1BA@KHDIANIG@?$AAM?$AAr?$AAu?$AAN?$AAa?$AAm?$AAe@	unicode
+100066e4	u_MruName	unicode
+100066f4	??_C@_1BA@MCKIOLPJ@?$AAO?$AAP?$AAW?$AAI?$AAc?$AAo?$AAn@	unicode
+100066f4	u_OPWIcon	unicode
+10006704	??_C@_1BA@JNAIDHII@?$AAM?$AAr?$AAu?$AAI?$AAc?$AAo?$AAn@	unicode
+10006704	u_MruIcon	unicode
+10006718	??_C@_1FO@BBFKKCEE@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@	unicode
+10006718	u_Software\Polici	unicode
+10006778	??_C@_1CM@KLAJBFJ@?$AAP?$AAr?$AAe?$AAv?$AAe?$AAn?$AAt?$AAL?$AAi?$AAb?$AAr?$AAa?$AAr?$AAy?$AAS@	unicode
+10006778	u_PreventLibraryS	unicode
+100067a4	__GUID_55272a00_42cb_11ce_8135_00aa004bb851	
+100067f8	??_C@_19KBBJNKOC@?$AA?4?$AAj?$AAp?$AAg@	unicode
+100067f8	u_.jpg	unicode
+10006804	??_C@_1O@OGPLDOKI@?$AAU?$AAs?$AAe?$AAM?$AAR?$AAU@	unicode
+10006804	u_UseMRU	unicode
+10006814	??_C@_13BBDEGPLJ@?$AA?$CK@	unicode
+10006814	u_*	unicode
+10006818	??_C@_0L@CIHKIEFA@properties@	TerminatedCString
+10006818	s_properties	TerminatedCString
+10006824	??_C@_07NJJEDOBB@Details@	TerminatedCString
+10006824	s_Details	TerminatedCString
+1000682c	??_C@_1CG@IIPINHGK@?$AAS?$AAh?$AAe?$AAl?$AAl?$AA?5?$AAI?$AAD?$AAL?$AAi?$AAs?$AAt?$AA?5?$AAA?$AAr@	unicode
+1000682c	u_Shell_IDList_Ar	unicode
+10006854	__GUID_3d73a659_e5d0_4d42_afc0_5121ba425c8d	undefined
+10006884	__GUID_000214e6_0000_0000_c000_000000000046	undefined
+1000691c	??_C@_1CK@LCFOMOBI@?$AAP?$AAh?$AAo?$AAt?$AAo?$AAs?$AA_?$AAN?$AAa?$AAv?$AAi?$AAg?$AAa?$AAt?$AAi@	unicode
+1000691c	u_Photos_Navigati	unicode
+10006948	??_C@_1O@ENLMAONE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw@	unicode
+10006948	u_Window	unicode
+10006958	__GUID_80e63896_10d8_4cd9_9795_b6c131bfafe0	undefined
+10006968	__GUID_28e7a347_7584_4a22_a956_4c392e87ff40	undefined
+10006b60	??_C@_1CI@MKMPDGNB@?$AAP?$AAh?$AAo?$AAt?$AAo?$AAs?$AA_?$AAS?$AAt?$AAa?$AAt?$AAi?$AAc?$AAT?$AAe@	unicode
+10006b60	u_Photos_StaticTe	unicode
+10006b88	??_C@_1II@OLHEKENK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@	unicode
+10006b88	u_Software\Micros	unicode
+10006c10	??_C@_19DBIIENIF@?$AA?4?$AAI?$AAC?$AAO@	unicode
+10006c10	u_.ICO	unicode
+10006c1c	??_C@_19PIJBDDFL@?$AA?4?$AAG?$AAI?$AAF@	unicode
+10006c1c	u_.GIF	unicode
+10006c28	??_C@_19IOLCDCEJ@?$AA?4?$AAR?$AAL?$AAE@	unicode
+10006c28	u_.RLE	unicode
+10006c34	??_C@_19PJHMKDOP@?$AA?4?$AAD?$AAI?$AAB@	unicode
+10006c34	u_.DIB	unicode
+10006c40	??_C@_1JM@OGJMAGKC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@	unicode
+10006c40	u_Software\Micros	unicode
+10006cdc	??_C@_19KGHJPLAF@?$AA?4?$AAg?$AAi?$AAf@	unicode
+10006cdc	u_.gif	unicode
+10006ce8	__GUID_d8cd007f_d08f_4191_9bfc_236ea7f0e4b5	undefined
+10006cf8	??_C@_1M@CIPAKKPE@?$AAI?$AAM?$AAM?$AA3?$AA2@	unicode
+10006cf8	u_IMM32	unicode
+10006d04	??_C@_0BE@BDEIBNIK@ImmAssociateContext@	TerminatedCString
+10006d04	s_ImmAssociateContext	TerminatedCString
+10006d18	??_C@_1BG@PGBNDIAE@?$AA0?$AA1?$AA2?$AA3?$AA4?$AA5?$AA6?$AA7?$AA8?$AA9@	unicode
+10006d18	u_0123456789	unicode
+10006d30	??_C@_1M@KPPPGLCD@?$AAA?$AAl?$AAt?$AA?$CL?$AAX@	undefined
+10006d30	u_Alt+X	undefined
+10006d3c	??_C@_1CC@KPOKNCMJ@?$AAt?$AAo?$AAo?$AAl?$AAt?$AAi?$AAp?$AAs?$AA_?$AAc?$AAl?$AAa?$AAs?$AAs?$AA3@	unicode
+10006d3c	u_tooltips_class3	unicode
+10006d60	??_C@_0BC@PEPMLFHG@ImageList_GetIcon@	TerminatedCString
+10006d60	s_ImageList_GetIcon	TerminatedCString
+10006d74	??_C@_0P@PHOGADFO@ImageList_Draw@	TerminatedCString
+10006d74	s_ImageList_Draw	TerminatedCString
+10006d84	__GUID_192b9d83_50fc_457b_90a0_2b82a8b5dae1	undefined
+10006d94	??_C@_0BK@FCDNMFNA@HIMAGELIST_QueryInterface@	TerminatedCString
+10006d94	s_HIMAGELIST_QueryInterface	TerminatedCString
+10006db0	??_C@_0BG@PHGJCEPJ@ImageList_GetIconSize@	TerminatedCString
+10006db0	s_ImageList_GetIconSize	TerminatedCString
+10006dc8	??_C@_1DO@IBDFPADP@?$AA?$DM?$AAA?$AA?5?$AAH?$AAR?$AAE?$AAF?$AA?$DN?$AA?$CC?$AAH?$AAE?$AAL?$AAP?$AA?$CD?$AA?$CF@	unicode
+10006dc8	u_<A_HREF="HELP#%	unicode
+10006e08	??_C@_13GMDMCADD@?$AA?$CD@	unicode
+10006e08	u_#	unicode
+10006e0c	??_C@_0BD@MLKENMFK@TaskDialogIndirect@	TerminatedCString
+10006e0c	s_TaskDialogIndirect	TerminatedCString
+10006e20	??_C@_1CA@EMJDCFMM@?$AAP?$AAh?$AAo?$AAt?$AAo?$AAs?$AA_?$AAB?$AAu?$AAt?$AAt?$AAo?$AAn?$AAE?$AAx@	unicode
+10006e20	u_Photos_ButtonEx	unicode
+10006e40	??_C@_1O@MHJJMELH@?$AAB?$AAu?$AAt?$AAt?$AAo?$AAn@	unicode
+10006e40	u_Button	unicode
+10006e50	??_C@_1CG@HEMODBFF@?$AAP?$AAh?$AAo?$AAt?$AAo?$AAs?$AA_?$AAP?$AAo?$AAp?$AAu?$AAp?$AAS?$AAl?$AAi@	unicode
+10006e50	u_Photos_PopupSli	unicode
+10006e78	??_C@_1O@ELLBDENI@?$AAS?$AAT?$AAA?$AAT?$AAI?$AAC@	unicode
+10006e78	u_STATIC	unicode
+10006e88	??_C@_1CE@FFHMDHFL@?$AAm?$AAs?$AAc?$AAt?$AAl?$AAs?$AA_?$AAt?$AAr?$AAa?$AAc?$AAk?$AAb?$AAa?$AAr@	unicode
+10006e88	u_msctls_trackbar	unicode
+10006eac	??_C@_08OBLBDDAA@rotate90@	TerminatedCString
+10006eac	s_rotate90	TerminatedCString
+10006eb8	??_C@_09NOJBGEE@rotate270@	TerminatedCString
+10006eb8	s_rotate270	TerminatedCString
+10006ec4	??_C@_1BK@HAADMIGD@?$AAp?$AAh?$AAo?$AAt?$AAo?$AAw?$AAi?$AAz?$AA?4?$AAd?$AAl?$AAl@	unicode
+10006ec4	u_photowiz.dll	unicode
+10006ee0	??_C@_1CC@OHEIMHLL@?$AAI?$AAm?$AAa?$AAg?$AAe?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAF?$AAl?$AAa?$AAg@	unicode
+10006ee0	u_ImageOptionFlag	unicode
+10006f04	??_C@_07BBEDGHJF@printto@	TerminatedCString
+10006f04	s_printto	TerminatedCString
+10006f0c	??_C@_0BB@ODDNKJBM@UsePPWForPrintTo@	TerminatedCString
+10006f0c	s_UsePPWForPrintTo	TerminatedCString
+10006f20	??_C@_09DACNLAPC@slideshow@	TerminatedCString
+10006f20	s_slideshow	TerminatedCString
+10006f2c	__GUID_c46ca590_3c3f_11d2_bee6_0000f805ca57	undefined
+10006f3c	??_C@_13FPGAJAPJ@?$AA?2@	unicode
+10006f3c	u_\	unicode
+10006f40	??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@	unicode
+10006f40	u_ntdll.dll	unicode
+10006f54	??_C@_1BA@IMLGMNLL@?$AAW?$AAi?$AAn?$AAS?$AAt?$AAa?$AA0@	unicode
+10006f54	u_WinSta0	unicode
+10006f68	??_C@_1EA@KEBBLPOF@?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?9?$AAS?$AAP?$AAP?$AA?9?$AAG?$AAe@	unicode
+10006f68	u_Security-SPP-Ge	unicode
+10006fa8	??_C@_1BA@GHOECOCL@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt@	unicode
+10006fa8	u_Default	unicode
+10009388	??_C@_0BJ@NDLOPGCH@NtQuerySystemInformation@	TerminatedCString
+10009388	s_NtQuerySystemInformation	TerminatedCString
+100093a4	___pfnDliFailureHook2	undefined4
+100093a4	___pfnDefaultDliFailureHook2	undefined4
+100093a8	??_C@_0N@FJEPLCIH@atlthunk?4dll@	TerminatedCString
+100093a8	s_atlthunk.dll	TerminatedCString
+100093b8	??_C@_0BC@JKONFIAH@AtlThunk_InitData@	TerminatedCString
+100093b8	s_AtlThunk_InitData	TerminatedCString
+100093cc	??_C@_0BG@GAKFHCBM@AtlThunk_AllocateData@	TerminatedCString
+100093cc	s_AtlThunk_AllocateData	TerminatedCString
+100093e4	??_C@_0BC@GBGKAIPI@AtlThunk_FreeData@	TerminatedCString
+100093e4	s_AtlThunk_FreeData	TerminatedCString
+100093f8	??_C@_0BE@IAOEELAK@AtlThunk_DataToCode@	TerminatedCString
+100093f8	s_AtlThunk_DataToCode	TerminatedCString
+1000940c	_BHID_AssociationArray	undefined
+1000941c	_SID_CtxQueryAssociations	undefined
+1000942c	_CLSID_ActiveDesktop	undefined
+1000943c	_BHID_EnumAssocHandlers	undefined
+1000944c	_IID_IContextMenu	undefined
+1000945c	_CLSID_ProgressDialog	undefined
+1000946c	_BHID_Stream	undefined
+1000947c	_BHID_SFUIObject	undefined
+100094b4	??_C@_1O@FPBPJIKI@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa@	unicode
+100094b4	u_Tahoma	unicode
+100094c4	__GUID_412d0c3a_9650_44fa_af5b_dd2a06c8e8fb	undefined
+100094d4	??_C@_1CA@PPPEDBAH@?$AAB?$AAi?$AAt?$AAm?$AAa?$AAp?$AAT?$AAr?$AAa?$AAn?$AAs?$AAf?$AAo?$AAr?$AAm@	unicode
+100094d4	u_BitmapTransform	unicode
+100094f4	__GUID_00000120_a8f2_4877_ba0a_fd2b6645fb94	undefined
+10009504	__GUID_fbec5e44_f7be_4b65_b7f8_c0c81fef026d	undefined
+10009538	??_C@_1CO@EFFMBKII@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAW?$AAD?$AAP?$AAI?$AAm?$AAa?$AAg?$AAe@	unicode
+10009538	u_DefaultWDPImage	unicode
+10009568	??_C@_1DA@OMBAOBCP@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAJ?$AAP?$AAE?$AAG?$AAI?$AAm?$AAa?$AAg@	unicode
+10009568	u_DefaultJPEGImag	unicode
+10009598	??_C@_1BK@GFKABPCE@?$AAI?$AAm?$AAa?$AAg?$AAe?$AAQ?$AAu?$AAa?$AAl?$AAi?$AAt?$AAy@	unicode
+10009598	u_ImageQuality	unicode
+100095b4	??_C@_1M@LOMNAJLL@?$AA?1?$AAi?$AAf?$AAd?$AA?1@	unicode
+100095b4	u_/ifd/	unicode
+100095c0	??_C@_1BG@FDIALNHP@?$AA?1?$AAa?$AAp?$AAp?$AA1?$AA?1?$AAi?$AAf?$AAd?$AA?1@	unicode
+100095c0	u_/app1/ifd/	unicode
+100095d8	??_C@_1CE@IEFOKNNK@?$AAe?$AAx?$AAi?$AAf?$AA?1?$AA?$HL?$AAu?$AAi?$AAn?$AAt?$AA?$DN?$AA4?$AA0?$AA9?$AA6@	unicode
+100095d8	u_exif/{uint=4096	unicode
+100095fc	??_C@_1CE@EPACHOHP@?$AAe?$AAx?$AAi?$AAf?$AA?1?$AA?$HL?$AAu?$AAi?$AAn?$AAt?$AA?$DN?$AA4?$AA0?$AA9?$AA6@	unicode
+100095fc	u_exif/{uint=4096	unicode
+10009620	??_C@_0BO@IGEMMNGA@?$CF04d?3?$CF02d?3?$CF02d?5?$CF02d?3?$CF02d?3?$CF02d@	TerminatedCString
+10009620	s_%04d:%02d:%02d_%02d:%02d:%02d	TerminatedCString
+10009640	??_C@_1BG@OKLCODKP@?$AA?$HL?$AAu?$AAi?$AAn?$AAt?$AA?$DN?$AA3?$AA0?$AA6?$AA?$HN@	unicode
+10009640	u_{uint=306}	unicode
+10009658	??_C@_1DO@NNCOINOO@?$AA?1?$AAi?$AAf?$AAd?$AA?1?$AAx?$AAm?$AAp?$AA?1?$AAP?$AAa?$AAd?$AAd?$AAi?$AAn@	unicode
+10009658	u_/ifd/xmp/Paddin	unicode
+10009698	??_C@_1DG@NJLBCLDE@?$AA?1?$AAx?$AAm?$AAp?$AA?1?$AAP?$AAa?$AAd?$AAd?$AAi?$AAn?$AAg?$AAS?$AAc?$AAh@	unicode
+10009698	u_/xmp/PaddingSch	unicode
+100096d0	??_C@_1DG@KMLAIMMC@?$AA?1?$AAi?$AAf?$AAd?$AA?1?$AAP?$AAa?$AAd?$AAd?$AAi?$AAn?$AAg?$AAS?$AAc?$AAh@	unicode
+100096d0	u_/ifd/PaddingSch	unicode
+10009708	??_C@_1EA@OKKGAMAD@?$AA?1?$AAa?$AAp?$AAp?$AA1?$AA?1?$AAi?$AAf?$AAd?$AA?1?$AAP?$AAa?$AAd?$AAd?$AAi@	unicode
+10009708	u_/app1/ifd/Paddi	unicode
+10009748	??_C@_1EA@DJLIOKHJ@?$AA?1?$AAi?$AAf?$AAd?$AA?1?$AAe?$AAx?$AAi?$AAf?$AA?1?$AAP?$AAa?$AAd?$AAd?$AAi@	unicode
+10009748	u_/ifd/exif/Paddi	unicode
+10009788	??_C@_1EK@FFJPPHEG@?$AA?1?$AAa?$AAp?$AAp?$AA1?$AA?1?$AAi?$AAf?$AAd?$AA?1?$AAe?$AAx?$AAi?$AAf?$AA?1@	unicode
+10009788	u_/app1/ifd/exif/	unicode
+100097d4	??_C@_1BI@FCMLLAGN@?$AA?$CF?$AAd?$AA?4?$AA?$CF?$AAd?$AA?4?$AA?$CF?$AAd?$AA?4?$AA?$CF?$AAd@	unicode
+100097d4	u_%d.%d.%d.%d	unicode
+100097f0	??_C@_1EA@DJHIMMNJ@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?5?$AAW?$AAi?$AAn?$AAd?$AAo@	unicode
+100097f0	u_Microsoft_Windo	unicode
+10009830	??_C@_1BI@PCKHIAHD@?$AA?1?$AAa?$AAp?$AAp?$AA1?$AA?1?$AAt?$AAh?$AAu?$AAm?$AAb@	unicode
+10009830	u_/app1/thumb	unicode
+10009848	??_C@_1CO@MIJIOHLE@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?4?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt@	unicode
+10009848	u_System.Applicat	unicode
+10009878	__GUID_08fb9676_b444_41e8_8dbe_6a53a542bff1	undefined
+10009888	__GUID_feaa2a8d_b3f3_43e4_b25c_d1de990a1ae1	undefined
+10009898	__GUID_fdff62a4_3b50_491f_9fc3_a17b59d11066	undefined
+100098a8	??_C@_13JOFGPIOO@?$AA?4@	unicode
+100098a8	u_.	unicode
+100098ac	??_C@_17MJJFLMHE@?$AA?$HO?$AAP?$AAI@	unicode
+100098ac	u_~PI	unicode
+100098b4	__GUID_f490eb00_1240_11d1_9888_006097deacf9	
+100098c4	__GUID_002e7247_5756_425a_a29d_b30e1df17506	undefined
+100098d4	??_C@_1DM@NACLPJFF@?$AA?1?$AAa?$AAp?$AAp?$AA1?$AA?1?$AAi?$AAf?$AAd?$AA?1?$AAe?$AAx?$AAi?$AAf?$AA?1@	unicode
+100098d4	u_/app1/ifd/exif/	unicode
+10009910	??_C@_1IG@NKOEINIK@?$AA?1?$AAx?$AAm?$AAp?$AA?1?$AAh?$AAt?$AAt?$AAp?$AA?2?$AA?3?$AA?2?$AA?1?$AA?2?$AA?1@	unicode
+10009910	u_/xmp/http\:\/\/	unicode
+10009998	??_C@_1JA@MDLNEIJP@?$AA?1?$AAx?$AAm?$AAp?$AA?1?$AAh?$AAt?$AAt?$AAp?$AA?2?$AA?3?$AA?2?$AA?1?$AA?2?$AA?1@	unicode
+10009998	u_/xmp/http\:\/\/	unicode
+10009a28	??_C@_1IE@DCAAEEBI@?$AA?1?$AAx?$AAm?$AAp?$AA?1?$AAh?$AAt?$AAt?$AAp?$AA?2?$AA?3?$AA?2?$AA?1?$AA?2?$AA?1@	unicode
+10009a28	u_/xmp/http\:\/\/	unicode
+10009ab0	??_C@_1IE@IKLMCDHN@?$AA?1?$AAx?$AAm?$AAp?$AA?1?$AAh?$AAt?$AAt?$AAp?$AA?2?$AA?3?$AA?2?$AA?1?$AA?2?$AA?1@	unicode
+10009ab0	u_/xmp/http\:\/\/	unicode
+10009b38	??_C@_1IA@FKGMDGOK@?$AA?1?$AAx?$AAm?$AAp?$AA?1?$AAh?$AAt?$AAt?$AAp?$AA?2?$AA?3?$AA?2?$AA?1?$AA?2?$AA?1@	unicode
+10009b38	u_/xmp/http\:\/\/	unicode
+10009bb8	??_C@_1IA@OCNAFBIP@?$AA?1?$AAx?$AAm?$AAp?$AA?1?$AAh?$AAt?$AAt?$AAp?$AA?2?$AA?3?$AA?2?$AA?1?$AA?2?$AA?1@	unicode
+10009bb8	u_/xmp/http\:\/\/	unicode
+10009c38	_CLSID_HxHelpPane	undefined
+10009c48	??_C@_1BE@NFEAKCAJ@?$AAT?$AAE?$AAX?$AAT?$AAS?$AAT?$AAY?$AAL?$AAE@	unicode
+10009c48	u_TEXTSTYLE	unicode
+10009c74	??_C@_1DK@FDGBIIII@?$AAL?$AAo?$AAg?$AAi?$AAc?$AAa?$AAl?$AA?5?$AAP?$AAe?$AAr?$AAf?$AAo?$AAr?$AAm@	unicode
+10009c74	u_Logical_Perform	unicode
+10009cb0	??_C@_1CK@BOCFEOCJ@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AA?5?$AAD?$AAr?$AAo?$AAp?$AAE@	unicode
+10009cb0	u_Preferred_DropE	unicode
+10009cdc	??_C@_1CA@PCFNPDAM@?$AAP?$AAa?$AAs?$AAt?$AAe?$AA?5?$AAS?$AAu?$AAc?$AAc?$AAe?$AAe?$AAd?$AAe?$AAd@	unicode
+10009cdc	u_Paste_Succeeded	unicode
+10009cfc	??_C@_1CK@PIMKBGGH@?$AAP?$AAe?$AAr?$AAf?$AAo?$AAr?$AAm?$AAe?$AAd?$AA?5?$AAD?$AAr?$AAo?$AAp?$AAE@	unicode
+10009cfc	u_Performed_DropE	unicode
+10009d28	??_C@_1BK@BGCKAOHF@?$AAF?$AAi?$AAl?$AAe?$AAN?$AAa?$AAm?$AAe?$AAM?$AAa?$AAp?$AAW@	unicode
+10009d28	u_FileNameMapW	unicode
+10009d44	??_C@_1BI@FNHEGNDM@?$AAF?$AAi?$AAl?$AAe?$AAN?$AAa?$AAm?$AAe?$AAM?$AAa?$AAp@	unicode
+10009d44	u_FileNameMap	unicode
+10009d5c	??_C@_1DE@MKJMABJE@?$AAD?$AAa?$AAt?$AAa?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAF?$AAi?$AAl?$AAe?$AAs@	unicode
+10009d5c	u_DataObjectFiles	unicode
+10009da4	__real@00000000	undefined4
+10009da8	__real@35800000	undefined
+10009dac	__real@3e800000	undefined4
+10009db0	__real@3f000000	undefined
+10009db4	__real@3f400000	undefined4
+10009db8	__real@3f54fdf4	
+10009dbc	__real@3f59999a	undefined
+10009dc0	__real@3f666666	undefined4
+10009dc4	__real@3f800000	undefined4
+10009dc8	__real@3f80a3d7	undefined4
+10009dcc	__real@3f99999a	undefined4
+10009dd0	__real@3f99ba5e	undefined
+10009dd8	__real@3fd5555560000000	undefined8
+10009de0	__real@3fe0000000000000	undefined
+10009de8	__real@4008000000000000	undefined8
+10009df0	__real@400921fb53c8d4f1	
+10009df8	__real@4010000000000000	undefined
+10009e00	__real@401921fb53c8d4f1	
+10009e08	__real@4052000000000000	undefined8
+10009e10	__real@4056800000000000	undefined
+10009e18	__real@4066800000000000	undefined
+10009e20	__real@4070e00000000000	undefined
+10009e28	__real@4076800000000000	undefined8
+10009e30	__real@40efffe000000000	undefined
+10009e38	__real@41000000	undefined
+10009e3c	__real@41100000	undefined4
+10009e40	__real@41a00000	undefined4
+10009e44	__real@41e80000	undefined
+10009e48	__real@42900000	undefined
+10009e4c	__real@42c00000	undefined
+10009e50	__real@42c7fae1	undefined
+10009e54	__real@42c80000	undefined
+10009e58	__real@42c8051f	undefined4
+10009e5c	__real@43160000	undefined
+10009e60	__real@437f0000	undefined4
+10009e64	__real@bf800000	undefined4
+10009e68	__real@c066800000000000	undefined
+10009e70	__xmm@00000001000000010000000000000000	undefined
+10009e80	__xmm@0000000a0000000000000000ffffffff	undefined
+10009e90	__xmm@00ff00ff00ff00ff00ff00ff00ff00ff	undefined
+10009ea0	__xmm@3f80000000000000000000003f800000	undefined
+10009eb0	__xmm@3f8000000000000000000000bf800000	undefined
+10009ec0	__xmm@40520000000000004052000000000000	undefined
+10009ed0	__xmm@40580000000000004058000000000000	undefined
+10009ee0	__xmm@41f00000000000000000000000000000	undefined
+10009ef0	__xmm@80000000800000008000000080000000	undefined4
+10009f00	__xmm@ff00ff00ff00ff00ff00ff00ff00ff00	undefined
+10009fc0	___safe_se_handler_table	ImageBaseOffset32
+1000ae98	___rtc_iaa	undefined
+1000ae9c	___rtc_izz	undefined4
+1000aea0	___rtc_taa	undefined4
+1000aea4	___rtc_tzz	undefined4
+1000ed23	switchD_1000ed23::switchD	
+1000ed51	switchD_1000ed23::caseD_30	
+1000ed51	switchD_1000ed23::caseD_31	
+1000ed51	switchD_1000ed23::caseD_32	
+1000ed51	switchD_1000ed23::caseD_33	
+1000ed51	switchD_1000ed23::caseD_34	
+1000ed51	switchD_1000ed23::caseD_35	
+1000ed51	switchD_1000ed23::caseD_36	
+1000ed51	switchD_1000ed23::caseD_37	
+1000ed6e	switchD_1000ed23::default	
+1000ed75	switchD_1000ed23::switchdataD_1000ed75	pointer
+1000ed79	switchD_1000ed23::switchdataD_1000ed79	byte
+100296cd	ATL::AtlModuleRegisterWndClassInfoT<ATL::AtlModuleRegisterWndClassInfoParamW>::override::prt_100296cd_f0474d34	
+1003a33f	switchD_1003a33f::switchD	
+1003a346	switchD_1003a33f::caseD_1a	
+1003a35b	switchD_1003a33f::caseD_20	
+1003a35b	switchD_1003a33f::caseD_21	
+1003a35b	switchD_1003a33f::caseD_22	
+1003a35b	switchD_1003a33f::caseD_27	
+1003a36f	switchD_1003a33f::caseD_1b	
+1003a386	switchD_1003a33f::caseD_1c	
+1003a38e	switchD_1003a33f::caseD_1d	
+1003a396	switchD_1003a33f::caseD_1f	
+1003a3ab	switchD_1003a33f::caseD_26	
+1003a3b9	switchD_1003a33f::caseD_23	
+1003a3c3	switchD_1003a33f::caseD_24	
+1003a3cf	switchD_1003a33f::caseD_25	
+1003a3db	switchD_1003a33f::caseD_1e	
+1003a410	switchD_1003a33f::caseD_28	
+1003a42d	switchD_1003a33f::caseD_29	
+1003a44a	switchD_1003a33f::caseD_2a	
+1003a467	switchD_1003a33f::caseD_2b	
+1003a4a4	switchD_1003a33f::switchdataD_1003a4a4	pointer
+10047332	switchD_10047332::switchD	
+10047339	switchD_10047332::caseD_6	
+10047341	switchD_10047332::caseD_3	
+10047349	switchD_10047332::caseD_8	
+10047351	switchD_10047332::caseD_5	
+10047359	switchD_10047332::caseD_7	
+10047361	switchD_10047332::caseD_2	
+10047369	switchD_10047332::caseD_4	
+10047371	switchD_10047332::caseD_1	
+1004738d	switchD_10047332::switchdataD_1004738d	pointer
+100669c6	switchD_100669c6::switchD	
+100669cd	switchD_100669c6::caseD_1	
+100669fc	switchD_100669c6::caseD_2	
+10066a3a	switchD_100669c6::caseD_3	
+10066a61	switchD_100669c6::caseD_4	
+10066a8b	switchD_100669c6::caseD_5	
+10066ab5	switchD_100669c6::caseD_6	
+10066adf	switchD_100669c6::caseD_7	
+10066b18	switchD_100669c6::caseD_8	
+10066b42	switchD_100669c6::default	
+10066b50	switchD_100669c6::switchdataD_10066b50	undefined
+10070bb6	switchD_10070bb6::switchD	
+10070bbd	switchD_10070bb6::caseD_407	
+10070bc9	switchD_10070bb6::caseD_401	
+10070bd4	switchD_10070bb6::caseD_408	
+10070bdb	switchD_10070bb6::caseD_402	
+10070be2	switchD_10070bb6::caseD_40b	
+10070be7	switchD_10070bb6::caseD_404	
+10070be7	switchD_10070bb6::caseD_405	
+10070bf5	switchD_10070bb6::caseD_411	
+10070bfa	switchD_10070bb6::caseD_400	
+10070bfa	switchD_10070bb6::caseD_403	
+10070bfe	switchD_10070bb6::caseD_409	
+10070bfe	switchD_10070bb6::caseD_40d	
+10070bfe	switchD_10070bb6::caseD_40e	
+10070bfe	switchD_10070bb6::caseD_40f	
+10070bfe	switchD_10070bb6::caseD_410	
+10070c1f	switchD_10070bb6::caseD_40c	
+10070c26	switchD_10070bb6::caseD_412	
+10070c2d	switchD_10070bb6::caseD_406	
+10070c46	switchD_10070bb6::caseD_40a	
+10070ca0	switchD_10070bb6::switchdataD_10070ca0	pointer
+10075a85	switchD_10075a85::switchD	
+10075a8c	switchD_10075a85::caseD_8	
+10075a90	switchD_10075a85::caseD_3	
+10075a94	switchD_10075a85::caseD_6	
+10075a98	switchD_10075a85::caseD_5	
+10075a9c	switchD_10075a85::caseD_7	
+10075aa0	switchD_10075a85::caseD_2	
+10075aa4	switchD_10075a85::caseD_4	
+10075aa8	switchD_10075a85::caseD_1	
+10075aac	switchD_10075a85::switchdataD_10075aac	pointer
+1007b00f	___CxxFrameHandler3	
+1007b05c	__o__cexit	
+1007b05c	__cexit	
+1007b0fc	__o_terminate	
+1007b0fc	_terminate	
+1007b114	___current_exception	
+1007b120	___current_exception_context	
+10082e4c	__tls_start	undefined
+10082e50	__Init_thread_epoch	undefined
+10082e54	__tls_end	undefined
+1008e054	__TI1?AVException@Base@@	undefined
+1008e064	__CT??_R0?AVException@Base@@@8??0Exception@Base@@QAE@ABV01@@Z12	undefined
+1008e080	__CT??_R0?AVGdiException@Base@@@8??0GdiException@Base@@QAE@ABV01@@Z16	undefined
+1008e09c	__TI2?AVGdiException@Base@@	undefined
+1008e0ac	__CTA1?AVException@Base@@	undefined
+1008e0b4	__CTA2?AVGdiException@Base@@	undefined
+1008e0c0	___pobjMapEntryFirst	undefined
+1008e0c4	___pobjMapEntryLast	undefined4
+1008e0c8	ImgDelayDescr@1008e0c8	ImgDelayDescr
+1008e0c8	__DELAY_IMPORT_DESCRIPTOR_photobase_dll	ImgDelayDescr
+1008e0e8	__NULL_DELAY_IMPORT_DESCRIPTOR	undefined
+1008e108	ImgDelayDescr_INT@1008e108	ImageBaseOffset32
+1008e160	_PhotoBase_NULL_THUNK_DATA_DLN	dword
+1008e45c	ImgDelayDescr_Bound_IAT@1008e45c	dword
+1008e460	_PhotoBase_NULL_THUNK_DATA_DLB	undefined
+1008f144	?data@?$_CComChainData@VModeControlCommon@@VSlideshowModeControl@@@ATL@@2U_ATL_CHAINDATA@2@A	_ATL_CHAINDATA
+1008f144	ATL::_CComChainData<ModeControlCommon,SlideshowModeControl>::data	_ATL_CHAINDATA
+1008f14c	?data@?$_CComChainData@VModeControlCommon@@VTweakerModeControl@@@ATL@@2U_ATL_CHAINDATA@2@A	_ATL_CHAINDATA
+1008f14c	ATL::_CComChainData<ModeControlCommon,TweakerModeControl>::data	_ATL_CHAINDATA
+1008f158	?wc@?1??GetWndClassInfo@?$CWindowImpl@VShellListIterator@@VCWindow@ATL@@V?$CWinTraits@$0FGAAAAAA@$0A@@3@@ATL@@SGAAU_ATL_WNDCLASSINFOW@3@XZ@4U43@A	_ATL_WNDCLASSINFOW
+1008f158	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_ATL::CWindowImpl<ShellListIterator,ATL::CWindow,ATL::CWinTraits<1442840576,0>_>::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f1e8	?wc@?1??GetWndClassInfo@?$CWindowImpl@VNotificationWindow@ShellItemWatcher@@VCWindow@ATL@@V?$CWinTraits@$0IAAAAAAA@$0A@@4@@ATL@@SGAAU_ATL_WNDCLASSINFOW@3@XZ@4U43@A	_ATL_WNDCLASSINFOW
+1008f1e8	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_ATL::CWindowImpl<ShellItemWatcher::NotificationWindow,ATL::CWindow,ATL::CWinTraits<2147483648,0>_>::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f278	?wc@?1??GetWndClassInfo@?$CWindowImpl@VSimpleSlideshowDisplay@@VCWindow@ATL@@V?$CWinTraits@$0FGAAAAAA@$0A@@3@@ATL@@SGAAU_ATL_WNDCLASSINFOW@3@XZ@4U43@A	_ATL_WNDCLASSINFOW
+1008f278	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_ATL::CWindowImpl<SimpleSlideshowDisplay,ATL::CWindow,ATL::CWinTraits<1442840576,0>_>::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f308	?wc@?1??GetWndClassInfo@?$CWindowImpl@VTweakerDisplay@@VCWindow@ATL@@V?$CWinTraits@$0FGAAAAAA@$0A@@3@@ATL@@SGAAU_ATL_WNDCLASSINFOW@3@XZ@4U43@A	_ATL_WNDCLASSINFOW
+1008f308	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_ATL::CWindowImpl<TweakerDisplay,ATL::CWindow,ATL::CWinTraits<1442840576,0>_>::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f394	?data@?$_CComChainData@V?$BaseChildImpl@VPhotoMediaHandlerCanvas@@V?$CWindowImpl@VPhotoMediaHandlerCanvas@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0A@@3@@ATL@@@ModularWindow@@VPhotoMediaHandlerCanvas@@@ATL@@2U_ATL_CHAINDATA@2@A	_ATL_CHAINDATA
+1008f394	ATL::_CComChainData<ModularWindow::BaseChildImpl<PhotoMediaHandlerCanvas,ATL::CWindowImpl<PhotoMediaHandlerCanvas,ATL::CWindow,ATL::CWinTraits<1107296256,0>_>_>,PhotoMediaHandlerCanvas>::data	_ATL_CHAINDATA
+1008f3a0	?wc@?1??GetWndClassInfo@PhotoMediaHandlerCanvas@@SGAAU_ATL_WNDCLASSINFOW@ATL@@XZ@4U34@A	_ATL_WNDCLASSINFOW
+1008f3a0	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_PhotoMediaHandlerCanvas::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f430	?wc@?1??GetWndClassInfo@?$CWindowImpl@VPhotoDocument@@VCWindow@ATL@@V?$CWinTraits@$0FGAAAAAA@$0A@@3@@ATL@@SGAAU_ATL_WNDCLASSINFOW@3@XZ@4U43@A	_ATL_WNDCLASSINFOW
+1008f430	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_ATL::CWindowImpl<PhotoDocument,ATL::CWindow,ATL::CWinTraits<1442840576,0>_>::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f4c0	?wc@?1??GetWndClassInfo@?$CWindowImpl@VWorkerGarbageCollector@@VCWindow@ATL@@V?$CWinTraits@$0FGAAAAAA@$0A@@3@@ATL@@SGAAU_ATL_WNDCLASSINFOW@3@XZ@4U43@A	_ATL_WNDCLASSINFOW
+1008f4c0	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_ATL::CWindowImpl<WorkerGarbageCollector,ATL::CWindow,ATL::CWinTraits<1442840576,0>_>::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f54c	?data@?$_CComCreatorData@V?$CComInternalCreator@V?$CComTearOffObject@V?$EnumVariantTearOff@VSlideshowFrameWindow@@@AccPrivate@UIBase@@@ATL@@@ATL@@@ATL@@2U_ATL_CREATORDATA@2@A	_ATL_CREATORDATA
+1008f54c	ATL::_CComCreatorData<ATL::CComInternalCreator<ATL::CComTearOffObject<UIBase::AccPrivate::EnumVariantTearOff<SlideshowFrameWindow>_>_>_>::data	_ATL_CREATORDATA
+1008f550	?wc@?1??GetWndClassInfo@?$CWindowImpl@VPagePane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@SGAAU_ATL_WNDCLASSINFOW@3@XZ@4U43@A	_ATL_WNDCLASSINFOW
+1008f550	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_ATL::CWindowImpl<PagePane,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f640	?data@?$_CComChainData@V?$BaseChildImpl@VPagePane@@V?$CWindowImpl@VPagePane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@VPagePane@@@ATL@@2U_ATL_CHAINDATA@2@A	_ATL_CHAINDATA
+1008f640	ATL::_CComChainData<ModularWindow::BaseChildImpl<PagePane,ATL::CWindowImpl<PagePane,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>_>,PagePane>::data	_ATL_CHAINDATA
+1008f648	?data@?$_CComChainData@V?$BaseChildImpl@VNavigationPane@@V?$CWindowImpl@VNavigationPane@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@VNavigationPane@@@ATL@@2U_ATL_CHAINDATA@2@A	_ATL_CHAINDATA
+1008f648	ATL::_CComChainData<ModularWindow::BaseChildImpl<NavigationPane,ATL::CWindowImpl<NavigationPane,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>_>,NavigationPane>::data	_ATL_CHAINDATA
+1008f650	?wc@?1??GetWndClassInfo@NavigationPane@@SGAAU_ATL_WNDCLASSINFOW@ATL@@XZ@4U34@A	_ATL_WNDCLASSINFOW
+1008f650	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_NavigationPane::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f6dc	?data@?$_CComChainData@V?$BaseChildImpl@VCommandBar@ModularWindow@@V?$CWindowImpl@VCommandBar@ModularWindow@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@4@@ATL@@@ModularWindow@@VCommandBar@2@@ATL@@2U_ATL_CHAINDATA@2@A	_ATL_CHAINDATA
+1008f6dc	ATL::_CComChainData<ModularWindow::BaseChildImpl<ModularWindow::CommandBar,ATL::CWindowImpl<ModularWindow::CommandBar,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>_>,ModularWindow::CommandBar>::data	_ATL_CHAINDATA
+1008f6e8	?wc@?1??GetWndClassInfo@CommandBar@ModularWindow@@SGAAU_ATL_WNDCLASSINFOW@ATL@@XZ@4U45@A	_ATL_WNDCLASSINFOW
+1008f6e8	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_ModularWindow::CommandBar::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f778	?wc@?1??GetWndClassInfo@?$CWindowImpl@VSlideshowBackgroundWindow@@VCWindow@ATL@@V?$CWinTraits@$0IAAAAAAA@$0IA@@3@@ATL@@SGAAU_ATL_WNDCLASSINFOW@3@XZ@4U43@A	_ATL_WNDCLASSINFOW
+1008f778	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_ATL::CWindowImpl<SlideshowBackgroundWindow,ATL::CWindow,ATL::CWinTraits<2147483648,128>_>::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f868	?data@?$_CComCreatorData@V?$CComInternalCreator@V?$CComTearOffObject@V?$EnumVariantTearOff@VButtonEx@UIControls@@@AccPrivate@UIBase@@@ATL@@@ATL@@@ATL@@2U_ATL_CREATORDATA@2@A	_ATL_CREATORDATA
+1008f868	ATL::_CComCreatorData<ATL::CComInternalCreator<ATL::CComTearOffObject<UIBase::AccPrivate::EnumVariantTearOff<UIControls::ButtonEx>_>_>_>::data	_ATL_CREATORDATA
+1008f870	?wc@?1??GetWndClassInfo@?$CWindowImpl@VContextMenu@ModularWindow@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@4@@ATL@@SGAAU_ATL_WNDCLASSINFOW@3@XZ@4U43@A	_ATL_WNDCLASSINFOW
+1008f870	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_ATL::CWindowImpl<ModularWindow::ContextMenu,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f8fc	?data@?$_CComChainData@V?$BaseChildImpl@VNavigationBar@@V?$CWindowImpl@VNavigationBar@@VCWindow@ATL@@V?$CWinTraits@$0ECAAAAAA@$0BAAAA@@3@@ATL@@@ModularWindow@@VNavigationBar@@@ATL@@2U_ATL_CHAINDATA@2@A	_ATL_CHAINDATA
+1008f8fc	ATL::_CComChainData<ModularWindow::BaseChildImpl<NavigationBar,ATL::CWindowImpl<NavigationBar,ATL::CWindow,ATL::CWinTraits<1107296256,65536>_>_>,NavigationBar>::data	_ATL_CHAINDATA
+1008f908	?wc@?1??GetWndClassInfo@NavigationBar@@SGAAU_ATL_WNDCLASSINFOW@ATL@@XZ@4U34@A	_ATL_WNDCLASSINFOW
+1008f908	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_NavigationBar::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008f998	?wc@?1??GetWndClassInfo@StaticTextEx@UIControls@@SGAAU_ATL_WNDCLASSINFOW@ATL@@XZ@4U45@A	_ATL_WNDCLASSINFOW
+1008f998	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_UIControls::StaticTextEx::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008fab8	?wc@?1??GetWndClassInfo@?$CWindowImpl@VPopupSliderTrackBar@UIControlsPrivate@@V?$CTrackBarCtrlT@VCWindow@ATL@@@WTL@@V?$CWinTraits@$0FGAAAAAA@$0A@@ATL@@@ATL@@SGAAU_ATL_WNDCLASSINFOW@3@XZ@4U43@A	_ATL_WNDCLASSINFOW
+1008fab8	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_ATL::CWindowImpl<UIControlsPrivate::PopupSliderTrackBar,WTL::CTrackBarCtrlT<ATL::CWindow>,ATL::CWinTraits<1442840576,0>_>::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008fb48	?wc@?1??GetWndClassInfo@PopupSlider@UIControls@@SGAAU_ATL_WNDCLASSINFOW@ATL@@XZ@4U45@A	_ATL_WNDCLASSINFOW
+1008fb48	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_UIControls::PopupSlider::GetWndClassInfo(void)'::__l2::wc	_ATL_WNDCLASSINFOW
+1008fc90	?g_pfnMixBits@UIBasePrivate@@3P6GXIPBX0PAXIIIII@ZA	pointer
+1008fc90	UIBasePrivate::g_pfnMixBits	pointer
+1008fc94	_WPP_GLOBAL_Control	pointer
+1008fc98	?_tih@?$IDispatchImpl@UIAccessible@@$1?_GUID_618736e0_3c3d_11cf_810c_00aa00389b71@@3U__s_GUID@@B$1?m_libid@CAtlModule@ATL@@2U_GUID@@A$00$0A@VCComTypeInfoHolder@ATL@@@ATL@@1VCComTypeInfoHolder@2@A	pointer
+1008fc98	ATL::IDispatchImpl<IAccessible,&struct___s_GUID_const__GUID_618736e0_3c3d_11cf_810c_00aa00389b71,&public:_static_struct__GUID_ATL::CAtlModule::m_libid,1,0,ATL::CComTypeInfoHolder>::_tih	pointer
+1008fcb4	?_AtlBaseModule@ATL@@3VCAtlBaseModule@1@A	CAtlBaseModule
+1008fcb4	ATL::_AtlBaseModule	CAtlBaseModule
+1008fcf0	?_AtlComModule@ATL@@3VCAtlComModule@1@A	CAtlComModule
+1008fcf0	ATL::_AtlComModule	CAtlComModule
+1008fd34	??_R0?AVException@Base@@@8	TypeDescriptor
+1008fd34	Base::Exception::RTTI_Type_Descriptor	TypeDescriptor
+1008fd34	class_Base::Exception_`RTTI_Type_Descriptor'	TypeDescriptor
+1008fd54	??_R0?AVGdiException@Base@@@8	TypeDescriptor
+1008fd54	Base::GdiException::RTTI_Type_Descriptor	TypeDescriptor
+1008fd54	class_Base::GdiException_`RTTI_Type_Descriptor'	TypeDescriptor
+1008fd74	??_R0?AVtype_info@@@8	TypeDescriptor
+1008fd74	type_info::RTTI_Type_Descriptor	TypeDescriptor
+1008fd74	class_type_info_`RTTI_Type_Descriptor'	TypeDescriptor
+1008fdc0	___security_cookie	undefined4
+1008fe00	___security_cookie_complement	undefined4
+1008fe04	___isa_enabled	undefined4
+1008fe08	__Init_global_epoch	undefined4
+1008fe0c	___scrt_ucrt_dll_is_in_use	undefined4
+1008fe10	_WinbaseIsolationAwarePrivateT_UnPgpgk	undefined4
+1008fe14	?rcDefault@CWindow@ATL@@2UtagRECT@@A	tagRECT
+1008fe14	ATL::CWindow::rcDefault	tagRECT
+1008fe2c	?s_eGlobalStateAnimEnable@ButtonEx@UIControls@@0W4EGlobalStateTransitionAnimationEnabled@12@A	EGlobalStateTransitionAnimationEnabled
+1008fe2c	UIControls::ButtonEx::s_eGlobalStateAnimEnable	EGlobalStateTransitionAnimationEnabled
+1008ff80	?_AtlWinModule@ATL@@3VCAtlWinModule@1@A	CAtlWinModule
+1008ff80	ATL::_AtlWinModule	CAtlWinModule
+10090040	?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA	__uint64
+10090040	`__local_stdio_printf_options'::__l2::_OptionsStorage	__uint64
+10090048	?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA	__uint64
+10090048	`__local_stdio_scanf_options'::__l2::_OptionsStorage	__uint64
+10090374	___scrt_current_native_startup_state	undefined4
+10090378	___scrt_native_startup_lock	undefined4
+10090398	?__type_info_root_node@@3U__type_info_node@@A	__type_info_node
+10090398	__type_info_root_node	__type_info_node
+100903a0	___scrt_debugger_hook_flag	undefined
+100903a4	___isa_available	undefined4
+100903a8	___favor	undefined4
+100903ac	ImgDelayDescr_Module_Handle@100903ac	undefined
+100903ac	__hmod__PhotoBase_dll	undefined
+100903d8	_tls_index	undefined4
+100903d8	__tls_index	undefined4
+100903dc	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUvzhvoUwooUlyquivUrDIGUhgwzucOlyq@PhotoViewer	undefined
+100903e0	_IsolationAwarePrivateT_SAbnPgpgk	undefined4
+100903e4	_WinbaseIsolationAwarePrivateT_SpYRNahcpNYYRQ	undefined4
+100903e8	?_pAtlModule@ATL@@3PAVCAtlModule@1@A	CAtlModule *
+100903e8	ATL::_pAtlModule	CAtlModule *
+100903ec	?_pPerfRegFunc@ATL@@3P6GJPAUHINSTANCE__@@@ZA	_func_long_HINSTANCE___ptr *
+100903ec	ATL::_pPerfRegFunc	_func_long_HINSTANCE___ptr *
+100903f0	?_pPerfUnRegFunc@ATL@@3P6GJXZA	_func_long *
+100903f0	ATL::_pPerfUnRegFunc	_func_long *
+100903f4	_IsolationAwarePrivateT_SqbjaYRiRY	undefined4
+100903f8	?m_libid@CAtlModule@ATL@@2U_GUID@@A	_GUID
+100903f8	ATL::CAtlModule::m_libid	_GUID
+10090408	_WPP_MAIN_CB	undefined
+10090458	_WPP_REGISTRATION_GUIDS	undefined4
+10090460	?m_sLowMemoryInitOnce@PhotoDocumentLoadWorker@@0T_RTL_RUN_ONCE@@A	_RTL_RUN_ONCE
+10090460	PhotoDocumentLoadWorker::m_sLowMemoryInitOnce	_RTL_RUN_ONCE
+100904a8	?_Module@@3VCAppModule@WTL@@A	CAppModule
+100904a8	_Module	CAppModule
+100904e4	?s_engineWrapper@@3VPhotoEngine@@A	PhotoEngine
+100904e4	s_engineWrapper	PhotoEngine
+100904e8	?s_dwLastThumbnailRequestTicks@PhotoDocument@@0KA	ulong
+100904e8	PhotoDocument::s_dwLastThumbnailRequestTicks	ulong
+100904ec	?s_critSecThumbnailRequestTicks@PhotoDocument@@0VCCriticalSection@ATL@@A	CCriticalSection
+100904ec	PhotoDocument::s_critSecThumbnailRequestTicks	CCriticalSection
+10090578	?g_theBitmapCache@GdipUtilPrivate@@3VBitmapCache@1@A	BitmapCache
+10090578	GdipUtilPrivate::g_theBitmapCache	BitmapCache
+100905d8	?g_FontCache@GdipUtilPrivate@@3VFontCache@1@A	FontCache
+100905d8	GdipUtilPrivate::g_FontCache	FontCache
+10090adc	?s_pfn@?1??IsolationAwareQueryActCtxW@@9@28@4P6GHKPAX0K0KPAK@ZA	undefined4
+10090ae0	?s_pfn@?1??IsolationAwareCreateActCtxW@@9@4@4P6GPAXPBUtagACTCTXW@@@ZA	undefined4
+10090ae4	?s_pfn@?1??IsolationAwareFindActCtxSectionStringW@@9@20@4P6GHKPBU_GUID@@KPBGPAUtagACTCTX_SECTION_KEYED_DATA@@@ZA	undefined4
+10090ae8	?s_pfn@?1??IsolationAwareActivateActCtx@@9@8@4P6GHPAXPAK@ZA	undefined4
+10090aec	?m@?1??WinbaseIsolationAwarePrivatetRgCebPnQQeRff_xReaRYQP_QYY@@9@4@4UIsolationAwarePrivate_zHGnoyr_zBqHyr_vAsB@@A	undefined
+10090af0	?s_pfn@?1??IsolationAwareDeactivateActCtx@@9@8@4P6GHKK@ZA	undefined4
+10090af4	___@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUvmwfhviUexPyrmzirvhUhixUzgoHBUzgohUivgzroUlyquivUrDIGUhgwzucOlyq@atls	undefined
+10090af8	?s_pfn@?1??IsolationAwareInitCommonControlsEx@@9@4@4P6GHPBUtagINITCOMMONCONTROLSEX@@@ZA	undefined4
+10090afc	?m@?1??CommctrlIsolationAwarePrivatetRgCebPnQQeRff_pbZPgYQP_QYY@@9@4@4UIsolationAwarePrivate_zHGnoyr_zBqHyr_vAsB@@A	undefined
+10090b00	?m@?1??CommdlgIsolationAwarePrivatetRgCebPnQQeRff_pbZQYTQP_QYY@@9@4@4UIsolationAwarePrivate_zHGnoyr_zBqHyr_vAsB@@A	undefined
+10090b04	?s_pfn@?1??IsolationAwareGetSaveFileNameW@@9@4@4P6GHPAUtagOFNW@@@ZA	undefined4
+10090b08	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUvzhvoUslhgUyrmzirvhUlyquivUrDIGUhgwzucOlyq@Host	undefined
+10090b0c	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUvzhvoUnlwvxlmgiloUyrmzirvhUlyquivUrDIGUhgwzucOlyq@ModeControl	undefined
+10090b10	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUvzhvoUhorwvhsldUwrhkozbxlmgiloUyrmzirvhUlyquivUrDIGUhgwzucOlyq@SlideshowDisplay	undefined
+10090b14	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUvzhvoUhorwvhsldUfgrohUyrmzirvhUlyquivUrDIGUhgwzucOlyq@SlideshowUtils	undefined
+10090b18	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUvzhvoUgdvzpviUwrhkozbxlmgiloUyrmzirvhUlyquivUrDIGUhgwzucOlyq@TweakerDisplay	undefined
+10090b1c	?$TSS0@?1??GetWndClassInfo@PhotoMediaHandlerCanvas@@SGAAU_ATL_WNDCLASSINFOW@ATL@@XZ@4HA	int
+10090b1c	`public:_static_struct_ATL::_ATL_WNDCLASSINFOW&___stdcall_PhotoMediaHandlerCanvas::GetWndClassInfo(void)'::__l2::`thread_safe_static_guard{0}'	int
+10090b20	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUvzhvoUfhvirmgviuzxvUyrmzirvhUlyquivUrDIGUhgwzucOlyq@UserInterface	undefined
+10090b24	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUsvokfgroUlyquivUrDIGUhgwzucOlyq@HelpUtil	undefined
+10090b28	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUolzwfgroUlyquivUrDIGUhgwzucOlyq@LoadUtil	undefined
+10090b2c	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUnrhxfgroUlyquivUrDIGUhgwzucOlyq@MiscUtil	undefined
+10090b30	?s_pCommandBar@CommandBar@ModularWindow@@0PAV12@A	CommandBar *
+10090b30	ModularWindow::CommandBar::s_pCommandBar	CommandBar *
+10090b34	?s_hMenuMsgKeyboardHook@CommandBar@ModularWindow@@0PAUHHOOK__@@A	HHOOK__ *
+10090b34	ModularWindow::CommandBar::s_hMenuMsgKeyboardHook	HHOOK__ *
+10090b38	?s_hMenuMsgMouseHook@CommandBar@ModularWindow@@0PAUHHOOK__@@A	HHOOK__ *
+10090b38	ModularWindow::CommandBar::s_hMenuMsgMouseHook	HHOOK__ *
+10090b3c	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUnlwfozidrmwldUxlnnzmwyziUlyquivUrDIGUhgwzucOlyq@CommandBar	undefined
+10090b40	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUnlwfozidrmwldUsvokvihUlyquivUrDIGUhgwzucOlyq@ModularWindowHelpers	undefined
+10090b48	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUnlwfozidrmwldUmzertzgrlmyziUlyquivUrDIGUhgwzucOlyq@NavigationBar	undefined
+10090b4c	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUnlwfozidrmwldUkztvyziUlyquivUrDIGUhgwzucOlyq@PageBar	undefined
+10090b58	?s_uCounter@IDCounter@AccPrivate@UIBase@@0JA	long
+10090b58	UIBase::AccPrivate::IDCounter::s_uCounter	long
+10090b5c	?s_pfn@?1??IsolationAwareImageList_GetIcon@@9@12@4P6GPAUHICON__@@PAU_IMAGELIST@@HI@ZA	undefined4
+10090b60	?s_pfn@?1??IsolationAwareImageList_Draw@@9@24@4P6GHPAU_IMAGELIST@@HPAUHDC__@@HHI@ZA	undefined4
+10090b64	?s_pfn@?1??IsolationAwareHIMAGELIST_QueryInterface@@9@12@4P6GJPAU_IMAGELIST@@ABU_GUID@@PAPAX@ZA	undefined4
+10090b68	?s_pfn@?1??IsolationAwareImageList_GetIconSize@@9@12@4P6GHPAU_IMAGELIST@@PAH1@ZA	undefined4
+10090b6c	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUfryzhvUlyquivUrDIGUhgwzucOlyq@UIBase	undefined
+10090b70	?s_pfn@?1??IsolationAwareTaskDialogIndirect@@9@16@4P6GJPBU_TASKDIALOGCONFIG@@PAH11@ZA	undefined4
+10090b7c	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUfrxlmgilohUlyquivUrDIGUhgwzucOlyq@UIControls	undefined
+10090b80	?g_dwThreadID@@3KA	ulong
+10090b80	g_dwThreadID	ulong
+10090b84	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUvzhvoUhsvoormgviuzxvUlyquivUrDIGUhgwzucOlyq@ShellInterface	undefined
+10090b90	?g_hResultToBreakOn@?$CBreakOnFailureT@VCEmptyType@@@@0JA	long
+10090b90	CBreakOnFailureT<CEmptyType>::g_hResultToBreakOn	long
+10090b9c	___@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUhvxfirgbUorxvmhrmtUhkxzooUoryUyfrowPxorvmgPfnUlyquivUrDIGUhgwzucOlyq@spcall_client_um	undefined
+10090ba0	___puiHead	undefined4
+10090ba4	_DloadSrwLock	undefined
+10090ba8	?__AtlThunkPool@@3PAT_SLIST_HEADER@@A	_SLIST_HEADER *
+10090ba8	__AtlThunkPool	_SLIST_HEADER *
+10090bac	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUhbmxlyqvxghUlyquivUrDIGUhgwzucOlyq@SyncObjects	undefined
+10090bbc	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUtwrkofhfgroUlyquivUrDIGUhgwzucOlyq@GdipUtil	undefined
+10090c60	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUxlwvxfgroUlyquivUrDIGUhgwzucOlyq@CodecUtil	undefined
+10090c64	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUxlolihUlyquivUrDIGUhgwzucOlyq@PhotoColors	undefined
+10090c68	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUwiztwilkUlyquivUrDIGUhgwzucOlyq@DragDrop	undefined
+10090c6c	?g_pAlternateMessageLoopFunction@@3P6GXPAUHWND__@@@ZA	_func_void_HWND___ptr *
+10090c6c	g_pAlternateMessageLoopFunction	_func_void_HWND___ptr *
+10090c70	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUhszivwUvzhvoUhszivwUyrmzirvhUlyquivUrDIGUhgwzucOlyq@EaselShared	undefined
+10090cb0	?$TSS0@?1??GetCachedGdiplusPalette@GdipUtilPrivate@@YGPAUHPALETTE__@@XZ@4HA	int
+10090cb0	`struct_HPALETTE__*___stdcall_GdipUtilPrivate::GetCachedGdiplusPalette(void)'::__l2::`thread_safe_static_guard{0}'	int
+10090cb4	?palette@?1??GetCachedGdiplusPalette@GdipUtilPrivate@@YGPAUHPALETTE__@@XZ@4UGdiplusPalette@2@A	GdiplusPalette
+10090cb4	`struct_HPALETTE__*___stdcall_GdipUtilPrivate::GetCachedGdiplusPalette(void)'::__l2::palette	GdiplusPalette
+10090cb8	___dyn_tls_init_callback	undefined
+10090cbc	_DloadSectionCommitPermanent	undefined4
+10090cc0	_DloadSectionOldProtection	undefined4
+10090cc4	_DloadSectionLockCount	undefined4
+10090ce0	_HotPatchSpareGlobals	undefined
+10091000	__imp__RegEnumValueW@32	pointer
+10091004	__imp__DuplicateEncryptionInfoFile@20	pointer
+10091008	__imp__TraceEvent@12	pointer
+1009100c	__imp__RegQueryValueExW@24	pointer
+10091010	__imp__RegCloseKey@4	pointer
+10091014	__imp__RegEnumKeyExW@32	pointer
+10091018	__imp__RegOpenKeyExW@20	pointer
+1009101c	__imp__RegSetValueExW@24	pointer
+10091020	__imp__RegCreateKeyExW@36	pointer
+10091024	__imp__RegDeleteValueW@8	pointer
+10091028	__imp__GetTraceLoggerHandle@4	pointer
+1009102c	__imp__GetTraceEnableLevel@8	pointer
+10091030	__imp__GetTraceEnableFlags@8	pointer
+10091034	__imp__RegisterTraceGuidsW@32	pointer
+10091038	__imp__UnregisterTraceGuids@8	pointer
+1009103c	__imp__RegQueryInfoKeyW@48	pointer
+10091040	_ADVAPI32_NULL_THUNK_DATA	undefined
+10091044	__imp__CombineTransform@12	pointer
+10091048	__imp__ModifyWorldTransform@12	pointer
+1009104c	__imp__SetWorldTransform@8	pointer
+10091050	__imp__SelectObject@8	pointer
+10091054	__imp__CreateSolidBrush@4	pointer
+10091058	__imp__PatBlt@24	pointer
+1009105c	__imp__SetGraphicsMode@8	pointer
+10091060	__imp__ExtTextOutW@32	pointer
+10091064	__imp__SetBkColor@8	pointer
+10091068	__imp__CreateCompatibleDC@4	pointer
+1009106c	__imp__GetObjectA@12	pointer
+10091070	__imp__BitBlt@36	pointer
+10091074	__imp__SelectPalette@12	pointer
+10091078	__imp__RealizePalette@4	pointer
+1009107c	__imp__GetClipRgn@8	pointer
+10091080	__imp__OffsetRgn@12	pointer
+10091084	__imp__GetRegionData@12	pointer
+10091088	__imp__ExtCreateRegion@12	pointer
+1009108c	__imp__GetWorldTransform@8	pointer
+10091090	__imp__CreateRectRgn@16	pointer
+10091094	__imp__CreateRectRgnIndirect@4	pointer
+10091098	__imp__SetLayout@8	pointer
+1009109c	__imp__GetObjectW@12	pointer
+100910a0	__imp__GetDIBits@28	pointer
+100910a4	__imp__DeleteObject@4	pointer
+100910a8	__imp__GetDeviceCaps@8	pointer
+100910ac	__imp__DeleteDC@4	pointer
+100910b0	__imp__GetStockObject@4	pointer
+100910b4	__imp__GetLayout@4	pointer
+100910b8	__imp__SetDIBitsToDevice@48	pointer
+100910bc	__imp__CreateDIBSection@24	pointer
+100910c0	_GDI32_NULL_THUNK_DATA	undefined
+100910c4	__imp__IsDebuggerPresent@0	pointer
+100910c8	__imp__InitializeSListHead@4	pointer
+100910cc	__imp__GetSystemTimeAsFileTime@4	pointer
+100910d0	__imp__GetCurrentProcessId@0	pointer
+100910d4	__imp__QueryPerformanceCounter@4	pointer
+100910d8	__imp__IsProcessorFeaturePresent@4	pointer
+100910dc	__imp__TerminateProcess@8	pointer
+100910e0	__imp__GetCurrentProcess@0	pointer
+100910e4	__imp__SetUnhandledExceptionFilter@4	pointer
+100910e8	__imp__InitOnceBeginInitialize@16	pointer
+100910ec	__imp__InitOnceComplete@12	pointer
+100910f0	__imp__PulseEvent@4	pointer
+100910f4	__imp__UnhandledExceptionFilter@4	pointer
+100910f8	__imp__CompareStringW@24	pointer
+100910fc	__imp__DisableThreadLibraryCalls@4	pointer
+10091100	__imp__GetCurrentThreadId@0	pointer
+10091104	__imp__MultiByteToWideChar@24	pointer
+10091108	__imp__RaiseException@16	pointer
+1009110c	__imp__lstrcmpiW@8	pointer
+10091110	__imp__LoadLibraryExW@12	pointer
+10091114	__imp__FreeLibrary@4	pointer
+10091118	__imp__DeleteCriticalSection@4	pointer
+1009111c	__imp__InitializeCriticalSection@4	pointer
+10091120	__imp__FindResourceExW@16	pointer
+10091124	__imp__LoadResource@8	pointer
+10091128	__imp__LockResource@4	pointer
+1009112c	__imp__SizeofResource@8	pointer
+10091130	__imp__OutputDebugStringA@4	pointer
+10091134	__imp__GetModuleFileNameW@12	pointer
+10091138	__imp__LoadLibraryW@4	pointer
+1009113c	__imp__GetLastError@0	pointer
+10091140	__imp__GetProcAddress@8	pointer
+10091144	__imp__GetModuleHandleW@4	pointer
+10091148	__imp__GetModuleHandleA@4	pointer
+1009114c	__imp__SetLastError@4	pointer
+10091150	__imp__GetVersionExW@4	pointer
+10091154	__imp__lstrlenW@4	pointer
+10091158	__imp__SetThreadExecutionState@4	pointer
+1009115c	__imp__MulDiv@12	pointer
+10091160	__imp__CreateDirectoryW@8	pointer
+10091164	__imp__LocalFree@4	pointer
+10091168	__imp__GlobalFree@4	pointer
+1009116c	__imp__GlobalAlloc@8	pointer
+10091170	__imp__GetFullPathNameW@16	pointer
+10091174	__imp__MoveFileExW@12	pointer
+10091178	__imp__GetTempPath2W@8	pointer
+1009117c	__imp__GetTempFileNameW@16	pointer
+10091180	__imp__GetLocalTime@4	pointer
+10091184	__imp__FileTimeToDosDateTime@12	pointer
+10091188	__imp__GetFileTime@16	pointer
+1009118c	__imp__SetFileTime@16	pointer
+10091190	__imp__DeleteFileW@4	pointer
+10091194	__imp__CopyFileW@12	pointer
+10091198	__imp__FormatMessageW@28	pointer
+1009119c	__imp__GlobalUnlock@4	pointer
+100911a0	__imp__GlobalLock@4	pointer
+100911a4	__imp__LocalAlloc@8	pointer
+100911a8	__imp__CompareStringOrdinal@20	pointer
+100911ac	__imp__GetSystemDirectoryW@8	pointer
+100911b0	__imp__GetLocaleInfoW@16	pointer
+100911b4	__imp__EnumUILanguagesW@12	pointer
+100911b8	__imp__GetUserDefaultUILanguage@0	pointer
+100911bc	__imp__HeapFree@12	pointer
+100911c0	__imp__GetModuleHandleExW@12	pointer
+100911c4	__imp__GetProcessMitigationPolicy@16	pointer
+100911c8	__imp__WaitForMultipleObjects@16	pointer
+100911cc	__imp__HeapAlloc@12	pointer
+100911d0	__imp__GetProcessHeap@0	pointer
+100911d4	__imp__VirtualProtect@16	pointer
+100911d8	__imp__LoadLibraryExA@12	pointer
+100911dc	__imp__GetSystemInfo@4	pointer
+100911e0	__imp__VirtualQuery@12	pointer
+100911e4	__imp__VirtualFree@12	pointer
+100911e8	__imp__VirtualAlloc@16	pointer
+100911ec	__imp__EncodePointer@4	pointer
+100911f0	__imp__DecodePointer@4	pointer
+100911f4	__imp__FlushInstructionCache@12	pointer
+100911f8	__imp__InterlockedPushEntrySList@8	pointer
+100911fc	__imp__InterlockedPopEntrySList@4	pointer
+10091200	__imp__FindResourceW@12	pointer
+10091204	__imp__CreateFileMappingW@24	pointer
+10091208	__imp__InitializeCriticalSectionAndSpinCount@8	pointer
+1009120c	__imp__ResetEvent@4	pointer
+10091210	__imp__WaitForSingleObjectEx@12	pointer
+10091214	__imp__LeaveCriticalSection@4	pointer
+10091218	__imp__EnterCriticalSection@4	pointer
+1009121c	__imp__LoadLibraryA@4	pointer
+10091220	__imp__CreateMutexW@12	pointer
+10091224	__imp__WaitForSingleObject@8	pointer
+10091228	__imp__ReleaseMutex@4	pointer
+1009122c	__imp__CloseHandle@4	pointer
+10091230	__imp__CreateThread@24	pointer
+10091234	__imp__GetSystemTime@4	pointer
+10091238	__imp__SystemTimeToFileTime@8	pointer
+1009123c	__imp__GetTickCount@0	pointer
+10091240	__imp__CreateFileW@28	pointer
+10091244	__imp__SetEvent@4	pointer
+10091248	__imp__GetExitCodeThread@8	pointer
+1009124c	__imp__SetThreadPriority@8	pointer
+10091250	__imp__GetFileAttributesExW@12	pointer
+10091254	__imp__InitializeSRWLock@4	pointer
+10091258	__imp__AcquireSRWLockShared@4	pointer
+1009125c	__imp__ReleaseSRWLockShared@4	pointer
+10091260	__imp__AcquireSRWLockExclusive@4	pointer
+10091264	__imp__ReleaseSRWLockExclusive@4	pointer
+10091268	__imp__CreateSemaphoreW@16	pointer
+1009126c	__imp__CreateEventW@16	pointer
+10091270	__imp__ReleaseSemaphore@12	pointer
+10091274	__imp__GlobalMemoryStatusEx@4	pointer
+10091278	__imp__Sleep@4	pointer
+1009127c	_KERNEL32_NULL_THUNK_DATA	undefined
+10091280	__imp__LresultFromObject@12	pointer
+10091284	__imp__CreateStdAccessibleProxyW@20	pointer
+10091288	__imp__AccessibleObjectFromWindow@16	pointer
+1009128c	_OLEACC_NULL_THUNK_DATA	undefined
+10091290	__imp__SysFreeString@4	pointer
+10091294	__imp__VarUI4FromStr@16	pointer
+10091298	__imp__SysAllocStringLen@8	pointer
+1009129c	__imp__SysStringByteLen@4	pointer
+100912a0	__imp__SysAllocString@4	pointer
+100912a4	__imp__LoadTypeLib@8	pointer
+100912a8	__imp__SysStringLen@4	pointer
+100912ac	__imp__VariantCopy@8	pointer
+100912b0	__imp__LoadRegTypeLib@20	pointer
+100912b4	__imp__VariantInit@4	pointer
+100912b8	__imp__SysAllocStringByteLen@8	pointer
+100912bc	__imp__VariantClear@4	pointer
+100912c0	_OLEAUT32_NULL_THUNK_DATA	undefined
+100912c4	__imp__PropVariantToUInt32@8	pointer
+100912c8	_PROPSYS_NULL_THUNK_DATA	undefined
+100912cc	__imp__SHOpenWithDialog@8	pointer
+100912d0	__imp__SHChangeNotifySuspendResume@16	pointer
+100912d4	__imp__SHCreateItemFromParsingName@16	pointer
+100912d8	__imp__SHSimpleIDListFromPath@4	pointer
+100912dc	__imp__SHCreateItemFromIDList@12	pointer
+100912e0	__imp__SHGetSpecialFolderPathW@16	pointer
+100912e4	__imp__SHCreateItemWithParent@20	pointer
+100912e8	__imp__ILFree@4	pointer
+100912ec	__imp__SHCoCreateInstance@20	pointer
+100912f0	__imp__SHGetItemFromDataObject@16	pointer
+100912f4	__imp__SHGetIDListFromObject@8	pointer
+100912f8	__imp__SHAddToRecentDocs@8	pointer
+100912fc	__imp__SHGetInstanceExplorer@4	pointer
+10091300	__imp__ILRemoveLastID@4	pointer
+10091304	__imp__SHCreateShellItemArrayFromDataObject@12	pointer
+10091308	__imp__SHChangeNotify@16	pointer
+1009130c	__imp__SHChangeNotifyDeregister@4	pointer
+10091310	__imp__SHChangeNotification_Lock@16	pointer
+10091314	__imp__SHILCreateFromPath@12	pointer
+10091318	__imp__SHGetAttributesFromDataObject@16	pointer
+1009131c	__imp__Shell_GetImageLists@8	pointer
+10091320	__imp__Shell_GetCachedImageIndexW@12	pointer
+10091324	__imp__SHBindToObject@20	pointer
+10091328	__imp__SHGetFileInfoW@20	pointer
+1009132c	__imp__SHParseDisplayName@20	pointer
+10091330	__imp__SHBindToParent@16	pointer
+10091334	__imp__SHRestricted@4	pointer
+10091338	__imp__SHChangeNotifyRegister@24	pointer
+1009133c	__imp__SHGetPropertyStoreForWindow@12	pointer
+10091340	__imp__SHOpenFolderAndSelectItems@16	pointer
+10091344	__imp__SHChangeNotification_Unlock@4	pointer
+10091348	_SHELL32_NULL_THUNK_DATA	undefined
+1009134c	__imp__SHStrDupW@8	pointer
+10091350	__imp__PathRenameExtensionW@8	pointer
+10091354	__imp__PathIsDirectoryW@4	pointer
+10091358	__imp__PathMatchSpecW@8	pointer
+1009135c	__imp__PathFindFileNameW@4	pointer
+10091360	__imp__PathAddBackslashW@4	pointer
+10091364	__imp__PathRemoveExtensionW@4	pointer
+10091368	__imp__PathFindExtensionW@4	pointer
+1009136c	__imp__IUnknown_QueryService@16	pointer
+10091370	__imp__StrChrW@8	pointer
+10091374	__imp__ShellMessageBoxW	pointer
+10091378	__imp__SHCreateThread@16	pointer
+1009137c	__imp__SHReleaseThreadRef@0	pointer
+10091380	__imp__PathIsRootW@4	pointer
+10091384	__imp__PathIsRelativeW@4	pointer
+10091388	__imp__IUnknown_SetSite@8	pointer
+1009138c	__imp__SHAnsiToUnicode@12	pointer
+10091390	__imp__PathFileExistsW@4	pointer
+10091394	__imp__SHCreateStreamOnFileEx@24	pointer
+10091398	__imp__StrCmpICA@8	pointer
+1009139c	__imp__PathRemoveFileSpecW@4	pointer
+100913a0	__imp__PathAppendW@8	pointer
+100913a4	_SHLWAPI_NULL_THUNK_DATA	undefined
+100913a8	__imp__WindowFromDC@4	pointer
+100913ac	__imp__PostThreadMessageW@16	pointer
+100913b0	__imp__InsertMenuW@20	pointer
+100913b4	__imp__GetWindow@8	pointer
+100913b8	__imp__MonitorFromRect@8	pointer
+100913bc	__imp__AdjustWindowRectEx@16	pointer
+100913c0	__imp__SetRect@20	pointer
+100913c4	__imp__GetNextDlgTabItem@12	pointer
+100913c8	__imp__NotifyWinEvent@16	pointer
+100913cc	__imp__GetSysColorBrush@4	pointer
+100913d0	__imp__GetClassLongW@8	pointer
+100913d4	__imp__GetForegroundWindow@0	pointer
+100913d8	__imp__GetWindowTextW@12	pointer
+100913dc	__imp__GetWindowTextLengthW@4	pointer
+100913e0	__imp__TrackMouseEvent@4	pointer
+100913e4	__imp__EnumChildWindows@12	pointer
+100913e8	__imp__ChildWindowFromPointEx@16	pointer
+100913ec	__imp__OffsetRect@12	pointer
+100913f0	__imp__EnumDisplayMonitors@16	pointer
+100913f4	__imp__IntersectRect@12	pointer
+100913f8	__imp__MessageBoxW@16	pointer
+100913fc	__imp__GetProcessDefaultLayout@4	pointer
+10091400	__imp__MoveWindow@24	pointer
+10091404	__imp__SetRectEmpty@4	pointer
+10091408	__imp__GetAncestor@8	pointer
+1009140c	__imp__RegisterClipboardFormatW@4	pointer
+10091410	__imp__GetNextDlgGroupItem@12	pointer
+10091414	__imp__EnableMenuItem@12	pointer
+10091418	__imp__SetMenuItemInfoW@16	pointer
+1009141c	__imp__GetMenuItemID@8	pointer
+10091420	__imp__InflateRect@12	pointer
+10091424	__imp__EndMenu@0	pointer
+10091428	__imp__CallNextHookEx@16	pointer
+1009142c	__imp__GetDlgCtrlID@4	pointer
+10091430	__imp__UnhookWindowsHookEx@4	pointer
+10091434	__imp__ClientToScreen@8	pointer
+10091438	__imp__SetWindowsHookExW@16	pointer
+1009143c	__imp__SetMenuInfo@8	pointer
+10091440	__imp__EnumDisplaySettingsW@12	pointer
+10091444	__imp__EnumDisplayDevicesW@16	pointer
+10091448	__imp__LoadMenuW@8	pointer
+1009144c	__imp__ShowCursor@4	pointer
+10091450	__imp__LoadAcceleratorsW@8	pointer
+10091454	__imp__SetMenu@8	pointer
+10091458	__imp__GetCursor@0	pointer
+1009145c	__imp__SystemParametersInfoW@16	pointer
+10091460	__imp__AnimateWindow@12	pointer
+10091464	__imp__TranslateAcceleratorW@12	pointer
+10091468	__imp__IsDialogMessageW@8	pointer
+1009146c	__imp__LoadImageW@24	pointer
+10091470	__imp__LoadIconW@8	pointer
+10091474	__imp__GetMessageW@16	pointer
+10091478	__imp__AppendMenuW@16	pointer
+1009147c	__imp__RemoveMenu@12	pointer
+10091480	__imp__SetWindowPos@28	pointer
+10091484	__imp__MessageBeep@4	pointer
+10091488	__imp__LoadStringA@16	pointer
+1009148c	__imp__LoadStringW@16	pointer
+10091490	__imp__DestroyMenu@4	pointer
+10091494	__imp__TrackPopupMenuEx@24	pointer
+10091498	__imp__CreatePopupMenu@0	pointer
+1009149c	__imp__PtInRect@12	pointer
+100914a0	__imp__GetMessagePos@0	pointer
+100914a4	__imp__GetMenuItemInfoW@16	pointer
+100914a8	__imp__GetMenuItemCount@4	pointer
+100914ac	__imp__InsertMenuItemW@16	pointer
+100914b0	__imp__DispatchMessageW@4	pointer
+100914b4	__imp__TranslateMessage@4	pointer
+100914b8	__imp__PeekMessageW@20	pointer
+100914bc	__imp__MsgWaitForMultipleObjects@20	pointer
+100914c0	__imp__SendMessageW@16	pointer
+100914c4	__imp__BeginDeferWindowPos@4	pointer
+100914c8	__imp__UnregisterClassA@8	pointer
+100914cc	__imp__DestroyWindow@4	pointer
+100914d0	__imp__CharNextW@4	pointer
+100914d4	__imp__IsWindow@4	pointer
+100914d8	__imp__EndDeferWindowPos@4	pointer
+100914dc	__imp__GetWindowRect@8	pointer
+100914e0	__imp__GetClientRect@8	pointer
+100914e4	__imp__GetMonitorInfoW@8	pointer
+100914e8	__imp__GetActiveWindow@0	pointer
+100914ec	__imp__EnableWindow@8	pointer
+100914f0	__imp__ShowWindow@8	pointer
+100914f4	__imp__GetFocus@0	pointer
+100914f8	__imp__IsWindowEnabled@4	pointer
+100914fc	__imp__IsWindowVisible@4	pointer
+10091500	__imp__DefWindowProcW@16	pointer
+10091504	__imp__PostMessageW@16	pointer
+10091508	__imp__RegisterClassExW@4	pointer
+1009150c	__imp__GetClassInfoExW@12	pointer
+10091510	__imp__LoadCursorW@8	pointer
+10091514	__imp__CreateWindowExW@48	pointer
+10091518	__imp__SetWindowLongW@12	pointer
+1009151c	__imp__GetWindowLongW@8	pointer
+10091520	__imp__CallWindowProcW@20	pointer
+10091524	__imp__PostQuitMessage@4	pointer
+10091528	__imp__IsZoomed@4	pointer
+1009152c	__imp__IsIconic@4	pointer
+10091530	__imp__SetFocus@4	pointer
+10091534	__imp__MonitorFromPoint@12	pointer
+10091538	__imp__GetWindowPlacement@8	pointer
+1009153c	__imp__SetWindowPlacement@8	pointer
+10091540	__imp__IsChild@8	pointer
+10091544	__imp__GetKeyState@4	pointer
+10091548	__imp__GetSubMenu@8	pointer
+1009154c	__imp__DeleteMenu@12	pointer
+10091550	__imp__GetSystemMetrics@4	pointer
+10091554	__imp__SetForegroundWindow@4	pointer
+10091558	__imp__SetTimer@16	pointer
+1009155c	__imp__FillRect@12	pointer
+10091560	__imp__InvalidateRect@12	pointer
+10091564	__imp__UpdateWindow@4	pointer
+10091568	__imp__KillTimer@8	pointer
+1009156c	__imp__MapWindowPoints@16	pointer
+10091570	__imp__GetParent@4	pointer
+10091574	__imp__DeferWindowPos@32	pointer
+10091578	__imp__GetSysColor@4	pointer
+1009157c	__imp__GetDC@4	pointer
+10091580	__imp__ReleaseDC@8	pointer
+10091584	__imp__BeginPaint@8	pointer
+10091588	__imp__EndPaint@8	pointer
+1009158c	__imp__SetWindowTextW@8	pointer
+10091590	__imp__SetCapture@4	pointer
+10091594	__imp__SetCursor@4	pointer
+10091598	__imp__GetCapture@0	pointer
+1009159c	__imp__ReleaseCapture@0	pointer
+100915a0	__imp__ScreenToClient@8	pointer
+100915a4	__imp__SetGestureConfig@20	pointer
+100915a8	__imp__GetGestureInfo@8	pointer
+100915ac	__imp__CloseGestureInfoHandle@4	pointer
+100915b0	__imp__GetCursorPos@4	pointer
+100915b4	__imp__WindowFromPoint@8	pointer
+100915b8	__imp__GetDesktopWindow@0	pointer
+100915bc	__imp__IsRectEmpty@4	pointer
+100915c0	_USER32_NULL_THUNK_DATA	undefined
+100915c4	__imp__GetThemeColor@20	pointer
+100915c8	__imp__OpenThemeData@8	pointer
+100915cc	__imp__IsAppThemed@0	pointer
+100915d0	__imp__CloseThemeData@4	pointer
+100915d4	_UxTheme_NULL_THUNK_DATA	undefined
+100915d8	__imp__GetFileVersionInfoW@16	pointer
+100915dc	__imp__VerQueryValueW@16	pointer
+100915e0	__imp__GetFileVersionInfoSizeW@8	pointer
+100915e4	_VERSION_NULL_THUNK_DATA	undefined
+100915e8	__imp__WTSUnRegisterSessionNotification@4	pointer
+100915ec	__imp__WTSRegisterSessionNotification@8	pointer
+100915f0	_WTSAPI32_NULL_THUNK_DATA	undefined
+100915f4	__imp__WICConvertBitmapSource@12	pointer
+100915f8	__imp__WICMapGuidToShortName@16	pointer
+100915fc	_WindowsCodecs_NULL_THUNK_DATA	undefined
+10091600	__imp___o__purecall	pointer
+10091600	__imp___purecall	pointer
+10091604	__imp___o__recalloc	pointer
+10091604	__imp___recalloc	pointer
+10091608	__imp___register_onexit_function	pointer
+10091608	__imp___o__register_onexit_function	pointer
+1009160c	__imp___o__seh_filter_dll	pointer
+1009160c	__imp___seh_filter_dll	pointer
+10091610	__imp___o__wcsicmp	pointer
+10091610	__imp___wcsicmp	pointer
+10091614	__imp___wcslwr_s	pointer
+10091614	__imp___o__wcslwr_s	pointer
+10091618	__imp___wcsupr_s	pointer
+10091618	__imp___o__wcsupr_s	pointer
+1009161c	__imp__memmove	pointer
+10091620	__imp__calloc	pointer
+10091620	__imp___o_calloc	pointer
+10091624	__imp___o_ceil	pointer
+10091624	__imp__ceil	pointer
+10091628	__imp__free	pointer
+10091628	__imp___o_free	pointer
+1009162c	__imp___o_malloc	pointer
+1009162c	__imp__malloc	pointer
+10091630	__imp__rand	pointer
+10091630	__imp___o_rand	pointer
+10091634	__imp___o_srand	pointer
+10091634	__imp__srand	pointer
+10091638	__imp__strncpy_s	pointer
+10091638	__imp___o_strncpy_s	pointer
+1009163c	__imp__terminate	pointer
+1009163c	__imp___o_terminate	pointer
+10091640	__imp___o_towlower	pointer
+10091640	__imp__towlower	pointer
+10091644	__imp__wcscat_s	pointer
+10091644	__imp___o_wcscat_s	pointer
+10091648	__imp___o_wcscpy_s	pointer
+10091648	__imp__wcscpy_s	pointer
+1009164c	__imp___o_wcsncpy_s	pointer
+1009164c	__imp__wcsncpy_s	pointer
+10091650	__imp___o_wcstok	pointer
+10091650	__imp__wcstok	pointer
+10091654	__imp___o_wcstol	pointer
+10091654	__imp__wcstol	pointer
+10091658	__imp__wmemcpy_s	pointer
+10091658	__imp___o_wmemcpy_s	pointer
+1009165c	__imp____current_exception	pointer
+10091660	__imp____current_exception_context	pointer
+10091664	__imp___except_handler4_common	pointer
+10091668	__imp__wcsrchr	pointer
+1009166c	__imp__wcsstr	pointer
+10091670	__imp__wcschr	pointer
+10091674	__imp___invalid_parameter_noinfo	pointer
+10091674	__imp___o__invalid_parameter_noinfo	pointer
+10091678	__imp___initialize_onexit_table	pointer
+10091678	__imp___o__initialize_onexit_table	pointer
+1009167c	__imp___initialize_narrow_environment	pointer
+1009167c	__imp___o__initialize_narrow_environment	pointer
+10091680	__imp___wtoi	pointer
+10091680	__imp___o__wtoi	pointer
+10091684	__imp___o__libm_sse2_pow_precise	pointer
+10091684	__imp___libm_sse2_pow_precise	pointer
+10091688	__imp___execute_onexit_table	pointer
+10091688	__imp___o__execute_onexit_table	pointer
+1009168c	__imp___errno	pointer
+1009168c	__imp___o__errno	pointer
+10091690	__imp___o__crt_atexit	pointer
+10091690	__imp___crt_atexit	pointer
+10091694	__imp___configure_narrow_argv	pointer
+10091694	__imp___o__configure_narrow_argv	pointer
+10091698	__imp___o__cexit	pointer
+10091698	__imp___cexit	pointer
+1009169c	__imp___beginthreadex	pointer
+1009169c	__imp___o__beginthreadex	pointer
+100916a0	__imp___o___stdio_common_vswprintf_s	pointer
+100916a0	__imp____stdio_common_vswprintf_s	pointer
+100916a4	__imp___o___stdio_common_vswprintf	pointer
+100916a4	__imp____stdio_common_vswprintf	pointer
+100916a8	__imp___o___stdio_common_vsprintf	pointer
+100916a8	__imp____stdio_common_vsprintf	pointer
+100916ac	__imp____std_type_info_destroy_list	pointer
+100916ac	__imp___o___std_type_info_destroy_list	pointer
+100916b0	__imp____std_terminate	pointer
+100916b4	__imp____CxxFrameHandler3	pointer
+100916b8	__imp___CxxThrowException@8	pointer
+100916bc	__imp__memcmp	pointer
+100916c0	__imp__memcpy	pointer
+100916c4	_api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA	undefined
+100916c8	__imp___initterm_e	pointer
+100916cc	__imp___initterm	pointer
+100916d0	_api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA	undefined
+100916d4	__imp__wcsspn	pointer
+100916d8	__imp__memset	pointer
+100916dc	__imp__wcspbrk	pointer
+100916e0	__imp__wcscspn	pointer
+100916e4	__imp__memmove_s	pointer
+100916e8	_api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA	undefined
+100916ec	__imp___time32	pointer
+100916f0	_api-ms-win-crt-time-l1-1-0_NULL_THUNK_DATA	undefined
+100916f4	__imp__SetProcessDpiAwareness@4	pointer
+100916f8	_api-ms-win-shcore-scaling-l1-1-1_NULL_THUNK_DATA	undefined
+100916fc	__imp__Direct3DCreate9@4	pointer
+10091700	_d3d9_NULL_THUNK_DATA	undefined
+10091704	__imp__DwmExtendFrameIntoClientArea@8	pointer
+10091708	__imp__DwmSetWindowAttribute@16	pointer
+1009170c	__imp__DwmIsCompositionEnabled@4	pointer
+10091710	_dwmapi_NULL_THUNK_DATA	undefined
+10091714	__imp__EnterpriseDataGetStatus@8	pointer
+10091718	_efswrt_NULL_THUNK_DATA	undefined
+1009171c	__imp__GdipSetTextRenderingHint@8	pointer
+10091720	__imp__GdipGetTextRenderingHint@8	pointer
+10091724	__imp__GdipSetSolidFillColor@8	pointer
+10091728	__imp__GdipSetPageUnit@8	pointer
+1009172c	__imp__GdipGetPageUnit@8	pointer
+10091730	__imp__GdipDrawImageRectRect@56	pointer
+10091734	__imp__GdipSetTextureTransform@8	pointer
+10091738	__imp__GdipTranslateMatrix@16	pointer
+1009173c	__imp__GdipCreateTexture2@28	pointer
+10091740	__imp__GdipDrawLineI@24	pointer
+10091744	__imp__GdipSetPenMode@8	pointer
+10091748	__imp__GdipGetPathGradientPointCount@8	pointer
+1009174c	__imp__GdipSetPathGradientSurroundColorsWithCount@12	pointer
+10091750	__imp__GdipSetPathGradientCenterPoint@8	pointer
+10091754	__imp__GdipSetPathGradientCenterColor@8	pointer
+10091758	__imp__GdipCreatePathGradientFromPath@8	pointer
+1009175c	__imp__GdipAddPathEllipseI@20	pointer
+10091760	__imp__GdipStartPathFigure@4	pointer
+10091764	__imp__GdipCreatePath@8	pointer
+10091768	__imp__GdipSetLineSigmaBlend@12	pointer
+1009176c	__imp__GdipSetClipRectI@24	pointer
+10091770	__imp__GdipSetClipRegion@12	pointer
+10091774	__imp__GdipGetClip@8	pointer
+10091778	__imp__GdipDeleteRegion@4	pointer
+1009177c	__imp__GdipCreateRegion@4	pointer
+10091780	__imp__GdipGetMatrixElements@8	pointer
+10091784	__imp__GdipGetClipBoundsI@8	pointer
+10091788	__imp__GdipCreateHBITMAPFromBitmap@12	pointer
+1009178c	__imp__GdipDrawPath@12	pointer
+10091790	__imp__GdipDeletePen@4	pointer
+10091794	__imp__GdipCreatePen1@16	pointer
+10091798	__imp__GdipCreateLineBrushFromRectI@24	pointer
+1009179c	__imp__GdipReleaseDC@8	pointer
+100917a0	__imp__GdipGetDC@8	pointer
+100917a4	__imp__GdipGetWorldTransform@8	pointer
+100917a8	__imp__GdipDeleteMatrix@4	pointer
+100917ac	__imp__GdipCreateMatrix@4	pointer
+100917b0	__imp__GdipTranslateWorldTransform@16	pointer
+100917b4	__imp__GdipCreateFromHDC@8	pointer
+100917b8	__imp__GdipSetStringFormatLineAlign@8	pointer
+100917bc	__imp__GdipDeletePath@4	pointer
+100917c0	__imp__GdipDrawString@28	pointer
+100917c4	__imp__GdipSetStringFormatAlign@8	pointer
+100917c8	__imp__GdipDeleteStringFormat@4	pointer
+100917cc	__imp__GdipCloneStringFormat@8	pointer
+100917d0	__imp__GdipCreateMatrix2@28	pointer
+100917d4	__imp__GdipFillPath@12	pointer
+100917d8	__imp__GdipGetImageGraphicsContext@8	pointer
+100917dc	__imp__GdipDisposeImage@4	pointer
+100917e0	__imp__GdipCloneImage@8	pointer
+100917e4	__imp__GdipCreateBitmapFromScan0@24	pointer
+100917e8	__imp__GdipGetDpiY@8	pointer
+100917ec	__imp__GdipGetDpiX@8	pointer
+100917f0	__imp__GdipCreateFromHWND@8	pointer
+100917f4	__imp__GdipDeleteGraphics@4	pointer
+100917f8	__imp__GdipSetSmoothingMode@8	pointer
+100917fc	__imp__GdipGetSmoothingMode@8	pointer
+10091800	__imp__GdipDrawImagePointsRectI@48	pointer
+10091804	__imp__GdipSetImageAttributesWrapMode@16	pointer
+10091808	__imp__GdipCreateFontFromLogfontA@12	pointer
+1009180c	__imp__GdipCreateLineBrush@24	pointer
+10091810	__imp__GdipCreateFont@20	pointer
+10091814	__imp__GdipSetStringFormatHotkeyPrefix@8	pointer
+10091818	__imp__GdipStringFormatGetGenericTypographic@4	pointer
+1009181c	__imp__GdipDrawRectangleI@24	pointer
+10091820	__imp__GdipCreatePen2@16	pointer
+10091824	__imp__GdipCreateHatchBrush@16	pointer
+10091828	__imp__GdipClosePathFigure@4	pointer
+1009182c	__imp__GdipAddPathLineI@20	pointer
+10091830	__imp__GdipAddPathArcI@28	pointer
+10091834	__imp__GdipGetImagePixelFormat@8	pointer
+10091838	__imp__GdipDisposeImageAttributes@4	pointer
+1009183c	__imp__GdipCreateImageAttributes@4	pointer
+10091840	__imp__GdipFillRectangleI@24	pointer
+10091844	__imp__GdipGetImageHeight@8	pointer
+10091848	__imp__GdipGetImageWidth@8	pointer
+1009184c	__imp__GdipFillRectangle@24	pointer
+10091850	__imp__GdipCloneBrush@8	pointer
+10091854	__imp__GdipAlloc@4	pointer
+10091858	__imp__GdipFree@4	pointer
+1009185c	__imp__GdipDeleteBrush@4	pointer
+10091860	__imp__GdipCreateSolidFill@8	pointer
+10091864	__imp__GdiplusShutdown@4	pointer
+10091868	__imp__GdiplusStartup@12	pointer
+1009186c	__imp__GdipDeleteFont@4	pointer
+10091870	__imp__GdipSetWorldTransform@8	pointer
+10091874	__imp__GdipGetStringFormatDigitSubstitution@12	pointer
+10091878	__imp__GdipSetStringFormatDigitSubstitution@12	pointer
+1009187c	__imp__GdipGetStringFormatFlags@8	pointer
+10091880	__imp__GdipSetStringFormatFlags@8	pointer
+10091884	__imp__GdipGetPixelOffsetMode@8	pointer
+10091888	__imp__GdipMultiplyWorldTransform@12	pointer
+1009188c	__imp__GdipSetPixelOffsetMode@8	pointer
+10091890	__imp__GdipCreateFontFromDC@8	pointer
+10091894	__imp__GdipCreateStringFormat@12	pointer
+10091898	__imp__GdipSetInterpolationMode@8	pointer
+1009189c	__imp__GdipFillPolygonI@20	pointer
+100918a0	__imp__GdipGetFontHeight@12	pointer
+100918a4	__imp__GdipSetStringFormatTrimming@8	pointer
+100918a8	__imp__GdipMeasureString@36	pointer
+100918ac	__imp__GdipGetGenericFontFamilySansSerif@4	pointer
+100918b0	__imp__GdipDeleteFontFamily@4	pointer
+100918b4	__imp__GdipGetStringFormatAlign@8	pointer
+100918b8	__imp__GdipDrawImageRectRectI@56	pointer
+100918bc	__imp__GdipSetRenderingOrigin@12	pointer
+100918c0	__imp__GdipCreateHalftonePalette@0	pointer
+100918c4	__imp__GdipBitmapLockBits@20	pointer
+100918c8	__imp__GdipBitmapUnlockBits@8	pointer
+100918cc	__imp__GdipSetClipHrgn@12	pointer
+100918d0	__imp__GdipCreateBitmapFromStream@8	pointer
+100918d4	__imp__GdipCreateFontFamilyFromName@12	pointer
+100918d8	_gdiplus_NULL_THUNK_DATA	undefined
+100918dc	__imp__CoTaskMemFree@4	pointer
+100918e0	__imp__CoCreateInstance@20	pointer
+100918e4	__imp__CoTaskMemRealloc@8	pointer
+100918e8	__imp__CoTaskMemAlloc@4	pointer
+100918ec	__imp__StringFromGUID2@12	pointer
+100918f0	__imp__CoUninitialize@0	pointer
+100918f4	__imp__CoRevokeClassObject@4	pointer
+100918f8	__imp__CoRegisterClassObject@20	pointer
+100918fc	__imp__CoAllowSetForegroundWindow@8	pointer
+10091900	__imp__CoInitializeEx@8	pointer
+10091904	__imp__CLSIDFromString@8	pointer
+10091908	__imp__ReleaseStgMedium@4	pointer
+1009190c	__imp__PropVariantClear@4	pointer
+10091910	__imp__OleSetClipboard@4	pointer
+10091914	__imp__CoLockObjectExternal@12	pointer
+10091918	__imp__OleFlushClipboard@0	pointer
+1009191c	__imp__CoGetInterfaceAndReleaseStream@12	pointer
+10091920	__imp__CoMarshalInterThreadInterfaceInStream@12	pointer
+10091924	__imp__CreateBindCtx@8	pointer
+10091928	__imp__OleGetClipboard@4	pointer
+1009192c	__imp__OleUninitialize@0	pointer
+10091930	__imp__CoInitialize@4	pointer
+10091934	__imp__OleInitialize@4	pointer
+10091938	_ole32_NULL_THUNK_DATA	undefined
+1009193c	___guard_check_icall_fptr	pointer
+10091940	___castguard_check_failure_os_handled_fptr	undefined
+10091944	__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0	dword
+10091958	__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0	dword
+1009196c	__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0	dword
+10091980	__IMPORT_DESCRIPTOR_KERNEL32	dword
+10091994	__IMPORT_DESCRIPTOR_ADVAPI32	dword
+100919a8	__IMPORT_DESCRIPTOR_USER32	dword
+100919bc	__IMPORT_DESCRIPTOR_OLEAUT32	dword
+100919d0	__IMPORT_DESCRIPTOR_ole32	dword
+100919e4	__IMPORT_DESCRIPTOR_api-ms-win-crt-time-l1-1-0	dword
+100919f8	__IMPORT_DESCRIPTOR_SHELL32	dword
+10091a0c	__IMPORT_DESCRIPTOR_dwmapi	dword
+10091a20	__IMPORT_DESCRIPTOR_d3d9	dword
+10091a34	__IMPORT_DESCRIPTOR_OLEACC	dword
+10091a48	__IMPORT_DESCRIPTOR_SHLWAPI	dword
+10091a5c	__IMPORT_DESCRIPTOR_api-ms-win-shcore-scaling-l1-1-1	dword
+10091a70	__IMPORT_DESCRIPTOR_efswrt	dword
+10091a84	__IMPORT_DESCRIPTOR_gdiplus	dword
+10091a98	__IMPORT_DESCRIPTOR_GDI32	dword
+10091aac	__IMPORT_DESCRIPTOR_UxTheme	dword
+10091ac0	__IMPORT_DESCRIPTOR_VERSION	dword
+10091ad4	__IMPORT_DESCRIPTOR_WTSAPI32	dword
+10091ae8	__IMPORT_DESCRIPTOR_PROPSYS	dword
+10091afc	__IMPORT_DESCRIPTOR_WindowsCodecs	dword
+10091b10	__NULL_IMPORT_DESCRIPTOR	undefined
+10095000	ImgDelayDescr_IAT@10095000	pointer32
+10095000	__imp_?Delete@BasePrivate@@YAXPAX@Z	pointer32
+10095004	__imp_?RecordHelpEntryPoint@Sqm@@YGXPBG@Z	pointer32
+10095008	__imp_?New@BasePrivate@@YAPAXI_N@Z	pointer32
+1009500c	__imp_?GetBaseStringManager@String@Base@@SGAAVCAtlStringMgr@ATL@@XZ	pointer32
+10095010	__imp_?BaseAtlThrow@ATL@@YGXJ@Z	pointer32
+10095014	__imp_?Initialize@Base@@YGXXZ	pointer32
+10095018	__imp_??1Exception@Base@@UAE@XZ	pointer32
+1009501c	__imp_??0Exception@Base@@QAE@ABV01@@Z	pointer32
+10095020	__imp_?Throw@Base@@YGXJ@Z	pointer32
+10095024	__imp_?ThrowLastError@Base@@YGXXZ	pointer32
+10095028	__imp_??BException@Base@@QBEJXZ	pointer32
+1009502c	__imp_?Increment@Sqm@@YGXKK@Z	pointer32
+10095030	__imp_?AddToStream@Sqm@@YGXKKK@Z	pointer32
+10095034	__imp_?AddToStream@Sqm@@YGXKK@Z	pointer32
+10095038	__imp_?StartStreamTimer@Sqm@@YGXKK@Z	pointer32
+1009503c	__imp_?StopStreamTimer@Sqm@@YGXKK@Z	pointer32
+10095040	__imp_?SetStreamTimerData@Sqm@@YGXKKPBU_SQM_STREAM_ENTRY@@I@Z	pointer32
+10095044	__imp_?AddToStream@Sqm@@YGXKPBG@Z	pointer32
+10095048	__imp_?IsStreamTimerActive@Sqm@@YG_NKK@Z	pointer32
+1009504c	__imp_?GdiplusStatusToHresult@Base@@YGJH@Z	pointer32
+10095050	__imp_??0Exception@Base@@IAE@J@Z	pointer32
+10095054	__imp_?AddToStream@Sqm@@YGXKPBU_SQM_STREAM_ENTRY@@I@Z	pointer32
+10095058	_PhotoBase_NULL_THUNK_DATA_DLA	dword
+10098240	Rsrc_Manifest_2_409	TerminatedCString
+10098518	Rsrc_Version_1_409	VS_VERSION_INFO
+100988b8	Rsrc_PNG_fa0_409	PNG-Image
+1009c240	Rsrc_PNG_1057_409	PNG-Image
+1009db30	Rsrc_PNG_1058_409	PNG-Image
+1009f418	Rsrc_PNG_107d_409	PNG-Image
+100a3d98	Rsrc_PNG_107e_409	PNG-Image
+100a52d8	Rsrc_PNG_107f_409	PNG-Image
+100a6810	Rsrc_PNG_fa3_409	PNG-Image
+100a8a08	Rsrc_PNG_1059_409	PNG-Image
+100a9b70	Rsrc_PNG_105a_409	PNG-Image
+100aacd8	Rsrc_PNG_1080_409	PNG-Image
+100ad5a0	Rsrc_PNG_1081_409	PNG-Image
+100ae700	Rsrc_PNG_1082_409	PNG-Image
+100af870	Rsrc_PNG_fa6_409	PNG-Image
+100b1a38	Rsrc_PNG_105b_409	PNG-Image
+100b2b80	Rsrc_PNG_105c_409	PNG-Image
+100b3cc8	Rsrc_PNG_1083_409	PNG-Image
+100b6580	Rsrc_PNG_1084_409	PNG-Image
+100b76f0	Rsrc_PNG_1085_409	PNG-Image
+100b8858	Rsrc_PNG_fa9_409	PNG-Image
+100ba6b0	Rsrc_PNG_105d_409	PNG-Image
+100bb740	Rsrc_PNG_105e_409	PNG-Image
+100bc7c0	Rsrc_PNG_1086_409	PNG-Image
+100be920	Rsrc_PNG_1087_409	PNG-Image
+100bf9f0	Rsrc_PNG_1088_409	PNG-Image
+100c0a88	Rsrc_PNG_fac_409	PNG-Image
+100c2818	Rsrc_PNG_105f_409	PNG-Image
+100c38d0	Rsrc_PNG_1060_409	PNG-Image
+100c4960	Rsrc_PNG_1089_409	PNG-Image
+100c6a50	Rsrc_PNG_108a_409	PNG-Image
+100c7af8	Rsrc_PNG_108b_409	PNG-Image
+100c8b90	Rsrc_PNG_faf_409	PNG-Image
+100ca908	Rsrc_PNG_1061_409	PNG-Image
+100cb930	Rsrc_PNG_1062_409	PNG-Image
+100cc958	Rsrc_PNG_108c_409	PNG-Image
+100cea80	Rsrc_PNG_108d_409	PNG-Image
+100cf908	Rsrc_PNG_108e_409	PNG-Image
+100d0778	Rsrc_PNG_fb3_409	PNG-Image
+100d2b48	Rsrc_PNG_1063_409	PNG-Image
+100d3db0	Rsrc_PNG_1064_409	PNG-Image
+100d5000	Rsrc_PNG_108f_409	PNG-Image
+100d78f0	Rsrc_PNG_1090_409	PNG-Image
+100d8c40	Rsrc_PNG_1091_409	PNG-Image
+100d9f80	Rsrc_PNG_101c_409	PNG-Image
+100dbb28	Rsrc_PNG_1067_409	PNG-Image
+100dc970	Rsrc_PNG_1068_409	PNG-Image
+100dd7b0	Rsrc_PNG_1095_409	PNG-Image
+100df650	Rsrc_PNG_1096_409	PNG-Image
+100e0558	Rsrc_PNG_1097_409	PNG-Image
+100e1460	Rsrc_PNG_1053_409	PNG-Image
+100e2fc8	Rsrc_PNG_1069_409	PNG-Image
+100e3dc8	Rsrc_PNG_106a_409	PNG-Image
+100e4bc8	Rsrc_PNG_1098_409	PNG-Image
+100e6b10	Rsrc_PNG_1099_409	PNG-Image
+100e7960	Rsrc_PNG_109a_409	PNG-Image
+100e8798	Rsrc_PNG_1032_409	PNG-Image
+100e95f0	Rsrc_PNG_1071_409	PNG-Image
+100ea368	Rsrc_PNG_1072_409	PNG-Image
+100eb0f0	Rsrc_PNG_10a4_409	PNG-Image
+100ec028	Rsrc_PNG_10a5_409	PNG-Image
+100ecd18	Rsrc_PNG_10a6_409	PNG-Image
+100ed9f0	Rsrc_PNG_1033_409	PNG-Image
+100ee868	Rsrc_PNG_1073_409	PNG-Image
+100ef5e0	Rsrc_PNG_1074_409	PNG-Image
+100f0360	Rsrc_PNG_10a7_409	PNG-Image
+100f12d8	Rsrc_PNG_10a8_409	PNG-Image
+100f1fd0	Rsrc_PNG_10a9_409	PNG-Image
+100f2ca8	Rsrc_PNG_1034_409	PNG-Image
+100f37d8	Rsrc_PNG_1075_409	PNG-Image
+100f4300	Rsrc_PNG_1076_409	PNG-Image
+100f4e28	Rsrc_PNG_10aa_409	PNG-Image
+100f5960	Rsrc_PNG_10ab_409	PNG-Image
+100f6478	Rsrc_PNG_10ac_409	PNG-Image
+100f6f90	Rsrc_PNG_1035_409	PNG-Image
+100f7af0	Rsrc_PNG_1077_409	PNG-Image
+100f8600	Rsrc_PNG_1078_409	PNG-Image
+100f9110	Rsrc_PNG_10ad_409	PNG-Image
+100f9c78	Rsrc_PNG_10ae_409	PNG-Image
+100fa780	Rsrc_PNG_10af_409	PNG-Image
+100fb290	Rsrc_PNG_1052_409	PNG-Image
+100fc3e8	Rsrc_PNG_107b_409	PNG-Image
+100fd368	Rsrc_PNG_107c_409	PNG-Image
+100fe300	Rsrc_PNG_10b0_409	PNG-Image
+100ff650	Rsrc_PNG_10b1_409	PNG-Image
+10100448	Rsrc_PNG_10b2_409	PNG-Image
+10101210	Rsrc_PNG_2328_409	PNG-Image
+10102910	Rsrc_PNG_232f_409	PNG-Image
+10103938	Rsrc_PNG_2330_409	PNG-Image
+10104978	Rsrc_PNG_232a_409	PNG-Image
+10106040	Rsrc_PNG_2331_409	PNG-Image
+10107080	Rsrc_PNG_2332_409	PNG-Image
+101080b0	Rsrc_PNG_1fa6_409	PNG-Image
+10108cc8	Rsrc_Cursor_1_409	byte[4268]
+10109d78	Rsrc_GroupCursor_1f8e_409	byte[20]
+10109d90	Rsrc_Cursor_2_409	byte[4268]
+1010ae40	Rsrc_GroupCursor_1f8f_409	byte[20]
+1010ae58	Rsrc_RC_Data_OFFLINE.PNG_409	byte[2071]
+1010b670	Rsrc_RC_Data_VIDEO_OFFLINE.PNG_409	byte[3743]
+1010c510	Rsrc_PNG_2afc_409	PNG-Image
+1010d978	Rsrc_PNG_2afd_409	PNG-Image
+1010e808	Rsrc_PNG_2afe_409	PNG-Image
+1010f690	Rsrc_PNG_2aff_409	PNG-Image
+10110420	Rsrc_PNG_2b00_409	PNG-Image
+10110f30	Rsrc_PNG_2b01_409	PNG-Image
+10111a90	Rsrc_PNG_2b02_409	PNG-Image
+10113650	Rsrc_PNG_2b07_409	PNG-Image
+10115870	Rsrc_PNG_2b08_409	PNG-Image
+101192e8	Rsrc_PNG_2b09_409	PNG-Image
+1011cf30	Rsrc_PNG_2b0a_409	PNG-Image
+1011f1e0	Rsrc_PNG_2b0b_409	PNG-Image
+101201f8	Rsrc_PNG_2b0c_409	PNG-Image
+10120f10	Rsrc_PNG_2b0d_409	PNG-Image
+10121c20	Rsrc_PNG_2b0e_409	PNG-Image
+10122840	Rsrc_PNG_2b0f_409	PNG-Image
+10123460	Rsrc_PNG_2b25_409	PNG-Image
+10123c78	Rsrc_PNG_2b06_409	PNG-Image
+10125bb8	Rsrc_PNG_36cc_409	PNG-Image
+10126750	Rsrc_PNG_36cd_409	PNG-Image
+10127a88	Rsrc_PNG_36e5_409	PNG-Image
+101286c8	Rsrc_PNG_36e6_409	PNG-Image
+10129440	Rsrc_PNG_36e7_409	PNG-Image
+1012a0c0	Rsrc_Icon_3_409	IconResource
+1012ab28	Rsrc_Icon_4_409	IconResource
+1012b190	Rsrc_Icon_5_409	IconResource
+1012b478	Rsrc_Icon_6_409	IconResource
+1012b660	Rsrc_Icon_7_409	IconResource
+1012b788	Rsrc_Icon_8_409	IconResource
+1012cdb0	Rsrc_Icon_9_409	IconResource
+1012dc58	Rsrc_Icon_a_409	IconResource
+1012e500	Rsrc_Icon_b_409	IconResource
+1012ebc8	Rsrc_Icon_c_409	IconResource
+1012f130	Rsrc_Icon_d_409	PNG-Image
+1013d410	Rsrc_Icon_e_409	IconResource
+10141638	Rsrc_Icon_f_409	IconResource
+10143be0	Rsrc_Icon_10_409	IconResource
+10144c88	Rsrc_Icon_11_409	IconResource
+10145610	Rsrc_Icon_12_409	IconResource
+10145a78	Rsrc_GroupIcon_0_409	GroupIconResource
+10145b60	Rsrc_Icon_13_409	IconResource
+101465c8	Rsrc_Icon_14_409	IconResource
+10146c30	Rsrc_Icon_15_409	IconResource
+10146f18	Rsrc_Icon_16_409	IconResource
+10147100	Rsrc_Icon_17_409	IconResource
+10147228	Rsrc_Icon_18_409	IconResource
+10148850	Rsrc_Icon_19_409	IconResource
+101496f8	Rsrc_Icon_1a_409	IconResource
+10149fa0	Rsrc_Icon_1b_409	IconResource
+1014a668	Rsrc_Icon_1c_409	IconResource
+1014abd0	Rsrc_Icon_1d_409	PNG-Image
+10158eb0	Rsrc_Icon_1e_409	IconResource
+1015d0d8	Rsrc_Icon_1f_409	IconResource
+1015f680	Rsrc_Icon_20_409	IconResource
+10160728	Rsrc_Icon_21_409	IconResource
+101610b0	Rsrc_Icon_22_409	IconResource
+10161518	Rsrc_GroupIcon_bc1_409	GroupIconResource
+10161600	Rsrc_Icon_23_409	IconResource
+10162068	Rsrc_Icon_24_409	IconResource
+101626d0	Rsrc_Icon_25_409	IconResource
+101629b8	Rsrc_Icon_26_409	IconResource
+10162ba0	Rsrc_Icon_27_409	IconResource
+10162cc8	Rsrc_Icon_28_409	IconResource
+101642f0	Rsrc_Icon_29_409	IconResource
+10165198	Rsrc_Icon_2a_409	IconResource
+10165a40	Rsrc_Icon_2b_409	IconResource
+10166108	Rsrc_Icon_2c_409	IconResource
+10166670	Rsrc_Icon_2d_409	PNG-Image
+10174950	Rsrc_Icon_2e_409	IconResource
+10178b78	Rsrc_Icon_2f_409	IconResource
+1017b120	Rsrc_Icon_30_409	IconResource
+1017c1c8	Rsrc_Icon_31_409	IconResource
+1017cb50	Rsrc_Icon_32_409	IconResource
+1017cfb8	Rsrc_GroupIcon_bbd_409	GroupIconResource
+1017d0a0	Rsrc_REGISTRY_bc3_409	byte[822]
+1017d3d8	Rsrc_MUI_1_409	MUIResource
+ffdff000	ExceptionList	void *32
+ffdff004	StackBase	void *32
+ffdff008	StackLimit	void *32
+ffdff00c	SubSystemTib	void *32
+ffdff010	FiberData	void *32
+ffdff014	ArbitraryUserPointer	void *32
+ffdff018	Self	void *32
+ffdff01c	EnvironmentPointer	void *32
+ffdff020	ClientId	CLIENT_ID
+ffdff028	ActiveRpcHandle	void *32
+ffdff02c	ThreadLocalStoragePointer	void *32
+ffdff030	ProcessEnvironmentBlock	void *32
+ffdff034	LastErrorValue	dword
+ffdff038	CountOfOwnedCriticalSections	dword
+ffdff03c	CsrClientThread	void *32
+ffdff040	Win32ThreadInfo	void *32
+ffdff044	User32Reserved	dword[26]
+ffdff0ac	UserReserved	dword[5]
+ffdff0c0	WOW32Reserved	void *32
+ffdff0c4	CurrentLocale	dword
+ffdff0c8	FpSoftwareStatusRegister	dword
+ffdff0cc	SystemReserved1	void *32[54]
+ffdff1a4	ExceptionCode	dword
+ffdff1a8	ActivationContextStackPointer	void *32
+ffdff1ac	SpareBytes	uchar[36]
+ffdff1d0	TxFsContext	dword
+ffdff1d4	GdiTebBatch	dword
+ffdff6b4	RealClientId	CLIENT_ID
+ffdff6bc	GdiCachedProcessHandle	void *32
+ffdff6c0	GdiClientPID	dword
+ffdff6c4	GdiCLientTID	dword
+ffdff6c8	GdiThreadLocalInfo	void *32
+ffdff6cc	Win32ClientInfo	void *32[62]
+ffdff7c4	glDispatchTable	void *32[233]
+ffdffb68	glReserved1	void *32[29]
+ffdffbdc	glReserved2	void *32
+ffdffbe0	glSectionInfo	void *32
+ffdffbe4	glSection	void *32
+ffdffbe8	glTable	void *32
+ffdffbec	glCurrentRC	void *32
+ffdffbf0	glContext	void *32
+ffdffbf4	LastStatusValue	dword
+ffdffc00	StaticUnicodeBuffer	wchar16[261]
+ffdffe0c	DeallocationStack	void *32
+ffdffe10	TlsSlots	void *32[64]
+ffdfff10	TlsLinks.Flink	void *32
+ffdfff14	TlsLinks.Blink	void *32
+ffdfff18	Vdm	void *32
+ffdfff1c	ReservedForNtRpc	void *32
+ffdfff20	DbgSsReserved	void *32[2]
+ffdfff28	HardErrorMode	dword
+ffdfff2c	Instrumentation	void *32[9]
+ffdfff50	ActivityId	GUID
+ffdfff60	SubProcessTag	void *32
+ffdfff64	EtwLocalData	void *32
+ffdfff68	EtwTraceData	void *32
+ffdfff6c	WinSockData	void *32
+ffdfff70	GdiBatchCount	dword
+ffdfff74	IdealProcessorValue	dword
+ffdfff78	GuaranteedStackBytes	dword
+ffdfff7c	ReservedForPerf	void *32
+ffdfff80	ReservedForOle	void *32
+ffdfff84	WaitingOnLoaderLock	dword
+ffdfff88	SavedPriorityState	void *32
+ffdfff8c	SoftPatchPtr1	void *32
+ffdfff90	ThreadPoolData	void *32
+ffdfff94	TlsExpansionSlots	void *32
+ffdfff98	MuiGeneration	dword
+ffdfff9c	IsImpersonating	dword
+ffdfffa0	NlsCache	void *32
+ffdfffa4	pShimData	void *32
+ffdfffa8	HeapVirtualAffinity	dword
+ffdfffac	CurrentTransactionHandle	void *32
+ffdfffb0	ActiveFrame	void *32
+ffdfffb4	FlsData	void *32
+ffdfffb8	PreferredLanguages	void *32
+ffdfffbc	UserPrefLanguages	void *32
+ffdfffc0	MergedPrefLanguages	void *32
+ffdfffc4	MuiImpersonation	dword
+ffdfffc8	CrossTebFlags	ushort
+ffdfffca	SameTebFlags	ushort
+ffdfffcc	TxnScopeEnterCallback	void *32
+ffdfffd0	TxnScopeExitCallback	void *32
+ffdfffd4	TxnScopeContext	void *32
+ffdfffd8	LockCount	dword
+ffdfffe0	ResourceRetValue	void *32

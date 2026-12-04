@@ -1,0 +1,13 @@
+// Resources decoded from PhotoAcq.dll
+
+VS_VERSION_INFO VERSIONINFO
+BEGIN
+    VALUE "CompanyName", "Microsoft Corporation"
+    VALUE "FileDescription", "Photo Acquisition"
+    VALUE "FileVersion", "10.0.26100.9818 (WinBuild.160101.0800)"
+    VALUE "InternalName", "PhotoAcq"
+    VALUE "LegalCopyright", "© Microsoft Corporation. All rights reserved."
+    VALUE "OriginalFilename", "PhotoAcq.dll"
+    VALUE "ProductName", "Microsoft® Windows® Operating System"
+    VALUE "ProductVersion", "10.0.26100.9818"
+END

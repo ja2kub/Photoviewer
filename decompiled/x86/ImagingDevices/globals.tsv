@@ -1,0 +1,268 @@
+00401020	__load_config_used	IMAGE_LOAD_CONFIG_DIRECTORY32
+004010e0	___xc_a	undefined
+004010e8	___xc_z	undefined
+004010ec	___xi_a	undefined
+004010f8	___PLEASE_LINK_WITH_legacy_stdio_wide_specifiers.lib	undefined *
+004010fc	___scrt_stdio_legacy_msvcrt_compatibility	undefined *
+00401100	___xi_z	undefined
+00401104	___xp_a	undefined
+00401108	___xp_z	undefined
+0040110c	___xt_a	undefined
+00401110	___xt_z	undefined
+00401114	GuardCFFunctionTable	GuardCfgTableEntry[11]
+00401114	___guard_fids_table	GuardCfgTableEntry[11]
+00401140	_CLSID_PhotoAcquireDeviceSelectionDialog	undefined
+00401150	_CLSID_WiaDevMgr	undefined
+00401160	_CLSID_WiaDevMgr2	undefined
+00401170	??_C@_1BG@BDGIDBEL@?$AAs?$AAt?$AAi?$AA_?$AAc?$AAi?$AA?4?$AAd?$AAl?$AAl@	unicode
+00401170	u_sti_ci.dll	unicode
+00401188	??_C@_09LCPJANAA@AddDevice@	TerminatedCString
+00401188	s_AddDevice	TerminatedCString
+00401192	??_C@_00CNPNBAHC@@	TerminatedCString
+00401192	s_	TerminatedCString
+00401194	??_C@_1CM@OPMBLOGF@?$AAW?$AAi?$AAa?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt?$AAi?$AAe?$AAs?$AAV?$AAe@	unicode
+00401194	u_WiaPropertiesVe	unicode
+004011c0	??_C@_1CM@PNHEBBIL@?$AAW?$AAi?$AAa?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt?$AAi?$AAe?$AAs?$AAV?$AAe@	unicode
+004011c0	u_WiaPropertiesVe	unicode
+004011ec	??_C@_1BM@DCEHDEBG@?$AAS?$AAt?$AAi?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt?$AAi?$AAe?$AAs@	unicode
+004011ec	u_StiProperties	unicode
+00401208	??_C@_1CC@BHBDNNMM@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAW?$AAi?$AAa?$AAD?$AAe?$AAv?$AAi?$AAc@	unicode
+00401208	u_InstallWiaDevic	unicode
+0040122c	??_C@_1BK@JPINDBEA@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe@	unicode
+0040122c	u_WindowHandle	unicode
+00401248	__GUID_7eed2e9b_acda_11d2_8080_00805f6596d2	undefined
+00401258	__GUID_98b5e8a0_29cc_491a_aac0_e6db4fdcceb6	undefined
+00401268	__GUID_7062368c_9017_49c6_a07b_5cd3eab0de7d	undefined
+00401278	__GUID_5eb2502a_8cf1_11d1_bf92_0060081ed811	
+00401288	__GUID_79c07cf1_cbdd_41ee_8ec3_f00080cada7a	
+00401298	__GUID_00f28837_55dd_4f37_aaf5_6855a9640467	undefined
+004012a8	_CLSID_WiaPropHelp	
+00401340	___safe_se_handler_table	ImageBaseOffset32
+004016a8	___rtc_iaa	undefined
+004016ac	___rtc_izz	undefined4
+004016b0	___rtc_taa	undefined4
+004016b4	___rtc_tzz	undefined4
+00403000	___security_cookie	undefined4
+00403040	___security_cookie_complement	undefined4
+00403044	___isa_enabled	undefined4
+00403048	___scrt_ucrt_dll_is_in_use	undefined4
+00403060	?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA	__uint64
+00403060	`__local_stdio_printf_options'::__l2::_OptionsStorage	__uint64
+00403068	?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA	__uint64
+00403068	`__local_stdio_scanf_options'::__l2::_OptionsStorage	__uint64
+00403070	___scrt_current_native_startup_state	undefined4
+00403074	___scrt_native_startup_lock	undefined4
+00403098	?__type_info_root_node@@3U__type_info_node@@A	__type_info_node
+00403098	__type_info_root_node	__type_info_node
+004030a0	___scrt_debugger_hook_flag	undefined
+004033c4	___isa_available	undefined4
+004033c8	___favor	undefined4
+004033cc	___@@_PchSym_@00@KxulyqvxgPillgKxunfogrnvwrzUkslglhUrnztrmtwverxvhxlmgilokzmvoUlyquivUrDIGUkivxlnkOlyq@ImagingDevices	undefined
+004033d4	___dyn_tls_dtor_callback	undefined
+004033d8	___dyn_tls_init_callback	undefined
+004033e0	_HotPatchSpareGlobals	undefined
+00404000	__imp__PropertySheetW@4	pointer
+00404004	_COMCTL32_NULL_THUNK_DATA	undefined
+00404008	__imp__LocalFree@4	pointer
+0040400c	__imp__LoadLibraryW@4	pointer
+00404010	__imp__GetProcAddress@8	pointer
+00404014	__imp__FreeLibrary@4	pointer
+00404018	__imp__HeapSetInformation@16	pointer
+0040401c	__imp__GetCurrentProcess@0	pointer
+00404020	__imp__GetModuleHandleW@4	pointer
+00404024	__imp__IsProcessorFeaturePresent@4	pointer
+00404028	__imp__GetLastError@0	pointer
+0040402c	__imp__SetUnhandledExceptionFilter@4	pointer
+00404030	__imp__UnhandledExceptionFilter@4	pointer
+00404034	__imp__IsDebuggerPresent@0	pointer
+00404038	__imp__InitializeSListHead@4	pointer
+0040403c	__imp__GetSystemTimeAsFileTime@4	pointer
+00404040	__imp__GetCurrentThreadId@0	pointer
+00404044	__imp__GetCurrentProcessId@0	pointer
+00404048	__imp__QueryPerformanceCounter@4	pointer
+0040404c	__imp__GetStartupInfoW@4	pointer
+00404050	__imp__RaiseException@16	pointer
+00404054	__imp__TerminateProcess@8	pointer
+00404058	_KERNEL32_NULL_THUNK_DATA	undefined
+0040405c	__imp__SysAllocString@4	pointer
+00404060	__imp__SysFreeString@4	pointer
+00404064	_OLEAUT32_NULL_THUNK_DATA	undefined
+00404068	__imp__CommandLineToArgvW@8	pointer
+0040406c	_SHELL32_NULL_THUNK_DATA	undefined
+00404070	__imp__StrCmpICW@8	pointer
+00404074	_SHLWAPI_NULL_THUNK_DATA	undefined
+00404078	__imp__StiCreateInstanceW@16	pointer
+0040407c	_STI_NULL_THUNK_DATA	undefined
+00404080	__imp__GetDesktopWindow@0	pointer
+00404084	__imp__MessageBoxW@16	pointer
+00404088	__imp__LoadStringW@16	pointer
+0040408c	__imp__IsWindow@4	pointer
+00404090	_USER32_NULL_THUNK_DATA	undefined
+00404094	__imp___o___p__commode	pointer
+00404094	__imp____p__commode	pointer
+00404098	__imp___cexit	pointer
+00404098	__imp___o__cexit	pointer
+0040409c	__imp___o__configthreadlocale	pointer
+0040409c	__imp___configthreadlocale	pointer
+004040a0	__imp___configure_wide_argv	pointer
+004040a0	__imp___o__configure_wide_argv	pointer
+004040a4	__imp___o__controlfp_s	pointer
+004040a4	__imp___controlfp_s	pointer
+004040a8	__imp___crt_atexit	pointer
+004040a8	__imp___o__crt_atexit	pointer
+004040ac	__imp___exit	pointer
+004040ac	__imp___o__exit	pointer
+004040b0	__imp___get_wide_winmain_command_line	pointer
+004040b0	__imp___o__get_wide_winmain_command_line	pointer
+004040b4	__imp___initialize_onexit_table	pointer
+004040b4	__imp___o__initialize_onexit_table	pointer
+004040b8	__imp___o__initialize_wide_environment	pointer
+004040b8	__imp___initialize_wide_environment	pointer
+004040bc	__imp___register_onexit_function	pointer
+004040bc	__imp___o__register_onexit_function	pointer
+004040c0	__imp___o__seh_filter_exe	pointer
+004040c0	__imp___seh_filter_exe	pointer
+004040c4	__imp___o__set_app_type	pointer
+004040c4	__imp___set_app_type	pointer
+004040c8	__imp___set_fmode	pointer
+004040c8	__imp___o__set_fmode	pointer
+004040cc	__imp___set_new_mode	pointer
+004040cc	__imp___o__set_new_mode	pointer
+004040d0	__imp__exit	pointer
+004040d0	__imp___o_exit	pointer
+004040d4	__imp___o_free	pointer
+004040d4	__imp__free	pointer
+004040d8	__imp__terminate	pointer
+004040d8	__imp___o_terminate	pointer
+004040dc	__imp__wcstoul	pointer
+004040dc	__imp___o_wcstoul	pointer
+004040e0	__imp____current_exception	pointer
+004040e4	__imp____current_exception_context	pointer
+004040e8	__imp___except_handler4_common	pointer
+004040ec	_api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA	undefined
+004040f0	__imp___initterm	pointer
+004040f4	__imp___register_thread_local_exe_atexit_callback	pointer
+004040f8	__imp___c_exit	pointer
+004040fc	__imp___initterm_e	pointer
+00404100	_api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA	undefined
+00404104	__imp__memset	pointer
+00404108	_api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA	undefined
+0040410c	__imp__CoCreateInstance@20	pointer
+00404110	__imp__FreePropVariantArray@8	pointer
+00404114	__imp__CoInitializeEx@8	pointer
+00404118	__imp__CoUninitialize@0	pointer
+0040411c	_ole32_NULL_THUNK_DATA	undefined
+00404120	___guard_check_icall_fptr	pointer
+00404124	___castguard_check_failure_os_handled_fptr	undefined
+00404128	__IMPORT_DESCRIPTOR_KERNEL32	dword
+0040413c	__IMPORT_DESCRIPTOR_USER32	dword
+00404150	__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0	dword
+00404164	__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0	dword
+00404178	__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0	dword
+0040418c	__IMPORT_DESCRIPTOR_COMCTL32	dword
+004041a0	__IMPORT_DESCRIPTOR_ole32	dword
+004041b4	__IMPORT_DESCRIPTOR_OLEAUT32	dword
+004041c8	__IMPORT_DESCRIPTOR_SHLWAPI	dword
+004041dc	__IMPORT_DESCRIPTOR_STI	dword
+004041f0	__IMPORT_DESCRIPTOR_SHELL32	dword
+00404204	__NULL_IMPORT_DESCRIPTOR	undefined
+00405330	Rsrc_Manifest_1_409	TerminatedCString
+00405800	Rsrc_Icon_1_409	IconResource
+00405e68	Rsrc_Icon_2_409	IconResource
+00406150	Rsrc_Icon_3_409	IconResource
+00406278	Rsrc_Icon_4_409	IconResource
+00407120	Rsrc_Icon_5_409	IconResource
+004079c8	Rsrc_Icon_6_409	IconResource
+00407f30	Rsrc_Icon_7_409	PNG-Image
+00413c98	Rsrc_Icon_8_409	IconResource
+00416240	Rsrc_Icon_9_409	IconResource
+004172e8	Rsrc_Icon_a_409	IconResource
+00417750	Rsrc_GroupIcon_66_409	GroupIconResource
+004177e8	Rsrc_Version_1_409	VS_VERSION_INFO
+00417bb0	Rsrc_MUI_1_409	MUIResource
+ffdff000	ExceptionList	void *32
+ffdff004	StackBase	void *32
+ffdff008	StackLimit	void *32
+ffdff00c	SubSystemTib	void *32
+ffdff010	FiberData	void *32
+ffdff014	ArbitraryUserPointer	void *32
+ffdff018	Self	void *32
+ffdff01c	EnvironmentPointer	void *32
+ffdff020	ClientId	CLIENT_ID
+ffdff028	ActiveRpcHandle	void *32
+ffdff02c	ThreadLocalStoragePointer	void *32
+ffdff030	ProcessEnvironmentBlock	void *32
+ffdff034	LastErrorValue	dword
+ffdff038	CountOfOwnedCriticalSections	dword
+ffdff03c	CsrClientThread	void *32
+ffdff040	Win32ThreadInfo	void *32
+ffdff044	User32Reserved	dword[26]
+ffdff0ac	UserReserved	dword[5]
+ffdff0c0	WOW32Reserved	void *32
+ffdff0c4	CurrentLocale	dword
+ffdff0c8	FpSoftwareStatusRegister	dword
+ffdff0cc	SystemReserved1	void *32[54]
+ffdff1a4	ExceptionCode	dword
+ffdff1a8	ActivationContextStackPointer	void *32
+ffdff1ac	SpareBytes	uchar[36]
+ffdff1d0	TxFsContext	dword
+ffdff1d4	GdiTebBatch	dword
+ffdff6b4	RealClientId	CLIENT_ID
+ffdff6bc	GdiCachedProcessHandle	void *32
+ffdff6c0	GdiClientPID	dword
+ffdff6c4	GdiCLientTID	dword
+ffdff6c8	GdiThreadLocalInfo	void *32
+ffdff6cc	Win32ClientInfo	void *32[62]
+ffdff7c4	glDispatchTable	void *32[233]
+ffdffb68	glReserved1	void *32[29]
+ffdffbdc	glReserved2	void *32
+ffdffbe0	glSectionInfo	void *32
+ffdffbe4	glSection	void *32
+ffdffbe8	glTable	void *32
+ffdffbec	glCurrentRC	void *32
+ffdffbf0	glContext	void *32
+ffdffbf4	LastStatusValue	dword
+ffdffc00	StaticUnicodeBuffer	wchar16[261]
+ffdffe0c	DeallocationStack	void *32
+ffdffe10	TlsSlots	void *32[64]
+ffdfff10	TlsLinks.Flink	void *32
+ffdfff14	TlsLinks.Blink	void *32
+ffdfff18	Vdm	void *32
+ffdfff1c	ReservedForNtRpc	void *32
+ffdfff20	DbgSsReserved	void *32[2]
+ffdfff28	HardErrorMode	dword
+ffdfff2c	Instrumentation	void *32[9]
+ffdfff50	ActivityId	GUID
+ffdfff60	SubProcessTag	void *32
+ffdfff64	EtwLocalData	void *32
+ffdfff68	EtwTraceData	void *32
+ffdfff6c	WinSockData	void *32
+ffdfff70	GdiBatchCount	dword
+ffdfff74	IdealProcessorValue	dword
+ffdfff78	GuaranteedStackBytes	dword
+ffdfff7c	ReservedForPerf	void *32
+ffdfff80	ReservedForOle	void *32
+ffdfff84	WaitingOnLoaderLock	dword
+ffdfff88	SavedPriorityState	void *32
+ffdfff8c	SoftPatchPtr1	void *32
+ffdfff90	ThreadPoolData	void *32
+ffdfff94	TlsExpansionSlots	void *32
+ffdfff98	MuiGeneration	dword
+ffdfff9c	IsImpersonating	dword
+ffdfffa0	NlsCache	void *32
+ffdfffa4	pShimData	void *32
+ffdfffa8	HeapVirtualAffinity	dword
+ffdfffac	CurrentTransactionHandle	void *32
+ffdfffb0	ActiveFrame	void *32
+ffdfffb4	FlsData	void *32
+ffdfffb8	PreferredLanguages	void *32
+ffdfffbc	UserPrefLanguages	void *32
+ffdfffc0	MergedPrefLanguages	void *32
+ffdfffc4	MuiImpersonation	dword
+ffdfffc8	CrossTebFlags	ushort
+ffdfffca	SameTebFlags	ushort
+ffdfffcc	TxnScopeEnterCallback	void *32
+ffdfffd0	TxnScopeExitCallback	void *32
+ffdfffd4	TxnScopeContext	void *32
+ffdfffd8	LockCount	dword
+ffdfffe0	ResourceRetValue	void *32

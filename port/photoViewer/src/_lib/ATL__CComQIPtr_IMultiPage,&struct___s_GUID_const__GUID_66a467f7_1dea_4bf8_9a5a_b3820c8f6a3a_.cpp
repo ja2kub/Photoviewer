@@ -1,0 +1,42 @@
+// PhotoViewer.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _lib/ATL__CComQIPtr<IMultiPage,&struct::_s_GUID_const::GUID_66a467f7_1dea_4bf8_9a5a_b3820c8f6a3a>
+#include "../../compat.h"
+
+// ==========================================================================
+// ATL__CComQIPtr_IMultiPage_struct_s_GUID_const_GUID_66a467f7_1dea_4bf8_9a5a_b3820c8f6a3a::CComQIPtr_IMultiPage_struct_s_GUID_const_GUID_66a467f7_1dea_4bf8_9a5a_b3820c8f6a3a
+// Address: 10039681   Size: 90 bytes
+// Mangled: ??0?$CComQIPtr@VIMultiPage@@$1?_GUID_66a467f7_1dea_4bf8_9a5a_b3820c8f6a3a@@3U__s_GUID@@B@ATL@@QAE@PAUIUnknown@@@Z
+// ==========================================================================
+/* public: __thiscall ATL__CComQIPtr<class IMultiPage,&struct __s_GUID const
+   GhidraMethod_CComQIPtr(struct IUnknown *) */
+
+CComQIPtr_IMultiPage_struct_s_GUID_const_GUID_66a467f7_1dea_4bf8_9a5a_b3820c8f6a3a * __thiscall
+ATL__CComQIPtr_IMultiPage_struct_s_GUID_const_GUID_66a467f7_1dea_4bf8_9a5a_b3820c8f6a3a__CComQIPtr_IMultiPage_struct_s_GUID_const_GUID_66a467f7_1dea_4bf8_9a5a_b3820c8f6a3a(CComQIPtr_IMultiPage_struct_s_GUID_const_GUID_66a467f7_1dea_4bf8_9a5a_b3820c8f6a3a
+           *self,IUnknown *param_1)
+
+{
+  _func_5021 *p_Var1;
+  IID *riid;
+  CComQIPtr_IMultiPage_struct_s_GUID_const_GUID_66a467f7_1dea_4bf8_9a5a_b3820c8f6a3a *ppvObject
+  ;
+  void *local_10;
+  undefined *puStack_c;
+  undefined4 uStack_8;
+  
+  uStack_8 = 0xffffffff;
+  puStack_c = &DAT_1007c8ac;
+  local_10 = ExceptionList;
+  ExceptionList = &local_10;
+  *(undefined4 *)self = 0;
+  if (param_1 != (IUnknown *)0x0) {
+    riid = (IID *)&__GUID_66a467f7_1dea_4bf8_9a5a_b3820c8f6a3a;
+    p_Var1 = param_1->lpVtbl->QueryInterface;
+    ppvObject = self;
+    __empty_global_delete();
+    (*p_Var1)(param_1,riid,(void **)ppvObject);
+  }
+  ExceptionList = local_10;
+  return self;
+}
+
+

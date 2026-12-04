@@ -1,0 +1,1949 @@
+10000000	char[2]	MZ
+10000108	char[4]	PE
+10000200	char[8]	.text
+10000228	char[8]	.data
+10000250	char[8]	.idata
+10000278	char[8]	.rsrc
+100002a0	char[8]	.reloc
+10012228	unicode	api-ms-win-core-synch-l1-2-0.dll
+1001226c	unicode	kernel32.dll
+10012288	TerminatedCString	SleepConditionVariableCS
+100122a4	TerminatedCString	WakeAllConditionVariable
+100122c0	TerminatedCString	Unknown exception
+100122d4	TerminatedCString	bad allocation
+100122e4	TerminatedCString	bad array new length
+1001232c	unicode	CurveEffect
+10012344	unicode	NormalBlendEffect
+10012368	unicode	OverlayBlendEffect
+10012390	unicode	DifferenceBlendEffect
+100123bc	unicode	ForceSoftwareRender
+100123e8	unicode	Software\\Microsoft\\Windows Photo Viewer\\Viewer
+10012d94	unicode	DISPLAY
+10012df4	unicode	ImageEffect
+10012e78	unicode	TransformEffect
+10012e98	unicode	Input0
+10012ea8	unicode	TransformEffectNearestNeighbor
+10012ee8	unicode	TransformEffectBilinearPS
+10012f1c	unicode	TransformEffectBilinearBuiltIn
+10012f5c	unicode	pixelOffset
+10012f74	unicode	WorldViewProj
+10012f90	unicode	rectSourceSize
+10013090	string	WorldViewProj
+100130a4	string	WORLDVIEWPROJECTION
+100130e0	string	pixelOffset
+10013114	string	rectSourceSize
+10013258	string	ImageSamplerNearestNeighbor
+100133a8	string	ImageSamplerBilinear
+100133fc	string	TransformEffectNearestNeighbor
+10013458	string	TransformEffectBilinearBuiltIn
+100134b4	string	TransformEffectBilinearPS
+10013660	string	ImageSamplerNearestNeighbor
+1001368c	string	rectSourceSize
+100136c3	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10013738	string	rectSourceSize
+1001376b	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10013b24	string	WorldViewProj
+10013b84	string	pixelOffset
+10013bb7	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10013ce8	string	ImageSamplerBilinear
+10013d17	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10013df0	string	WorldViewProj
+10013e50	string	pixelOffset
+10013e83	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10013fb4	string	ImageSamplerNearestNeighbor
+10013fe7	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+100140c0	string	WorldViewProj
+10014120	string	pixelOffset
+10014153	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10014280	unicode	BlendEffect
+10014298	unicode	Input1
+100142a8	unicode	Input2
+100142b8	unicode	InterpolateAlphas
+100142dc	unicode	Inverted
+100142f0	unicode	WithMask
+10014304	unicode	flOpacity
+10014328	unicode	
+10014360	string	PS_VERSION
+1001450c	string	Input0Sampler
+10014650	string	Input1Sampler
+10014794	string	Input2Sampler
+100147c8	string	flOpacity
+100147f8	string	NormalBlendEffect
+10014830	string	NormalBlendEffectWithMask
+10014870	string	NormalBlendEffectWithMaskInverted
+100148b8	string	OverlayBlendEffect
+100148f0	string	OverlayBlendEffectWithMask
+10014930	string	OverlayBlendEffectWithMaskInverted
+10014978	string	DifferenceBlendEffect
+100149b4	string	DifferenceBlendEffectWithMask
+100149f8	string	DifferenceBlendEffectWithMaskInverted
+10014a44	string	NormalBlendEffectInterpolateAlphas
+10014a8c	string	NormalBlendEffectWithMaskInterpolateAlphas
+10014adc	string	NormalBlendEffectWithMaskInvertedInterpolateAlphas
+10014b34	string	OverlayBlendEffectInterpolateAlphas
+10014b7c	string	OverlayBlendEffectWithMaskInterpolateAlphas
+10014bcc	string	OverlayBlendEffectWithMaskInvertedInterpolateAlphas
+10014c24	string	DifferenceBlendEffectInterpolateAlphas
+10014c70	string	DifferenceBlendEffectWithMaskInterpolateAlphas
+10014cc4	string	DifferenceBlendEffectWithMaskInvertedInterpolateAlphas
+1001510c	string	Input0Sampler
+1001512c	string	Input1Sampler
+1001513a	string	Input2Sampler
+10015148	string	flOpacity
+1001517b	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10015510	string	Input0Sampler
+10015530	string	Input1Sampler
+1001553e	string	Input2Sampler
+1001554c	string	flOpacity
+1001557f	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+100158f0	string	Input0Sampler
+10015910	string	Input1Sampler
+1001591e	string	flOpacity
+1001594f	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10015c2c	string	Input0Sampler
+10015c4c	string	Input1Sampler
+10015c5a	string	Input2Sampler
+10015c68	string	flOpacity
+10015c9b	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10016188	string	Input0Sampler
+100161a8	string	Input1Sampler
+100161b6	string	Input2Sampler
+100161c4	string	flOpacity
+100161f7	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+100166c0	string	Input0Sampler
+100166e0	string	Input1Sampler
+100166ee	string	flOpacity
+1001671f	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10016b54	string	Input0Sampler
+10016b74	string	Input1Sampler
+10016b82	string	Input2Sampler
+10016b90	string	flOpacity
+10016bc3	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10016f3c	string	Input0Sampler
+10016f5c	string	Input1Sampler
+10016f6a	string	Input2Sampler
+10016f78	string	flOpacity
+10016fab	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10017300	string	Input0Sampler
+10017320	string	Input1Sampler
+1001732e	string	flOpacity
+1001735f	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10017620	string	Input0Sampler
+10017640	string	Input1Sampler
+1001764e	string	Input2Sampler
+1001765c	string	flOpacity
+1001768f	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10017a6c	string	Input0Sampler
+10017a8c	string	Input1Sampler
+10017a9a	string	Input2Sampler
+10017aa8	string	flOpacity
+10017adb	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10017e94	string	Input0Sampler
+10017eb4	string	Input1Sampler
+10017ec2	string	flOpacity
+10017ef3	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10018224	string	Input0Sampler
+10018244	string	Input1Sampler
+10018252	string	Input2Sampler
+10018260	string	flOpacity
+10018293	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+100187c8	string	Input0Sampler
+100187e8	string	Input1Sampler
+100187f6	string	Input2Sampler
+10018804	string	flOpacity
+10018837	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10018d48	string	Input0Sampler
+10018d68	string	Input1Sampler
+10018d76	string	flOpacity
+10018da7	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10019230	string	Input0Sampler
+10019250	string	Input1Sampler
+1001925e	string	Input2Sampler
+1001926c	string	flOpacity
+1001929f	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001964c	string	Input0Sampler
+1001966c	string	Input1Sampler
+1001967a	string	Input2Sampler
+10019688	string	flOpacity
+100196bb	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10019a44	string	Input0Sampler
+10019a64	string	Input1Sampler
+10019a72	string	flOpacity
+10019aa3	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10019d84	unicode	nSmallTableSize
+10019da4	unicode	CurveEffectSmallEZ
+10019dcc	unicode	CurveEffectEZ
+10019de8	unicode	aLeftScale
+10019e00	unicode	aRightScale
+10019e18	unicode	CurveEffectSmall
+10019e3c	unicode	CurveTexture
+10019ea0	string	PS_VERSION
+10019eec	string	CurveTexture
+1001a030	string	CurveSampler
+1001a174	string	InputSampler
+1001a1b4	string	aLeftScale
+1001a1f0	string	aRightScale
+1001a220	string	nSmallTableSize
+1001a254	string	CurveEffectSmall
+1001a28c	string	CurveEffectSmallEZ
+1001a2c4	string	CurveEffect
+1001a2f4	string	CurveEffectEZ
+1001a4b4	string	CurveSampler
+1001a4d4	string	InputSampler
+1001a4e8	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001a744	string	CurveSampler
+1001a764	string	InputSampler
+1001a771	string	aLeftScale
+1001a79c	string	aRightScale
+1001a7af	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001aa7c	string	CurveSampler
+1001aa9c	string	InputSampler
+1001aab0	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001ab28	string	nSmallTableSize
+1001ab5b	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001af08	string	CurveSampler
+1001af28	string	InputSampler
+1001af35	string	aLeftScale
+1001af60	string	aRightScale
+1001af73	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001afe8	string	nSmallTableSize
+1001b01b	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001b40c	string	CurveTexture
+1001b430	unicode	ContrastEffect
+1001b470	unicode	ExposureEffect
+1001b4b0	unicode	ColorTemperatureEffect
+1001b500	unicode	NoOp
+1001b52c	unicode	CropEffect
+1001b564	unicode	CropUIEffect
+1001b5b0	unicode	ChannelMixerEffect
+1001b5d8	unicode	ChannelMixer
+1001b5f4	unicode	mixerMatrix
+1001b650	string	PS_VERSION
+1001b6bc	string	mixerMatrix
+1001b820	string	InputSampler
+1001b854	string	ChannelMixer
+1001b954	string	InputSampler
+1001b974	string	mixerMatrix
+1001b9d7	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001bab8	unicode	SaturationEffect
+1001badc	unicode	SaturationCurveTexture
+1001bb0c	unicode	ApplySaturationCurve
+1001bb38	unicode	ApplySaturationCurveSimple
+1001bb70	unicode	flSaturationAmount
+1001bb98	unicode	nTableSize
+1001bbf0	string	PS_VERSION
+1001bc3c	string	SaturationCurveTexture
+1001bd88	string	SaturationCurveSampler
+1001bed4	string	InputSampler
+1001bf08	string	flSaturationAmount
+1001bf40	string	nTableSize
+1001bf70	string	ApplySaturationCurve
+1001bfac	string	ApplySaturationCurveSimple
+1001c118	string	InputSampler
+1001c138	string	flSaturationAmount
+1001c173	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001c2ec	string	InputSampler
+1001c30c	string	SaturationCurveSampler
+1001c32a	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001c3a0	string	nTableSize
+1001c3cf	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001c748	string	SaturationCurveTexture
+1001c770	unicode	ColorExposureEffect
+1001cb84	unicode	System.Photo.Orientation
+1001cbd0	unicode	sRGB Color Space Profile.ICM
+1001cc0c	unicode	AdobeRGB1998.icc
+1001cc80	unicode	.
+1001cc84	unicode	~PI
+1001cc8c	unicode	GaussianBlurEffect
+1001ccb4	unicode	#radius#%g
+1001cd2c	unicode	RedEyeMaskEffect
+1001cd70	unicode	RedEyeFixEffect
+1001cd90	unicode	RedEyeFix
+1001cde8	string	PS_VERSION
+1001ce54	string	mixerMatrix
+1001cfb8	string	InputSampler
+1001cfec	string	RedEyeFix
+1001d0e8	string	InputSampler
+1001d108	string	mixerMatrix
+1001d16b	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001dbac	unicode	ColorManagementEffect
+1001dbd8	unicode	:\\
+1001dbe0	unicode	sRGB Color Space Profile.icm
+1001dc1c	unicode	aflGamma1
+1001dc30	unicode	aflGamma2Inv
+1001dc4c	unicode	colorTransformationMatrix
+1001dc80	unicode	CurveTexture1
+1001dc9c	unicode	CurveTexture2
+1001dcb8	unicode	EZ
+1001dcc0	unicode	C
+1001dcc4	unicode	P
+1001dcd8	unicode	\\
+1001dd10	string	PS_VERSION
+1001dd5c	string	CurveTexture1
+1001dd88	string	CurveTexture2
+1001decc	string	Input0Sampler
+1001e010	string	CurveTexture1Sampler
+1001e15c	string	CurveTexture2Sampler
+1001e1a0	string	aflGamma1
+1001e1d8	string	aflGamma2Inv
+1001e22c	string	colorTransformationMatrix
+1001e26c	string	ColorManagementEffectCC
+1001e2a8	string	ColorManagementEffectCCEZ
+1001e2e8	string	ColorManagementEffectCP
+1001e324	string	ColorManagementEffectPC
+1001e360	string	ColorManagementEffectPP
+1001e5a0	string	Input0Sampler
+1001e5c0	string	aflGamma1
+1001e5ec	string	aflGamma2Inv
+1001e5f9	string	colorTransformationMatrix
+1001e65b	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001e96c	string	CurveTexture2Sampler
+1001e994	string	Input0Sampler
+1001e9a2	string	aflGamma1
+1001e9cc	string	colorTransformationMatrix
+1001ea2f	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001ee00	string	CurveTexture1Sampler
+1001ee28	string	Input0Sampler
+1001ee36	string	aflGamma2Inv
+1001ee64	string	colorTransformationMatrix
+1001eec7	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001f298	string	CurveTexture1Sampler
+1001f2c0	string	CurveTexture2Sampler
+1001f2d5	string	Input0Sampler
+1001f2e3	string	colorTransformationMatrix
+1001f347	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001f624	string	CurveTexture1Sampler
+1001f64c	string	CurveTexture2Sampler
+1001f661	string	Input0Sampler
+1001f66f	string	colorTransformationMatrix
+1001f6d3	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+1001fad4	string	CurveTexture2
+1001fafc	string	CurveTexture1
+1001fb2c	unicode	wsRGB.cdmp
+1001fcc4	unicode	ColorFillEffect
+1001fd6c	unicode	ATL:%p
+1001fd7c	unicode	DaVinci message-only window
+1001fdb4	TerminatedCString	Image
+1001fdbc	TerminatedCString	Dither565
+1001fdc8	TerminatedCString	rectSourceSize
+1001fdd8	TerminatedCString	aDitherIncrement
+1001fdec	TerminatedCString	Input0
+1002007c	TerminatedCString	QueryActCtxW
+1002008c	TerminatedCString	GetModuleHandleExW
+100200a0	TerminatedCString	CreateActCtxW
+100200b0	TerminatedCString	FindActCtxSectionStringW
+100200cc	unicode	Comctl32.dll
+100200e8	TerminatedCString	DeactivateActCtx
+100200fc	unicode	Kernel32.dll
+10020118	TerminatedCString	Kernel32.dll
+10020128	TerminatedCString	ActivateActCtx
+10020138	string	IsolationAware function called after IsolationAwareCleanup
+
+100201d0	string	rectSourceSize
+10020300	string	aDitherIncrement
+10020448	string	ImageSampler
+10020484	string	truncation
+100204b4	string	Dither565
+100205e8	string	ImageSampler
+10020608	string	aDitherIncrement
+1002072c	string	rectSourceSize
+1002075c	string	truncation
+1002078f	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10020804	string	truncation
+10020833	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10020e94	string	ImageSampler
+10020ec8	string	Image
+10020f8c	string	ImageSampler
+10020fb3	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+100211b8	unicode	ApplyCurveEffectSmallEZ
+100211e8	unicode	ApplyCurveEffectSmall
+10021248	string	PS_VERSION
+10021294	string	CurveTexture
+100213d8	string	CurveSampler
+1002151c	string	InputSampler
+10021550	string	nSmallTableSize
+10021584	string	ApplyCurveEffectSmallEZ
+100215c0	string	ApplyCurveEffectSmall
+10021718	string	CurveSampler
+10021738	string	InputSampler
+1002174c	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+100217c4	string	nSmallTableSize
+100217f7	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10021d70	string	CurveSampler
+10021d90	string	InputSampler
+10021da4	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10021e1c	string	nSmallTableSize
+10021e4f	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+100220d0	string	CurveTexture
+100220e0	unicode	CurveSourceEffect
+10022138	string	PS_VERSION
+10022168	string	CurveSourceEffect
+10022213	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10022274	unicode	InputOriginal
+10022290	unicode	InputBlurred
+100222ac	unicode	flAmount
+100222c0	unicode	mixerMatrixYIQToRGB
+100222e8	unicode	mixerMatrixRGBToYIQ
+10022310	unicode	flThreshold
+10022328	unicode	flThresholdInv
+10022348	unicode	Apply
+10022354	unicode	ApplyNoThreshold
+100223a8	string	PS_VERSION
+10022414	string	mixerMatrixRGBToYIQ
+10022488	string	mixerMatrixYIQToRGB
+100224c0	string	flAmount
+100224f0	string	flThreshold
+10022520	string	flThresholdInv
+1002254c	string	InputBlurred
+10022578	string	InputOriginal
+100226bc	string	InputSamplerOriginal
+10022808	string	InputSamplerBlurred
+10022840	string	Apply
+1002286c	string	ApplyNoThreshold
+10022a64	string	InputSamplerBlurred
+10022a88	string	InputSamplerOriginal
+10022a9d	string	flAmount
+10022ac8	string	flThreshold
+10022ad4	string	flThresholdInv
+10022ae3	string	mixerMatrixRGBToYIQ
+10022b48	string	mixerMatrixYIQToRGB
+10022b63	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10022dc8	string	InputSamplerBlurred
+10022dec	string	InputSamplerOriginal
+10022e01	string	flAmount
+10022e2c	string	flThreshold
+10022e38	string	flThresholdInv
+10022e47	string	mixerMatrixRGBToYIQ
+10022eac	string	mixerMatrixYIQToRGB
+10022ec7	string	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10023078	string	InputBlurred
+100230a0	string	InputOriginal
+100230b0	TerminatedCString	atlthunk.dll
+100230c0	TerminatedCString	AtlThunk_AllocateData
+100230d8	TerminatedCString	AtlThunk_InitData
+100230ec	TerminatedCString	AtlThunk_DataToCode
+10023100	TerminatedCString	AtlThunk_FreeData
+10023184	TerminatedCString	Software\\Microsoft\\Direct3D
+100231a0	TerminatedCString	d3d9.dll
+100231ac	TerminatedCString	DebugSetMute
+100231bc	TerminatedCString	d3d9d.dll
+100231c8	TerminatedCString	D3DXDoNotMute
+100231d8	TerminatedCString	D3DX: (WARN) Overloaded ::new and ::delete operators do not conform to C++ standards:
+
+10023230	TerminatedCString	D3DX: (WARN) An allocation of zero bytes should return a unique non-null pointer to at
+
+10023290	TerminatedCString	D3DX: (WARN) least zero bytes. Deletion of a null pointer should quietly do nothing.
+
+100232e8	TerminatedCString	D3DX: (WARN) D3DX relies upon this behavior.
+
+10023318	TerminatedCString	C
+1002331c	TerminatedCString	 
+10023320	TerminatedCString	%u
+10023b28	TerminatedCString	ZENABLE
+10023b30	TerminatedCString	USEW
+10023b38	TerminatedCString	FILLMODE
+10023b44	TerminatedCString	WIREFRAME
+10023b50	TerminatedCString	SOLID
+10023b58	TerminatedCString	SHADEMODE
+10023b64	TerminatedCString	FLAT
+10023b6c	TerminatedCString	GOURAUD
+10023b74	TerminatedCString	PHONG
+10023b7c	TerminatedCString	ZWRITEENABLE
+10023b8c	TerminatedCString	ALPHATESTENABLE
+10023b9c	TerminatedCString	LASTPIXEL
+10023ba8	TerminatedCString	SRCBLEND
+10023bb4	TerminatedCString	DESTBLEND
+10023bc0	TerminatedCString	SRCCOLOR
+10023bcc	TerminatedCString	INVSRCCOLOR
+10023bd8	TerminatedCString	DESTCOLOR
+10023be4	TerminatedCString	INVDESTCOLOR
+10023bf4	TerminatedCString	BOTHSRCALPHA
+10023c04	TerminatedCString	BOTHINVSRCALPHA
+10023c14	TerminatedCString	CULLMODE
+10023c20	TerminatedCString	CW
+10023c24	TerminatedCString	CCW
+10023c28	TerminatedCString	ZFUNC
+10023c30	TerminatedCString	ALPHAREF
+10023c3c	TerminatedCString	ALPHAFUNC
+10023c48	TerminatedCString	DITHERENABLE
+10023c58	TerminatedCString	ALPHABLENDENABLE
+10023c6c	TerminatedCString	FOGENABLE
+10023c78	TerminatedCString	SPECULARENABLE
+10023c88	TerminatedCString	FOGCOLOR
+10023c94	TerminatedCString	FOGTABLEMODE
+10023ca4	TerminatedCString	FOGSTART
+10023cb0	TerminatedCString	FOGEND
+10023cb8	TerminatedCString	FOGDENSITY
+10023cc4	TerminatedCString	RANGEFOGENABLE
+10023cd4	TerminatedCString	STENCILENABLE
+10023ce4	TerminatedCString	STENCILFAIL
+10023cf0	TerminatedCString	STENCILZFAIL
+10023d00	TerminatedCString	STENCILPASS
+10023d0c	TerminatedCString	STENCILFUNC
+10023d18	TerminatedCString	STENCILREF
+10023d24	TerminatedCString	STENCILMASK
+10023d30	TerminatedCString	STENCILWRITEMASK
+10023d44	TerminatedCString	TEXTUREFACTOR
+10023d54	TerminatedCString	WRAP0
+10023d5c	TerminatedCString	WRAP1
+10023d64	TerminatedCString	WRAP2
+10023d6c	TerminatedCString	WRAP3
+10023d74	TerminatedCString	WRAP4
+10023d7c	TerminatedCString	WRAP5
+10023d84	TerminatedCString	WRAP6
+10023d8c	TerminatedCString	WRAP7
+10023d94	TerminatedCString	WRAP8
+10023d9c	TerminatedCString	WRAP9
+10023da4	TerminatedCString	WRAP10
+10023dac	TerminatedCString	WRAP11
+10023db4	TerminatedCString	WRAP12
+10023dbc	TerminatedCString	WRAP13
+10023dc4	TerminatedCString	WRAP14
+10023dcc	TerminatedCString	WRAP15
+10023dd4	TerminatedCString	U
+10023dd8	TerminatedCString	V
+10023ddc	TerminatedCString	W
+10023de0	TerminatedCString	COORD0
+10023de8	TerminatedCString	COORD1
+10023df0	TerminatedCString	COORD2
+10023df8	TerminatedCString	COORD3
+10023e00	TerminatedCString	CLIPPING
+10023e0c	TerminatedCString	LIGHTING
+10023e18	TerminatedCString	AMBIENT
+10023e20	TerminatedCString	FOGVERTEXMODE
+10023e30	TerminatedCString	EXP
+10023e34	TerminatedCString	EXP2
+10023e3c	TerminatedCString	COLORVERTEX
+10023e48	TerminatedCString	LOCALVIEWER
+10023e54	TerminatedCString	NORMALIZENORMALS
+10023e68	TerminatedCString	DIFFUSEMATERIALSOURCE
+10023e80	TerminatedCString	SPECULARMATERIALSOURCE
+10023e98	TerminatedCString	AMBIENTMATERIALSOURCE
+10023eb0	TerminatedCString	EMISSIVEMATERIALSOURCE
+10023ec8	TerminatedCString	MATERIAL
+10023ed4	TerminatedCString	COLOR1
+10023edc	TerminatedCString	COLOR2
+10023ee4	TerminatedCString	VERTEXBLEND
+10023ef0	TerminatedCString	0WEIGHTS
+10023efc	TerminatedCString	1WEIGHTS
+10023f08	TerminatedCString	2WEIGHTS
+10023f14	TerminatedCString	3WEIGHTS
+10023f20	TerminatedCString	TWEENING
+10023f2c	TerminatedCString	CLIPPLANEENABLE
+10023f3c	TerminatedCString	CLIPPLANE0
+10023f48	TerminatedCString	CLIPPLANE1
+10023f54	TerminatedCString	CLIPPLANE2
+10023f60	TerminatedCString	CLIPPLANE3
+10023f6c	TerminatedCString	CLIPPLANE4
+10023f78	TerminatedCString	CLIPPLANE5
+10023f84	TerminatedCString	POINTSIZE
+10023f90	TerminatedCString	POINTSIZE_MIN
+10023fa0	TerminatedCString	POINTSIZE_MAX
+10023fb0	TerminatedCString	POINTSPRITEENABLE
+10023fc4	TerminatedCString	POINTSCALEENABLE
+10023fd8	TerminatedCString	POINTSCALE_A
+10023fe8	TerminatedCString	POINTSCALE_B
+10023ff8	TerminatedCString	POINTSCALE_C
+10024008	TerminatedCString	MULTISAMPLEANTIALIAS
+10024020	TerminatedCString	MULTISAMPLEMASK
+10024030	TerminatedCString	PATCHEDGESTYLE
+10024040	TerminatedCString	DISCRETE
+1002404c	TerminatedCString	CONTINUOUS
+10024058	TerminatedCString	DEBUGMONITORTOKEN
+1002406c	TerminatedCString	INDEXEDVERTEXBLENDENABLE
+10024088	TerminatedCString	COLORWRITEENABLE
+1002409c	TerminatedCString	TWEENFACTOR
+100240a8	TerminatedCString	BLENDOP
+100240b0	TerminatedCString	POSITIONDEGREE
+100240c0	TerminatedCString	NORMALDEGREE
+100240d0	TerminatedCString	QUADRATIC
+100240dc	TerminatedCString	CUBIC
+100240e4	TerminatedCString	QUINTIC
+100240ec	TerminatedCString	SCISSORTESTENABLE
+10024100	TerminatedCString	SLOPESCALEDEPTHBIAS
+10024114	TerminatedCString	ANTIALIASEDLINEENABLE
+1002412c	TerminatedCString	MINTESSELLATIONLEVEL
+10024144	TerminatedCString	MAXTESSELLATIONLEVEL
+1002415c	TerminatedCString	ADAPTIVETESS_X
+1002416c	TerminatedCString	ADAPTIVETESS_Y
+1002417c	TerminatedCString	ADAPTIVETESS_Z
+1002418c	TerminatedCString	ADAPTIVETESS_W
+1002419c	TerminatedCString	ENABLEADAPTIVETESSELLATION
+100241b8	TerminatedCString	TWOSIDEDSTENCILMODE
+100241cc	TerminatedCString	CCW_STENCILFAIL
+100241dc	TerminatedCString	CCW_STENCILZFAIL
+100241f0	TerminatedCString	CCW_STENCILPASS
+10024200	TerminatedCString	KEEP
+10024208	TerminatedCString	REPLACE
+10024210	TerminatedCString	INCRSAT
+10024218	TerminatedCString	DECRSAT
+10024220	TerminatedCString	INVERT
+10024228	TerminatedCString	INCR
+10024230	TerminatedCString	DECR
+10024238	TerminatedCString	CCW_STENCILFUNC
+10024248	TerminatedCString	NEVER
+10024250	TerminatedCString	LESS
+10024258	TerminatedCString	EQUAL
+10024260	TerminatedCString	LESSEQUAL
+1002426c	TerminatedCString	GREATER
+10024274	TerminatedCString	NOTEQUAL
+10024280	TerminatedCString	GREATEREQUAL
+10024290	TerminatedCString	ALWAYS
+10024298	TerminatedCString	COLORWRITEENABLE1
+100242ac	TerminatedCString	COLORWRITEENABLE2
+100242c0	TerminatedCString	COLORWRITEENABLE3
+100242d4	TerminatedCString	RED
+100242d8	TerminatedCString	GREEN
+100242e0	TerminatedCString	BLUE
+100242e8	TerminatedCString	ALPHA
+100242f0	TerminatedCString	SRGBWRITEENABLE
+10024300	TerminatedCString	DEPTHBIAS
+1002430c	TerminatedCString	SEPARATEALPHABLENDENABLE
+10024328	TerminatedCString	SRCBLENDALPHA
+10024338	TerminatedCString	DESTBLENDALPHA
+10024348	TerminatedCString	ZERO
+10024350	TerminatedCString	ONE
+10024354	TerminatedCString	SRCALPHA
+10024360	TerminatedCString	INVSRCALPHA
+1002436c	TerminatedCString	DESTALPHA
+10024378	TerminatedCString	INVDESTALPHA
+10024388	TerminatedCString	SRCALPHASAT
+10024394	TerminatedCString	BLENDFACTOR
+100243a0	TerminatedCString	INVBLENDFACTOR
+100243b0	TerminatedCString	BLENDOPALPHA
+100243c0	TerminatedCString	REVSUBTRACT
+100243cc	TerminatedCString	MIN
+100243d0	TerminatedCString	MAX
+100243d4	TerminatedCString	COLOROP
+100243dc	TerminatedCString	COLORARG0
+100243e8	TerminatedCString	COLORARG1
+100243f4	TerminatedCString	COLORARG2
+10024400	TerminatedCString	ALPHAOP
+10024408	TerminatedCString	SELECTARG1
+10024414	TerminatedCString	SELECTARG2
+10024420	TerminatedCString	MODULATE
+1002442c	TerminatedCString	MODULATE2X
+10024438	TerminatedCString	MODULATE4X
+10024444	TerminatedCString	ADD
+10024448	TerminatedCString	ADDSIGNED
+10024454	TerminatedCString	ADDSIGNED2X
+10024460	TerminatedCString	SUBTRACT
+1002446c	TerminatedCString	ADDSMOOTH
+10024478	TerminatedCString	BLENDDIFFUSEALPHA
+1002448c	TerminatedCString	BLENDTEXTUREALPHA
+100244a0	TerminatedCString	BLENDFACTORALPHA
+100244b4	TerminatedCString	BLENDTEXTUREALPHAPM
+100244c8	TerminatedCString	BLENDCURRENTALPHA
+100244dc	TerminatedCString	PREMODULATE
+100244e8	TerminatedCString	MODULATEALPHA_ADDCOLOR
+10024500	TerminatedCString	MODULATECOLOR_ADDALPHA
+10024518	TerminatedCString	MODULATEINVALPHA_ADDCOLOR
+10024534	TerminatedCString	MODULATEINVCOLOR_ADDALPHA
+10024550	TerminatedCString	BUMPENVMAP
+1002455c	TerminatedCString	BUMPENVMAPLUMINANCE
+10024570	TerminatedCString	DOTPRODUCT3
+1002457c	TerminatedCString	MULTIPLYADD
+10024588	TerminatedCString	LERP
+10024590	TerminatedCString	ALPHAARG0
+1002459c	TerminatedCString	ALPHAARG1
+100245a8	TerminatedCString	ALPHAARG2
+100245b4	TerminatedCString	RESULTARG
+100245c0	TerminatedCString	SELECTMASK
+100245cc	TerminatedCString	CURRENT
+100245d4	TerminatedCString	TFACTOR
+100245dc	TerminatedCString	TEMP
+100245e4	TerminatedCString	COMPLEMENT
+100245f0	TerminatedCString	ALPHAREPLICATE
+10024600	TerminatedCString	BUMPENVMAT00
+10024610	TerminatedCString	BUMPENVMAT01
+10024620	TerminatedCString	BUMPENVMAT10
+10024630	TerminatedCString	BUMPENVMAT11
+10024640	TerminatedCString	TEXCOORDINDEX
+10024650	TerminatedCString	PASSTHRU
+1002465c	TerminatedCString	CAMERASPACENORMAL
+10024670	TerminatedCString	CAMERASPACEPOSITION
+10024684	TerminatedCString	CAMERASPACEREFLECTIONVECTOR
+100246a0	TerminatedCString	SPHEREMAP
+100246ac	TerminatedCString	BUMPENVLSCALE
+100246bc	TerminatedCString	BUMPENVLOFFSET
+100246cc	TerminatedCString	TEXTURETRANSFORMFLAGS
+100246e4	TerminatedCString	DISABLE
+100246ec	TerminatedCString	COUNT1
+100246f4	TerminatedCString	COUNT2
+100246fc	TerminatedCString	COUNT3
+10024704	TerminatedCString	COUNT4
+1002470c	TerminatedCString	PROJECTED
+10024718	TerminatedCString	CONSTANT
+10024724	TerminatedCString	PATCHSEGMENTS
+10024734	TerminatedCString	FVF
+10024738	TerminatedCString	PROJECTIONTRANSFORM
+1002474c	TerminatedCString	VIEWTRANSFORM
+1002475c	TerminatedCString	WORLDTRANSFORM
+1002476c	TerminatedCString	TEXTURETRANSFORM
+10024780	TerminatedCString	MATERIALDIFFUSE
+10024790	TerminatedCString	MATERIALAMBIENT
+100247a0	TerminatedCString	MATERIALSPECULAR
+100247b4	TerminatedCString	MATERIALEMISSIVE
+100247c8	TerminatedCString	MATERIALPOWER
+100247d8	TerminatedCString	LIGHTTYPE
+100247e4	TerminatedCString	SPOT
+100247ec	TerminatedCString	DIRECTIONAL
+100247f8	TerminatedCString	LIGHTDIFFUSE
+10024808	TerminatedCString	LIGHTSPECULAR
+10024818	TerminatedCString	LIGHTAMBIENT
+10024828	TerminatedCString	LIGHTPOSITION
+10024838	TerminatedCString	LIGHTDIRECTION
+10024848	TerminatedCString	LIGHTRANGE
+10024854	TerminatedCString	LIGHTFALLOFF
+10024864	TerminatedCString	LIGHTATTENUATION0
+10024878	TerminatedCString	LIGHTATTENUATION1
+1002488c	TerminatedCString	LIGHTATTENUATION2
+100248a0	TerminatedCString	LIGHTTHETA
+100248ac	TerminatedCString	LIGHTPHI
+100248b8	TerminatedCString	LIGHTENABLE
+100248c4	TerminatedCString	VERTEXSHADER
+100248d4	TerminatedCString	XYZ
+100248d8	TerminatedCString	XYZRHW
+100248e0	TerminatedCString	XYZB1
+100248e8	TerminatedCString	XYZB2
+100248f0	TerminatedCString	XYZB3
+100248f8	TerminatedCString	XYZB4
+10024900	TerminatedCString	XYZB5
+10024908	TerminatedCString	XYZW
+10024910	TerminatedCString	LASTBETA_UBYTE4
+10024920	TerminatedCString	LASTBETA_D3DCOLOR
+10024934	string	NORMAL
+1002493c	string	PSIZE
+10024944	string	DIFFUSE
+1002494c	string	SPECULAR
+10024958	TerminatedCString	TEX0
+10024960	TerminatedCString	TEX1
+10024968	TerminatedCString	TEX2
+10024970	TerminatedCString	TEX3
+10024978	TerminatedCString	TEX4
+10024980	TerminatedCString	TEX5
+10024988	TerminatedCString	TEX6
+10024990	TerminatedCString	TEX7
+10024998	TerminatedCString	TEX8
+100249a0	TerminatedCString	TEXCOORDSIZE1_0
+100249b0	TerminatedCString	TEXCOORDSIZE1_1
+100249c0	TerminatedCString	TEXCOORDSIZE1_2
+100249d0	TerminatedCString	TEXCOORDSIZE1_3
+100249e0	TerminatedCString	TEXCOORDSIZE1_4
+100249f0	TerminatedCString	TEXCOORDSIZE1_5
+10024a00	TerminatedCString	TEXCOORDSIZE1_6
+10024a10	TerminatedCString	TEXCOORDSIZE1_7
+10024a20	TerminatedCString	TEXCOORDSIZE2_0
+10024a30	TerminatedCString	TEXCOORDSIZE2_1
+10024a40	TerminatedCString	TEXCOORDSIZE2_2
+10024a50	TerminatedCString	TEXCOORDSIZE2_3
+10024a60	TerminatedCString	TEXCOORDSIZE2_4
+10024a70	TerminatedCString	TEXCOORDSIZE2_5
+10024a80	TerminatedCString	TEXCOORDSIZE2_6
+10024a90	TerminatedCString	TEXCOORDSIZE2_7
+10024aa0	TerminatedCString	TEXCOORDSIZE3_0
+10024ab0	TerminatedCString	TEXCOORDSIZE3_1
+10024ac0	TerminatedCString	TEXCOORDSIZE3_2
+10024ad0	TerminatedCString	TEXCOORDSIZE3_3
+10024ae0	TerminatedCString	TEXCOORDSIZE3_4
+10024af0	TerminatedCString	TEXCOORDSIZE3_5
+10024b00	TerminatedCString	TEXCOORDSIZE3_6
+10024b10	TerminatedCString	TEXCOORDSIZE3_7
+10024b20	TerminatedCString	TEXCOORDSIZE4_0
+10024b30	TerminatedCString	TEXCOORDSIZE4_1
+10024b40	TerminatedCString	TEXCOORDSIZE4_2
+10024b50	TerminatedCString	TEXCOORDSIZE4_3
+10024b60	TerminatedCString	TEXCOORDSIZE4_4
+10024b70	TerminatedCString	TEXCOORDSIZE4_5
+10024b80	TerminatedCString	TEXCOORDSIZE4_6
+10024b90	TerminatedCString	TEXCOORDSIZE4_7
+10024ba0	TerminatedCString	PIXELSHADER
+10024bac	TerminatedCString	VERTEXSHADERCONSTANTF
+10024bc4	TerminatedCString	VERTEXSHADERCONSTANTB
+10024bdc	TerminatedCString	VERTEXSHADERCONSTANTI
+10024bf4	TerminatedCString	VERTEXSHADERCONSTANT
+10024c0c	TerminatedCString	VERTEXSHADERCONSTANT1
+10024c24	TerminatedCString	VERTEXSHADERCONSTANT2
+10024c3c	TerminatedCString	VERTEXSHADERCONSTANT3
+10024c54	TerminatedCString	VERTEXSHADERCONSTANT4
+10024c6c	TerminatedCString	PIXELSHADERCONSTANTF
+10024c84	TerminatedCString	PIXELSHADERCONSTANTB
+10024c9c	TerminatedCString	PIXELSHADERCONSTANTI
+10024cb4	TerminatedCString	PIXELSHADERCONSTANT
+10024cc8	TerminatedCString	PIXELSHADERCONSTANT1
+10024ce0	TerminatedCString	PIXELSHADERCONSTANT2
+10024cf8	TerminatedCString	PIXELSHADERCONSTANT3
+10024d10	TerminatedCString	PIXELSHADERCONSTANT4
+10024d28	TerminatedCString	TEXTURE
+10024d30	TerminatedCString	ADDRESSU
+10024d3c	TerminatedCString	ADDRESSV
+10024d48	TerminatedCString	ADDRESSW
+10024d54	TerminatedCString	CLAMP
+10024d5c	TerminatedCString	WRAP
+10024d64	TerminatedCString	MIRROR
+10024d6c	TerminatedCString	BORDER
+10024d74	TerminatedCString	MIRRORONCE
+10024d80	TerminatedCString	BORDERCOLOR
+10024d8c	TerminatedCString	MAGFILTER
+10024d98	TerminatedCString	MINFILTER
+10024da4	TerminatedCString	MIPFILTER
+10024db0	TerminatedCString	POINT
+10024db8	TerminatedCString	NONE
+10024dc0	TerminatedCString	LINEAR
+10024dc8	TerminatedCString	ANISOTROPIC
+10024dd4	TerminatedCString	PYRAMIDALQUAD
+10024de4	TerminatedCString	GAUSSIANQUAD
+10024df4	TerminatedCString	MIPMAPLODBIAS
+10024e04	TerminatedCString	MAXMIPLEVEL
+10024e10	TerminatedCString	MAXANISOTROPY
+10024e20	TerminatedCString	SRGBTEXTURE
+10024e2c	TerminatedCString	FALSE
+10024e34	TerminatedCString	TRUE
+10024e3c	TerminatedCString	ELEMENTINDEX
+10024e4c	TerminatedCString	DMAPOFFSET
+10024e58	TerminatedCString	SAMPLER
+10024e60	TerminatedCString	STATEBLOCK
+10024e74	TerminatedCString	$PRESHADER_VS
+10024e84	TerminatedCString	$PRESHADER_PS
+10026eb8	TerminatedCString	D3DX Effect Compiler
+10026ed8	TerminatedCString	ID3DXEffectCompiler: Unexpected template type
+10026f08	TerminatedCString	ID3DXEffectCompiler: Unexpected component type
+10026f38	TerminatedCString	ID3DXEffectCompiler: Unexpected node encountered when trying to determine type
+10026f88	TerminatedCString	ID3DXEffectCompiler: There was an unexpected error in the parse tree
+10026fd0	TerminatedCString	ID3DXEffectCompiler: There was an error initializing parameter handles
+10027018	TerminatedCString	ID3DXEffectCompiler: There was an error initializing parameter annotation handles
+10027070	TerminatedCString	ID3DXEffectCompiler: There was an error initializing technique annotation handles
+100270c8	TerminatedCString	ID3DXEffectCompiler: There was an error initializing pass annotation handles
+10027118	TerminatedCString	ID3DXEffectCompiler: There was an error initializing the compiler
+1002715c	TerminatedCString	ID3DXEffectCompiler: There was a problem getting variable type
+1002719c	TerminatedCString	ID3DXEffectCompiler: Error initializing variable type
+100271d4	TerminatedCString	ID3DXEffectCompiler: There was a problem in the parse tree
+10027210	TerminatedCString	ID3DXEffectCompiler: There was a problem getting annotations
+10027250	TerminatedCString	ID3DXEffectCompiler: Only numeric types and strings are allowed as annotations
+100272a0	TerminatedCString	ID3DXEffectCompiler: Error initializing annotation type
+100272d8	TerminatedCString	ID3DXEffectCompiler: Only numeric types are allowed inside structures
+10027320	TerminatedCString	ID3DXEffectCompiler: Arrays must be either numeric, structure, string or shader
+10027370	TerminatedCString	ID3DXEffectCompiler: Only pass allowed within a technique
+100273ac	TerminatedCString	ID3DXEffectCompiler: Unrecognized state '%s'
+100273dc	TerminatedCString	ID3DXEffectCompiler: State '%s' is not indexed
+1002740c	TerminatedCString	ID3DXEffectCompiler: Max index for effect state '%s' is %d
+10027448	TerminatedCString	ID3DXEffectCompiler: Index is required for state '%s'
+10027480	TerminatedCString	ID3DXEffectCompiler: DMAPOFFSET sampler state can only be used with D3DDMAPSAMPLER (i.e. sampler index 256)
+100274ec	TerminatedCString	ID3DXEffectCompiler: Invalid sampler index %d
+10027520	TerminatedCString	ID3DXEffectCompiler: Unsupported sampler or stateblock expression (static usage not supported).
+10027580	TerminatedCString	ID3DXEffectCompiler: Initializer list elements cannot be complex expressions or variables
+100275dc	TerminatedCString	ID3DXEffectCompiler: Unexpected error
+10027604	TerminatedCString	ID3DXEffectCompiler: Error in type checking
+10027630	TerminatedCString	ID3DXEffectCompiler: State '%s' does not accept '%s' as a value
+10027670	TerminatedCString	ID3DXEffectCompiler: State '%s' accepts only dwords and ids
+100276ac	TerminatedCString	ID3DXEffectCompiler: FVFs must not evaluate to NULL
+100276e0	TerminatedCString	ID3DXEffectCompiler: Dword expressions for state '%s' must be evaluate to NULL
+10027730	TerminatedCString	ID3DXEffectCompiler: State '%s' was assigned an unsupported value
+10027774	TerminatedCString	ID3DXEffectCompiler: Error initializing assignment type
+100277b0	TerminatedCString	ID3DXEffectCompiler: Internal error initializing assignment - missing type case
+10027800	TerminatedCString	ID3DXEffectCompiler: Assignment cannot be a structure
+10027838	TerminatedCString	ID3DXEffectCompiler: Initializers must be numeric scalars
+10027878	TerminatedCString	ID3DXEffectCompiler: State '%s' cannot be assigned an array or structure
+100278c8	TerminatedCString	ID3DXEffectCompiler: State '%s' was not assigned a stateblock type
+10027910	TerminatedCString	ID3DXEffectCompiler: State '%s' was not assigned a sampler type
+10027950	TerminatedCString	ID3DXEffectCompiler: State '%s' was not assigned a texture type
+10027990	TerminatedCString	ID3DXEffectCompiler: State '%s' was assigned an incompatible type
+100279d8	TerminatedCString	ID3DXEffectCompiler: State '%s' must be assigned a numeric scalar or a 4-float vector
+10027a30	TerminatedCString	ID3DXEffectCompiler: State '%s' must be assigned a scalar
+10027a70	TerminatedCString	ID3DXEffectCompiler: State '%s' must be assigned a 3-vector or a 4-vector or a uint scalar
+10027ad0	TerminatedCString	ID3DXEffectCompiler: State '%s' must be assigned a numeric value
+10027b18	TerminatedCString	ID3DXEffectCompiler: Unexpected value type of state '%s' (internal error)
+10027b68	TerminatedCString	ID3DXEffectCompiler::CompileEffect: There was an error compiling HLL shader parameter
+10027bc0	TerminatedCString	ID3DXEffectCompiler::CompileEffect: Unrecognized value type
+10027bfc	TerminatedCString	ID3DXEffectCompiler: There were no techniques
+10027c30	TerminatedCString	ID3DXEffectCompiler::CompileEffect: Only 1-d shader arrays allowed
+10027c78	TerminatedCString	ID3DXEffectCompiler::CompileEffect: Shader arrays must be a previously defined parameter
+10027cd8	TerminatedCString	ID3DXEffectCompiler::CompileEffect: Shader arrays index was not float or int
+10027d28	TerminatedCString	%d
+10027d2c	TerminatedCString	%s[%s]
+10027d38	TerminatedCString	ID3DXEffectCompiler::CompileEffect: There was an error compiling expression
+10027d88	TerminatedCString	ID3DXEffectCompiler::CompileEffect: Could not compile expression containing shader array
+10027de4	TerminatedCString	ID3DXEffectCompiler: Compilation failed
+10027e0c	string	syntax error
+10027e1c	TerminatedCString	yacc stack overflow
+10027e30	TerminatedCString	failed to open source file: '%s'
+10027e54	TerminatedCString	unexpected tokens following preprocessor directive
+10027e88	TerminatedCString	unexpected end of file
+10027ea0	string	__FILE__
+10027eac	string	__LINE__
+10027eb8	TerminatedCString	DIRECT3D
+10027ec4	TerminatedCString	D3DX
+10027ecc	TerminatedCString	DIRECT3D_VERSION
+10027ee0	TerminatedCString	D3DX_VERSION
+10027ef0	string	define
+10027f08	string	endif
+10027f10	string	error
+10027f25	string	fndef
+10027f2c	string	include
+10027f3c	string	pragma
+10027f44	string	undef
+10027f4c	string	defined
+10027f54	TerminatedCString	invalid or unsupported integer constant expression
+10027f88	TerminatedCString	internal error: stack underflow
+10027fa8	TerminatedCString	division by zero in preprocessor expression
+10027fd4	TerminatedCString	Stack
+10027fdc	TerminatedCString	internal error: out of memory
+10027ffc	TerminatedCString	invalid preprocessor command '%s'
+10028020	TerminatedCString	%s
+10028024	TerminatedCString	duplicate macro parameter '%s'
+10028048	TerminatedCString	include interface required to support #include from resource or memory
+10028090	TerminatedCString	too many nested #includes
+100280ac	TerminatedCString	%s%s
+100280b4	TerminatedCString	error: %s
+100280c0	TerminatedCString	unexpected #elif
+100280d4	TerminatedCString	unexpected #elif following #else
+100280f8	TerminatedCString	unexpected #else
+1002810c	TerminatedCString	unexpected #else following #else
+10028130	TerminatedCString	unexpected #endif
+10028144	string	pack_matrix
+10028150	string	warning
+10028160	string	row_major
+1002816c	string	column_major
+10028184	string	disable
+1002818c	string	default
+10028194	TerminatedCString	'%s' : macro redefinition
+100281b0	TerminatedCString	functional defines in preprocessor expressions not yet implemented
+100281f4	TerminatedCString	unexpected end of file in macro expansion
+10028220	TerminatedCString	Arg
+10028224	TerminatedCString	not enough actual parameters for macro '%s'
+10028250	TerminatedCString	##
+10028254	TerminatedCString	internal error: production failed
+10028b20	TerminatedCString	
+10028b24	TerminatedCString	D3DCOLORtoUBYTE4
+10028b38	TerminatedCString	x
+10028b40	TerminatedCString	acos
+10028b48	TerminatedCString	all
+10028b4c	TerminatedCString	any
+10028b50	TerminatedCString	asin
+10028b58	TerminatedCString	atan
+10028b60	TerminatedCString	atan2
+10028b68	TerminatedCString	y
+10028b6c	TerminatedCString	ceil
+10028b74	TerminatedCString	clamp
+10028b7c	TerminatedCString	min
+10028b80	TerminatedCString	max
+10028b84	TerminatedCString	clip
+10028b8c	TerminatedCString	cos
+10028b90	TerminatedCString	cosh
+10028b98	TerminatedCString	cross
+10028ba0	TerminatedCString	a
+10028ba4	TerminatedCString	b
+10028ba8	TerminatedCString	ddx
+10028bac	TerminatedCString	ddy
+10028bb0	TerminatedCString	degrees
+10028bb8	TerminatedCString	determinant
+10028bc4	TerminatedCString	distance
+10028bd0	TerminatedCString	dot
+10028bd4	TerminatedCString	dst
+10028bd8	TerminatedCString	exp
+10028bdc	TerminatedCString	exp2
+10028be4	string	faceforward
+10028bf0	TerminatedCString	N
+10028bf4	TerminatedCString	I
+10028bf8	TerminatedCString	Ng
+10028bfc	TerminatedCString	floor
+10028c04	TerminatedCString	fmod
+10028c0c	TerminatedCString	frac
+10028c14	TerminatedCString	frexp
+10028c1c	TerminatedCString	fwidth
+10028c24	TerminatedCString	isfinite
+10028c30	TerminatedCString	isinf
+10028c38	TerminatedCString	isnan
+10028c40	TerminatedCString	ldexp
+10028c48	TerminatedCString	length
+10028c50	TerminatedCString	lerp
+10028c58	TerminatedCString	s
+10028c5c	TerminatedCString	lit
+10028c60	TerminatedCString	l
+10028c64	TerminatedCString	h
+10028c68	TerminatedCString	m
+10028c6c	TerminatedCString	log
+10028c70	TerminatedCString	log10
+10028c78	TerminatedCString	log2
+10028c80	TerminatedCString	modf
+10028c88	TerminatedCString	ip
+10028c90	TerminatedCString	noise
+10028c98	TerminatedCString	normalize
+10028ca4	TerminatedCString	pow
+10028ca8	TerminatedCString	radians
+10028cb0	TerminatedCString	reflect
+10028cb8	TerminatedCString	i
+10028cbc	TerminatedCString	n
+10028cc0	TerminatedCString	refract
+10028cc8	TerminatedCString	ri
+10028ccc	TerminatedCString	round
+10028cd4	TerminatedCString	rsqrt
+10028cdc	TerminatedCString	saturate
+10028ce8	TerminatedCString	sign
+10028cf0	TerminatedCString	sin
+10028cf4	TerminatedCString	sincos
+10028cfc	TerminatedCString	c
+10028d00	TerminatedCString	sinh
+10028d08	TerminatedCString	smoothstep
+10028d14	TerminatedCString	sqrt
+10028d1c	TerminatedCString	step
+10028d24	TerminatedCString	tan
+10028d28	TerminatedCString	tanh
+10028d30	TerminatedCString	tex1D
+10028d38	TerminatedCString	tex1Dbias
+10028d44	TerminatedCString	tex1Dgrad
+10028d50	TerminatedCString	tex1Dlod
+10028d5c	TerminatedCString	tex1Dproj
+10028d68	TerminatedCString	tex2D
+10028d70	TerminatedCString	tex2Dbias
+10028d7c	TerminatedCString	tex2Dgrad
+10028d88	TerminatedCString	tex2Dlod
+10028d94	TerminatedCString	tex2Dproj
+10028da0	TerminatedCString	tex3D
+10028da8	TerminatedCString	tex3Dbias
+10028db4	TerminatedCString	tex3Dgrad
+10028dc0	TerminatedCString	tex3Dlod
+10028dcc	TerminatedCString	tex3Dproj
+10028dd8	TerminatedCString	texCUBE
+10028de0	TerminatedCString	texCUBEbias
+10028dec	TerminatedCString	texCUBEgrad
+10028df8	TerminatedCString	texCUBElod
+10028e04	TerminatedCString	texCUBEproj
+10028e10	TerminatedCString	transpose
+10028e24	string	asm_fragment
+10028e3c	string	break
+10028e4c	string	catch
+10028e5c	string	class
+10028e64	string	compile
+10028e6c	string	compile_fragment
+10028e80	string	const
+10028e88	string	const_cast
+10028e94	string	continue
+10028ea0	string	delete
+10028ea8	string	discard
+10028eb0	string	double
+10028eb8	string	dynamic_cast
+10028ed0	string	explicit
+10028edc	string	extern
+10028ee4	string	false
+10028eec	string	float
+10028ef8	string	friend
+10028f10	string	inline
+10028f18	string	inout
+10028f2c	string	matrix
+10028f34	string	mutable
+10028f3c	string	namespace
+10028f50	string	operator
+10028f5c	string	pixelfragment
+10028f6c	string	private
+10028f74	string	protected
+10028f80	string	public
+10028f88	string	pixelshader
+10028f94	string	register
+10028fa0	string	reinterpret_cast
+10028fb4	string	return
+10028fbc	string	sampler1D
+10028fc8	string	sampler2D
+10028fd4	string	sampler3D
+10028fe0	string	samplerCUBE
+10028fec	string	sampler_state
+10028ffc	string	shared
+10029004	string	short
+1002900c	string	signed
+10029014	string	sizeof
+1002901c	string	stateblock_state
+10029030	string	static
+10029038	string	static_cast
+10029044	string	string
+1002904c	string	struct
+10029054	string	switch
+1002905c	string	sampler
+10029064	string	stateblock
+10029070	string	template
+1002907c	string	texture1D
+10029088	string	texture2D
+10029094	string	texture3D
+100290a0	string	textureCUBE
+100290b4	string	throw
+100290c8	string	typedef
+100290d0	string	typename
+100290dc	string	texture
+100290e4	string	uniform
+100290ec	string	union
+100290f4	string	unsigned
+10029100	string	using
+10029108	string	vector
+10029110	string	vertexfragment
+10029120	string	virtual
+10029130	string	volatile
+1002913c	string	vertexshader
+1002914c	string	while
+10029154	TerminatedCString	asm
+10029158	TerminatedCString	decl
+10029160	TerminatedCString	pass
+10029168	TerminatedCString	technique
+10029174	TerminatedCString	Object types are not allowed in structs
+1002919c	TerminatedCString	TypeDefs
+100291a8	TerminatedCString	invalid use of '%s'
+100291bc	TerminatedCString	Semantics
+100291c8	TerminatedCString	VariableDim
+100291d4	TerminatedCString	'%s' already has a body
+100291ec	TerminatedCString	Stmts
+100291f4	TerminatedCString	Passes
+100291fc	TerminatedCString	States
+10029204	TerminatedCString	DwordExpr
+10029210	TerminatedCString	Arguments
+1002921c	TerminatedCString	Value
+10029228	TerminatedCString	comma expression used where an initializer list may have been intended
+10029270	TerminatedCString	internal error: unhandled production
+10029298	TerminatedCString	version token
+100292a8	TerminatedCString	token '%s'
+100292b4	TerminatedCString	integer constant
+100292c8	TerminatedCString	float constant
+100292d8	TerminatedCString	string constant
+100292e8	TerminatedCString	end of line
+100292f4	TerminatedCString	end of file
+10029300	TerminatedCString	token
+10029308	TerminatedCString	syntax error: unexpected %s
+10029324	TerminatedCString	internal error: production failed!
+10029348	TerminatedCString	internal error: scope underflow
+10029368	TerminatedCString	internal error: scope missing
+10029388	TerminatedCString	redefinition of '%s'
+100293a0	TerminatedCString	redefinition of formal parameter '%s'
+100293c8	TerminatedCString	type
+100293d0	TerminatedCString	variable
+100293dc	TerminatedCString	function
+100293e8	TerminatedCString	techinque
+100293f4	TerminatedCString	'%s': identifier represents a %s, not a %s
+10029420	TerminatedCString	'%s': loop control variable used outside for-loop scope conflicts with a previous declaration in the outer scope; most recent definition used
+100294b0	TerminatedCString	'%s': ambiguous function call
+100294d0	TerminatedCString	Values
+100294d8	TerminatedCString	dword
+100294e0	TerminatedCString	undeclared identifier '%s'
+100294fc	TerminatedCString	Decls
+10029504	TerminatedCString	'%s': array dimensions must be literal scalar expressions
+10029540	TerminatedCString	'%s': array dimensions of type must be explicit
+10029570	TerminatedCString	'%s': array dimension must be between 1 and 65536
+100295a4	TerminatedCString	Ids
+100295a8	TerminatedCString	global variables
+100295bc	TerminatedCString	structure members
+100295d0	TerminatedCString	function parameters
+100295e4	TerminatedCString	local variables
+100295f4	TerminatedCString	loop control variables
+1002960c	TerminatedCString	annotation members
+10029620	TerminatedCString	initial value
+10029630	TerminatedCString	initializer
+1002963c	TerminatedCString	default value
+1002964c	TerminatedCString	value
+10029654	TerminatedCString	'%s': secondary array dimensions must be explicit
+10029688	TerminatedCString	'%s': array dimensions of %s must be explicit
+100296b8	TerminatedCString	'%s': implicit array missing %s
+100296d8	TerminatedCString	'%s': implicit array type does not match %s
+10029704	TerminatedCString	'%s': %s cannot be target specific
+10029728	TerminatedCString	'%s': %s cannot be declared 'inline'
+10029750	TerminatedCString	'%s': %s cannot be declared 'const'
+10029774	TerminatedCString	'%s': output paramaters cannot be declared 'const'
+100297a8	TerminatedCString	'%s': %s must be numeric
+100297c4	TerminatedCString	'%s': extern %s cannot be declared 'static'
+100297f0	TerminatedCString	'%s': uniform %s cannot be declared 'static'
+10029820	TerminatedCString	'%s': %s cannot be declared 'static'
+10029848	TerminatedCString	'%s': %s cannot be declared 'uniform'
+10029870	TerminatedCString	'%s': %s cannot be declared 'uniform out'
+1002989c	TerminatedCString	'%s': %s cannot be declared 'extern'
+100298c4	TerminatedCString	'%s': %s cannot be declared 'shared'
+100298ec	TerminatedCString	'%s': %s cannot be declared 'volatile'
+10029914	TerminatedCString	'%s': %s cannot have %ss
+10029930	TerminatedCString	'%s': non-numeric uniform %s cannot have %ss
+10029960	TerminatedCString	'%s': output only %s cannot have %ss
+10029988	TerminatedCString	'%s': %s must be a literal expression
+100299b0	TerminatedCString	'%s': missing %s
+100299c4	TerminatedCString	'%s': %s cannot have semantics
+100299e4	TerminatedCString	'%s': %s cannot have annotations
+10029a08	TerminatedCString	'%s': functions cannot be declared 'uniform'
+10029a38	TerminatedCString	'%s': functions cannot be declared 'extern'
+10029a64	TerminatedCString	'%s': function return value must be numeric
+10029a90	TerminatedCString	'%s': missing default value for parameter '%s'
+10029ac0	TerminatedCString	'%s': void function cannot have a semantic
+10029aec	TerminatedCString	'%s': function return value differs from prototype
+10029b20	TerminatedCString	UsageType
+10029b30	TerminatedCString	non-matrix types cannot be declared 'row_major' or 'column_major'
+10029b74	TerminatedCString	internal error: unknown node
+10029b94	TerminatedCString	duplicate usages specified
+10029bb0	TerminatedCString	vector dimension must be a literal scalar expression
+10029be8	TerminatedCString	vector dimension must be between 1 and %u
+10029c14	TerminatedCString	matrix dimensions must be literal scalar expressions
+10029c4c	TerminatedCString	matrix dimensions must be between 1 and %u
+10029c78	TerminatedCString	array dimensions must be literal scalar expressions
+10029cac	TerminatedCString	const 
+10029cb4	TerminatedCString	unknown
+10029cbc	TerminatedCString	%s%s%u
+10029cc4	TerminatedCString	%s%s%ux%u
+10029cd0	TerminatedCString	%sstruct{%u}
+10029ce0	TerminatedCString	[%u]
+10029ce8	TerminatedCString	implicitly 
+10029cf4	TerminatedCString	cannot %sconvert from '%s' to '%s'
+10029d18	TerminatedCString	'%s': cannot %sconvert from '%s' to '%s'
+10029d44	TerminatedCString	Inputs
+10029d4c	TerminatedCString	Outputs
+10029d54	TerminatedCString	'%s': function does not take %u parameter%s
+10029d80	TerminatedCString	'%s': intrinsic function does not take %u parameter%s
+10029db8	TerminatedCString	Parameters
+10029dc4	TerminatedCString	object literals are not allowed inside functions
+10029df8	TerminatedCString	Types
+10029e00	TerminatedCString	constructors only defined for numeric base types
+10029e34	TerminatedCString	cannot convert from 'object type' to 'numeric type'
+10029e68	TerminatedCString	incorrect number of arguments to numeric-type constructor
+10029ea4	TerminatedCString	Swizzle
+10029eac	TerminatedCString	invalid subscript '%s'
+10029ec4	TerminatedCString	conditional must be numeric
+10029ee0	TerminatedCString	type mismatch between conditional values
+10029f0c	TerminatedCString	dimension of conditional does not match value
+10029f3c	TerminatedCString	array expected
+10029f4c	TerminatedCString	scalar expected
+10029f5c	TerminatedCString	array index out of bounds
+10029f78	TerminatedCString	unsupported compiler target '%s'
+10029f9c	TerminatedCString	scalar, vector, or matrix expected
+10029fc0	TerminatedCString	l-value specifies const object
+10029fe0	TerminatedCString	object assignments are not allowed inside functions
+1002a014	TerminatedCString	type mismatch
+1002a024	TerminatedCString	division by zero
+1002a038	TerminatedCString	indefinite acos
+1002a048	TerminatedCString	indefinite asin
+1002a058	TerminatedCString	infinite/indefinite log
+1002a070	TerminatedCString	indefinite power
+1002a084	TerminatedCString	imaginary square root
+1002a09c	TerminatedCString	'%s': void functions cannot return a value
+1002a0c8	TerminatedCString	'%s': function must return a value
+1002a0ec	TerminatedCString	float expected
+1002a0fc	TerminatedCString	%u%s
+1002eacc	TerminatedCString	(%u): 
+1002ead4	TerminatedCString	error X%u: 
+1002eae0	TerminatedCString	%s X%u: 
+1002eaec	TerminatedCString	integer '%u'
+1002eafc	TerminatedCString	integer '%dl'
+1002eb0c	TerminatedCString	integer '%uul'
+1002eb1c	TerminatedCString	float '%g'
+1002eb28	TerminatedCString	float '%gh'
+1002eb34	TerminatedCString	float '%gf'
+1002eb40	TerminatedCString	float '%gl'
+1002eb4c	TerminatedCString	syntax error : unexpected %s
+1002eb6c	TerminatedCString	comment continues past end of file
+1002eb90	TerminatedCString	hex value truncated to 32bits
+1002ebb0	TerminatedCString	octal value truncated to 32bits
+1002ebd0	TerminatedCString	decimal value truncated to 32bits
+1002ebf4	TerminatedCString	string continues past end of file
+1002ec18	TerminatedCString	string continues past end of line
+1002ec3c	TerminatedCString	character continues past end of file
+1002ed60	TerminatedCString	ps
+1002ed64	TerminatedCString	ps.1.0
+1002ed6c	TerminatedCString	ps.1.1
+1002ed74	TerminatedCString	ps.1.2
+1002ed7c	TerminatedCString	ps.1.3
+1002ed84	TerminatedCString	ps.1.4
+1002ed8c	TerminatedCString	ps.2.0
+1002ed94	TerminatedCString	ps.2.a
+1002ed9c	TerminatedCString	ps.2.b
+1002eda4	TerminatedCString	ps.2.sw
+1002edac	TerminatedCString	ps.2.x
+1002edb4	TerminatedCString	ps.3.0
+1002edbc	TerminatedCString	ps.3.sw
+1002edc4	TerminatedCString	ps_1_0
+1002edcc	TerminatedCString	ps_1_1
+1002edd4	TerminatedCString	ps_1_2
+1002eddc	TerminatedCString	ps_1_3
+1002ede4	TerminatedCString	ps_1_4
+1002edec	TerminatedCString	ps_2_0
+1002edf4	TerminatedCString	ps_2_a
+1002edfc	TerminatedCString	ps_2_b
+1002ee04	TerminatedCString	ps_2_sw
+1002ee14	TerminatedCString	ps_3_0
+1002ee1c	TerminatedCString	ps_3_sw
+1002ee24	TerminatedCString	tx
+1002ee28	TerminatedCString	tx_1_0
+1002ee30	TerminatedCString	vs
+1002ee34	TerminatedCString	vs.1.0
+1002ee3c	TerminatedCString	vs.1.1
+1002ee44	TerminatedCString	vs.2.0
+1002ee4c	TerminatedCString	vs.2.a
+1002ee54	TerminatedCString	vs.2.sw
+1002ee5c	TerminatedCString	vs.2.x
+1002ee64	TerminatedCString	vs.3.0
+1002ee6c	TerminatedCString	vs.3.sw
+1002ee74	TerminatedCString	vs_1_0
+1002ee7c	TerminatedCString	vs_1_1
+1002ee84	TerminatedCString	vs_2_0
+1002ee8c	TerminatedCString	vs_2_a
+1002ee94	TerminatedCString	vs_2_sw
+1002ee9c	TerminatedCString	vs_2_x
+1002eea4	TerminatedCString	vs_3_0
+1002eeac	TerminatedCString	vs_3_sw
+1002eeb4	TerminatedCString	DisablePSGP
+1002eec0	TerminatedCString	DisableD3DXPSGP
+1002eed0	TerminatedCString	internal error: expression expected
+1002eef8	TerminatedCString	expressions returning objects in an array or struct not yet implemented
+1002ef40	TerminatedCString	non-trivial object expressions not yet implemented
+1002ef74	TerminatedCString	unrecognized compiler target '%s'
+1002ef98	TerminatedCString	vs_1_0 is no longer supported; using vs_1_1
+1002efc4	TerminatedCString	ps_1_0 is no longer supported; using ps_1_1
+1002eff0	TerminatedCString	'%s': entrypoint not found
+1002f00c	TerminatedCString	overloaded function not found
+1002f02c	TerminatedCString	internal error: unrecognized statement
+1002f054	TerminatedCString	asymetric returns from if statements not yet implemented
+1002f090	TerminatedCString	loop does not appear to terminate in a timely manner (%d iterations)
+1002f0d8	TerminatedCString	internal error: l-value expected
+1002f0fc	TerminatedCString	function '%s' missing implementation
+1002f124	TerminatedCString	internal error: unrecognized expression
+1002f14c	TerminatedCString	internal error: result register invalid
+1002f178	TerminatedCString	tex1D will considered dependent since texcoord was not declared as at least float2
+1002f1cc	TerminatedCString	intrinsic function '%s' is not yet implemented
+1002f1fc	TerminatedCString	'%s': recursive functions not yet implemented
+1002f22c	TerminatedCString	'%s': input parameter '%s' missing semantics
+1002f25c	TerminatedCString	'%s': function return value missing semantics
+1002f28c	TerminatedCString	'%s': output parameter '%s' never assigned a value
+1002f2c0	TerminatedCString	'%s': output parameter '%s' missing semantics
+1002f2f0	TerminatedCString	$%s
+1002f2f8	TerminatedCString	array reference cannot be used as an l-value; not natively addressable
+1002f340	TerminatedCString	sampler array index must be a literal expression
+1002f374	TerminatedCString	internal error: unrecognized value
+1002f398	TerminatedCString	internal error: argument missing context (A%u)
+1002f3c8	TerminatedCString	texld
+1002f3d0	TerminatedCString	tex
+1002f3d4	TerminatedCString	texldb
+1002f3dc	TerminatedCString	texldp
+1002f3e4	TerminatedCString	texbeml
+1002f3ec	TerminatedCString	texbem
+1002f3f4	TerminatedCString	texreg2gb
+1002f400	TerminatedCString	texreg2ar
+1002f40c	TerminatedCString	texm3x2tex
+1002f418	TerminatedCString	texm3x2pad
+1002f424	TerminatedCString	texm3x3tex
+1002f430	TerminatedCString	texm3x3pad
+1002f43c	TerminatedCString	texm3x3vspec
+1002f44c	TerminatedCString	texm3x3spec
+1002f458	TerminatedCString	logp
+1002f460	TerminatedCString	expp
+1002f468	TerminatedCString	defi
+1002f470	TerminatedCString	cnd
+1002f474	TerminatedCString	texreg2rgb
+1002f480	TerminatedCString	defb
+1002f488	TerminatedCString	texm3x2depth
+1002f498	TerminatedCString	texdp3tex
+1002f4a4	TerminatedCString	texm3x3
+1002f4ac	TerminatedCString	texdp3
+1002f4b4	TerminatedCString	cmp
+1002f4b8	TerminatedCString	texdepth
+1002f4c4	TerminatedCString	dp2add
+1002f4cc	TerminatedCString	bem
+1002f4d0	TerminatedCString	dsy
+1002f4d4	TerminatedCString	dsx
+1002f4d8	TerminatedCString	setp
+1002f4e0	TerminatedCString	texldd
+1002f4e8	TerminatedCString	phase
+1002f4f0	TerminatedCString	texldl
+1002f4f8	TerminatedCString	break_c
+1002f500	TerminatedCString	if_c
+1002f510	TerminatedCString	oPos
+1002f518	TerminatedCString	t
+1002f51c	TerminatedCString	oFog
+1002f524	TerminatedCString	oPts
+1002f52c	TerminatedCString	oT
+1002f530	TerminatedCString	oD
+1002f534	TerminatedCString	oDepth
+1002f53c	TerminatedCString	oC
+1002f540	TerminatedCString	vPos
+1002f548	TerminatedCString	aL
+1002f54c	TerminatedCString	p
+1002f550	TerminatedCString	vFace
+1002f558	TerminatedCString	invalid register, input, or constant name '%s'
+1002f588	TerminatedCString	o
+1002f58c	TerminatedCString	Invalid input register '%s' specified
+1002f5b4	TerminatedCString	Invalid pixel shader input register '%s' specified
+1002f5e8	TerminatedCString	addressing operations are not allowed on input registers '%s'
+1002f628	TerminatedCString	addressing operations not allowed on temporary registers '%s'
+1002f668	TerminatedCString	b_
+1002f670	TerminatedCString	constant register address out of bounds on constant '%s', size %d, offset %d
+1002f6c0	TerminatedCString	constant register '%s' must be defined as a variable '%s'
+1002f6fc	TerminatedCString	Invalid output register '%s' specified
+1002f728	TerminatedCString	'%s' is not a valid register name.  Registers must start with v_, r_, c_, b_, or i_ depending on the register type. (o_ for vs_3_0 only)
+1002f7b4	TerminatedCString	addressing operations are not allowed on output registers '%s'
+1002f7f4	TerminatedCString	unrecognized shader version
+1002f810	TerminatedCString	shader version expected
+1002f828	TerminatedCString	Direct3DShaderValidatorCreate9
+1002f848	TerminatedCString	only vs_1_1, vs_2_0, vs_2_x, vs_2_sw, ps_2_0, ps_2_x, and ps_2_sw are supported for assembly fragments
+1002f8b0	TerminatedCString	instruction coissue is not supported in this shader version
+1002f8ec	string	entrypoint
+1002f8f8	TerminatedCString	scalar registers cannot be masked
+1002f920	TerminatedCString	instruction predication is not supported in this shader version
+1002f960	TerminatedCString	negate and divide modifiers cannot be combined
+1002f990	TerminatedCString	not cannot be used with other modifiers
+1002f9b8	TerminatedCString	complement is not supported in this shader version
+1002f9ec	TerminatedCString	invalid complement expression
+1002fa0c	TerminatedCString	scalar registers cannot be swizzled
+1002fa30	TerminatedCString	complement cannot be used with other modifiers
+1002fa60	TerminatedCString	'%s' is not a valid instruction in this shader version
+1002fa98	TerminatedCString	only one address register reference allowed in a relative address expression
+1002faec	TerminatedCString	invalid instruction modifiers '%s'
+1002fb10	string	centroid
+1002fb1c	string	volume
+1002fb2c	string	position
+1002fb38	string	blendindices
+1002fb48	string	blendweight
+1002fb54	string	psize
+1002fb5c	string	normal
+1002fb64	string	binormal
+1002fb70	string	tangent
+1002fb78	string	positiont
+1002fb84	string	tessfactor
+1002fb94	string	color
+1002fb9c	string	sample
+1002fba4	string	depth
+1002fbb8	TerminatedCString	temporary and constant registers are not allowed in assembly fragments
+1002fc00	TerminatedCString	temporary, constant, and output registers are not allowed in vs_3_0 assembly fragments
+1002fc58	TerminatedCString	invalid register '%s[...]'
+1002fc74	TerminatedCString	invalid register '%s[%u]'
+1002fc90	TerminatedCString	invalid mask '%s'
+1002fca4	TerminatedCString	invalid register '%s'
+1002fcc0	TerminatedCString	call, callnz, label, and ret instructions are not allowed in assembly fragments
+1002fd10	TerminatedCString	invalid swizzle '%s'
+1002fd28	TerminatedCString	source modifiers are not allowed on destination parameters
+1002fd68	TerminatedCString	Matrices cannot be specified in temp registers with the fragment linker
+1002fdb0	TerminatedCString	only one address register reference is allowed in a relative address expression
+1002fe00	TerminatedCString	relative addressing of destination parameters is not supported in this shader version
+1002fe58	TerminatedCString	source modifiers are not allowed on predicates
+1002fe88	TerminatedCString	predicates are not supported in this shader version
+1002febc	TerminatedCString	source modifiers incompatible with SUB instruction
+1002fef0	TerminatedCString	relative addressing of predicates is not supported in this shader version
+1002ff3c	TerminatedCString	internal error: instruction size mismatch
+1002ff68	TerminatedCString	only a0.x is allowed as a relative address register in vs_1_1
+1002ffa8	TerminatedCString	fragment info exceeds maximum comment size
+1002ffd4	TerminatedCString	Microsoft (R) D3DX9 Shader Assembler 4.08.01.0612
+10030008	TerminatedCString	debug info exceeds maximum comment size; no debug info emitted
+10030978	string	POSITION
+10030984	string	BLENDWEIGHT
+10030990	string	BLENDINDICES
+100309a0	string	TEXCOORD
+100309ac	string	TANGENT
+100309b4	string	BINORMAL
+100309c0	string	TESSFACTOR
+100309cc	string	POSITIONT
+100309d8	string	COLOR
+100309e4	string	DEPTH
+100309ec	string	SAMPLE
+100309f4	string	VFACE
+10030a04	TerminatedCString	UNKNOWN
+10030a14	TerminatedCString	add
+10030a18	TerminatedCString	sub
+10030a1c	TerminatedCString	mad
+10030a20	TerminatedCString	rcp
+10030a24	TerminatedCString	rsq
+10030a28	TerminatedCString	dp3
+10030a2c	TerminatedCString	dp4
+10030a30	TerminatedCString	slt
+10030a34	TerminatedCString	sge
+10030a38	TerminatedCString	lrp
+10030a3c	TerminatedCString	frc
+10030a40	TerminatedCString	m4x4
+10030a48	TerminatedCString	m4x3
+10030a50	TerminatedCString	m3x4
+10030a58	TerminatedCString	m3x3
+10030a60	TerminatedCString	m3x2
+10030a68	TerminatedCString	call
+10030a70	TerminatedCString	callnz
+10030a78	TerminatedCString	loop
+10030a80	TerminatedCString	ret
+10030a84	TerminatedCString	endloop
+10030a8c	TerminatedCString	label
+10030a94	TerminatedCString	dcl
+10030a98	TerminatedCString	crs
+10030a9c	TerminatedCString	sgn
+10030aa0	TerminatedCString	nrm
+10030aa4	TerminatedCString	rep
+10030aa8	TerminatedCString	endrep
+10030ab0	TerminatedCString	breakp
+10030ab8	TerminatedCString	mova
+10030ac0	string	texcoord
+10030acc	TerminatedCString	texcrd
+10030ad4	TerminatedCString	texkill
+10030ae0	TerminatedCString	boolean constant register '%s' must be defined as a variable of type bool only
+10030b30	TerminatedCString	Constant variable '%s' bound to register greater than 8191 (%d requested)
+10030b80	TerminatedCString	integer constant register '%s' must be defined as a variable of type int3 or int4 only
+10030bd8	TerminatedCString	Sampler variable '%s' does not specify the sampler type.  Explicit sampler types required for asm fragments.
+10030c48	TerminatedCString	@
+10030cd0	TerminatedCString	VOID
+10030cd8	TerminatedCString	too many outputs to target TX
+10030cf8	TerminatedCString	too many arguments to target TX
+10030d18	TerminatedCString	invalid reference to input semantic '%s%d'
+10030d44	TerminatedCString	clip not supported in texture shaders
+10030d6c	TerminatedCString	invalid reference to output semantic '%s%d'
+10030d98	TerminatedCString	BlendWeight
+10030da4	TerminatedCString	Position
+10030db0	TerminatedCString	Normal
+10030db8	TerminatedCString	BlendIndices
+10030dc8	TerminatedCString	Texcoord
+10030dd4	TerminatedCString	PSize
+10030ddc	TerminatedCString	Binormal
+10030de8	TerminatedCString	Tangent
+10030df0	TerminatedCString	Color
+10030df8	TerminatedCString	PositionT
+10030e04	TerminatedCString	Depth
+10030e0c	TerminatedCString	Fog
+10030e10	TerminatedCString	Diffuse
+10030e18	TerminatedCString	Sample
+10030e20	TerminatedCString	Psize
+10030e28	TerminatedCString	Specular
+10030e34	TerminatedCString	PSIZE must be a scalar
+10030e50	TerminatedCString	internal error: no profile exists for this vertex shader version
+10030e98	TerminatedCString	vertex shader must minimally write all four components of POSITION
+10030edc	TerminatedCString	FOG must be a scalar
+10030ef4	TerminatedCString	internal error: multiple write to same output
+10030f24	TerminatedCString	internal error: DST test failure
+10030f48	TerminatedCString	cannot map expression to vertex shader instruction set
+10030f80	TerminatedCString	relative address refrences too deep
+10030fa4	TerminatedCString	n_%s
+10030fac	TerminatedCString	v_%s%d
+10030fb4	TerminatedCString	relative addressing not supported in vs_1_0 instruction set
+10030ff0	TerminatedCString	SPECIAL
+10030ff8	TerminatedCString	cannot map expression to pixel shader instruction set
+10031030	TerminatedCString	cannot access texture coordinate w-component in a general way in ps_1_%i
+1003107c	TerminatedCString	program too complex to compile to ps_1_4
+100310a8	TerminatedCString	shader too complex. Try reducing number of texture loads used
+100310e8	TerminatedCString	texcoord inputs used directly (that is, other than sampling from textures) in shader body in ps_1_%i are always clamped from 0 to 1
+1003116c	TerminatedCString	program is order of magnitude too large to compile to ps_1_%i
+100311ac	TerminatedCString	Clip must be from a 3 vector in ps_1_%i
+100311d4	TerminatedCString	internal error: malformed clip found
+100311fc	TerminatedCString	unable to emmulate write masks for ps_1_%i shader model
+10031234	TerminatedCString	unable to emulate vector conditionals in ps_1_%i shader model
+10031274	TerminatedCString	proj
+1003127c	TerminatedCString	internal error: illformed write field
+100312a4	TerminatedCString	dependent texture read not supported on ps_1_%i
+100312d4	TerminatedCString	%s%s is not supported on ps_1_%i
+100312f8	TerminatedCString	internal error: InputRemap component matchup failed
+1003132c	TerminatedCString	cannot access w component from texcoord in general expression
+1003136c	TerminatedCString	cannot perform double dependent texture read in ps_1_x
+100313a8	TerminatedCString	cannot perform dependent texture read which in any way is based on color inputs
+100313f8	TerminatedCString	program too big
+10031408	TerminatedCString	cannot read from a texcoord which was used as input in a sampler
+10031450	TerminatedCString	cannot bind sampler to sampler array. In ps_1_%i, samplers must be bound to the same stage as their TEXCOORD
+100314c0	TerminatedCString	cannot bind sampler to user specified stage. In ps_1_%i, samplers must be bound to the same stage as their TEXCOORD
+10031538	TerminatedCString	conflicting user defined sampler bindings. If two samplers have the same user binding, they cannot both be used in the same shader
+100315c0	TerminatedCString	cannot read from same texcoord. In ps_1_%i, each sampler must have a unique TEXCOORD
+10031618	TerminatedCString	cannot perform texture lookup twice from a user bound or similar array access sampler in ps_1_%i
+1003167c	TerminatedCString	conflicting sampler array bindings
+100316a0	TerminatedCString	texture loads or clips cannot be from inputs not marked TEXCOORD
+100316e4	TerminatedCString	too many texture loads and reads from texcoords
+10031714	TerminatedCString	dependent texture read chain cannot exceed 1 in ps_1_4
+10031750	TerminatedCString	can read from texcoord and use it for texlookup only in ps_1_4 and higher
+100317a0	TerminatedCString	cannot perform texture load that is in anyway dependent on COLOR registers
+100317ec	TerminatedCString	program is order of magnitude too large to compile to ps_1_4
+1003182c	TerminatedCString	exceeded maximum constant registers
+10031850	TerminatedCString	internal error: arguments not vectorized
+10031880	TerminatedCString	literal values outside range -1 to 1 are clamped on all ps_1_x shading models
+100318d0	TerminatedCString	program too complex: exceeded available constant registers.
+1003190c	TerminatedCString	program too complex: out of temporary registers
+1003193c	TerminatedCString	internal error: texld alias found
+10031960	TerminatedCString	internal error: unvectorized register found
+1003198c	TerminatedCString	internal error: uppropagation failed
+100319b8	TerminatedCString	shader cannot compile to a ps_1_%i shader because this model can't match all the dependent texture read(s) this shader requires
+10031a38	TerminatedCString	cannot map this dependent texture read to ps_1_%i
+10031a70	TerminatedCString	expression can only be map to texreg2rgb, but this instruction is not supported on 1_%i
+10031ac8	TerminatedCString	cannot match to texreg2rgb instruction because can only have input modifier _bx2
+10031b20	TerminatedCString	unable to match texm because computed texcoord is used in shader
+10031b68	TerminatedCString	cannot match to texreg2ar or texreg2gb instruction because cannot have input modifiers
+10031bc0	TerminatedCString	unable to match texm* because source inputs are not in appropriate texture coordinates. See ps_1_% assembly reference for more information
+10031c50	TerminatedCString	cannot match to texm* because texm* can only have bx2 modifier on input texload
+10031ca0	TerminatedCString	cannot match to texm* because texm* cannot have source modifiers on input texcoord
+10031cf8	TerminatedCString	cannot bind sampler to user specified stage, sampler must be bound to %i
+10031d44	TerminatedCString	internal error: unexpected argument type
+10031d70	TerminatedCString	relative addressing not supported in ps_1_x
+10031da0	TerminatedCString	cannot bind sampler to sampler array, sampler must be bound to %i
+10031de8	TerminatedCString	pixel shader must minimally write all four components of COLOR0
+10031e28	TerminatedCString	DEPTH must be a scalar
+10031e40	TerminatedCString	internal error: unexpected output register
+10031e6c	TerminatedCString	relative addressing not allowed for pixel shaders
+10031ea0	TerminatedCString	specular
+10031eac	TerminatedCString	diffuse
+10031eb4	TerminatedCString	%s semantic '%s' has been deprecated; use '%s%d' instead
+10031ef0	TerminatedCString	invalid %s semantic '%s'
+10031f0c	TerminatedCString	%s semantic '%s' not yet implemented in ps_1_x
+10031f3c	TerminatedCString	invalid reference to %s semantic '%s'
+10031f68	TerminatedCString	'texcoord' reference exceeds valid range for this shader model (max: %i)
+10031fb4	TerminatedCString	spec
+10031fbc	TerminatedCString	cannot map swizzle to ps_1_4
+10032dd0	TerminatedCString	internal error: no profile exists for this pixel shader version
+10032e10	TerminatedCString	COLOR%d must be a four-component vector
+10032e38	TerminatedCString	internal error: overlapping output writes
+10032e64	TerminatedCString	texlod not supported on this target
+10032e88	TerminatedCString	COLOR outputs must be contiguous from COLOR0 to COLORn
+10032ec0	TerminatedCString	internal error: write to output with instruction other than mov
+10032f00	TerminatedCString	internal error: unexpected Alias on texture declaration
+10032f38	TerminatedCString	internal error: invalid swizzle found
+10032f60	TerminatedCString	Tessfactor
+10032f6c	TerminatedCString	VPos
+10032f74	TerminatedCString	VFace
+10032f7c	TerminatedCString	o_%s%d
+10032f84	TerminatedCString	internal error: no profile exists for this shader version
+10032fc0	TerminatedCString	d
+10032fc4	TerminatedCString	q
+10032fc8	TerminatedCString	j
+10032fcc	TerminatedCString	k
+10032fd0	TerminatedCString	variable '%s' used without having been completely initialized
+10033010	TerminatedCString	internal error: output argument was never initialized (A%u)
+10033050	TerminatedCString	internal error: argument used without having been initialized (A%u, I%u)
+1003309c	TerminatedCString	internal error: cannot read from argument pool (A%u)
+100330d4	TerminatedCString	internal error: cannot write to argument pool (A%u, I%u)
+10033110	TerminatedCString	internal error: argument was never used (A%u)
+10033140	TerminatedCString	internal error: argument was never used (A%u, I%u)
+10033174	TerminatedCString	internal warning: optimization did not converge
+100331a4	TerminatedCString	indefinite logarithm
+100331bc	TerminatedCString	indefinite arccosine
+100331d4	TerminatedCString	indefinite arcsine
+100331e8	TerminatedCString	program too complex; there are more active values than registers
+1003322c	TerminatedCString	internal error: component out of range
+10033254	TerminatedCString	?
+10033258	TerminatedCString	%s_
+1003325c	TerminatedCString	input
+10033264	TerminatedCString	%s semantic '%s'
+10033278	TerminatedCString	output
+10033280	TerminatedCString	Inconsistent semantic definition: %s and %s
+100332ac	TerminatedCString	internal error: next match table entry index is negative
+100332e8	TerminatedCString	%s target does not support texture lookups
+10033318	TerminatedCString	maximum number of samplers exceeded. %s target can have a maximum of %i samplers
+1003336c	TerminatedCString	internal error: input register missing semantic
+1003339c	TerminatedCString	internal error: output register missing semantic
+100333d0	TerminatedCString	overlapping output semantics
+100333f0	TerminatedCString	maximum number of inputs exceeded
+10033418	TerminatedCString	invalid register semantic '%s', or variable must be bound to multiple register banks (%c register binding required)
+10033490	TerminatedCString	cannot bind the same variable to multiple constants in the same constant bank
+100334e0	TerminatedCString	maximum boolean register index exceeded - Try reducing number of constant branches
+10033534	TerminatedCString	maximum input register index exceeded
+10033560	TerminatedCString	maximum iterator register index exceeded - Try reducing number of loops
+100335a8	TerminatedCString	maximum sampler register index exceeded
+100335d0	TerminatedCString	overlapping register semantics not yet implemented '%c%u'
+10033610	TerminatedCString	maximum constant register index exceeded - Try reducing number of constants referenced
+10033668	TerminatedCString	multi-register semantics are not allowed in fragments '%s'
+100336a8	TerminatedCString	maximum iterator register index exceeded - Try reducing number of loops and depth of loops
+10033704	TerminatedCString	Invalid %s semantics - POSITIONT0
+10033728	TerminatedCString	invalid %s
+10033734	TerminatedCString	%s semantics '%s' has been deprecated; use '%s%d' instead
+10033770	TerminatedCString	invalid input semantic '%s', only _centroid allowed
+100337a4	TerminatedCString	internal error: result violated port constraints
+100337d8	TerminatedCString	invalid type used for '%s' %s semantics
+10033800	TerminatedCString	cannot map general loop to this instruction set
+10033830	TerminatedCString	internal error: non-vectorized pool violated port constraints
+10033870	TerminatedCString	internal error: multiple breaks found
+10033898	TerminatedCString	al
+100338a0	TerminatedCString	complement opportunity missed because input result WAS clamped from 0 to 1
+100338ec	TerminatedCString	_bias opportunity missed because source was not clamped 0 to 1
+1003392c	TerminatedCString	internal error: instruction missing outputs
+10033958	TerminatedCString	cannot match lerp because lerp factor is not _sat'd
+1003398c	TerminatedCString	internal error: endif mismatch
+100339ac	TerminatedCString	internal error: IF with size greater then 1 found
+100339e0	TerminatedCString	internal error: unexpected endif found
+10033a08	TerminatedCString	internal error: if block with non matching predicates found
+10033a44	TerminatedCString	c_$zz%d
+10033a4c	TerminatedCString	Conditional block too complex
+10033a6c	TerminatedCString	cannot clip from a swizzled vector
+10033a90	TerminatedCString	i_$zz%d
+10033a98	TerminatedCString	clip must be performed from a float4 vector for ps_2_0 models
+10033ad8	TerminatedCString	clip must be performed from a float3 vector for ps_1_x models
+10033b18	TerminatedCString	clip cannot be performed from a constant or literal
+10033b4c	TerminatedCString	internal error: unexpected input register type
+10033b7c	TerminatedCString	c_%s
+10033b84	TerminatedCString	constant table info exceeds maximum comment size
+10033bb8	TerminatedCString	i_%s
+10033bc0	TerminatedCString	b_%s
+10033bc8	TerminatedCString	Microsoft (R) D3DX9 Shader Compiler 4.08.01.0612
+10033bfc	TerminatedCString	s_%s
+10033c04	TerminatedCString	maximum address register index exceeded
+10033c2c	TerminatedCString	maximum temp register index exceeded
+10033c54	TerminatedCString	internal error: unexpected output register type
+10033c84	TerminatedCString	maximum predicate register index exceeded
+10033cb0	TerminatedCString	maximum loop register index exceeded
+10033cd8	TerminatedCString	maximum bool register index exceeded
+10033d00	TerminatedCString	sampler mismatch: sampler used inconsistently
+10033d30	TerminatedCString	target does not support relative addressing
+10033d5c	TerminatedCString	r_$Int%d
+10036f60	string	RSDS
+10036f78	string	ImagingEngine.pdb
+10037100	string	.rdata
+10037110	string	.rdata$sxdata
+10037128	string	.rdata$voltmd
+10037250	string	.edata
+100372a0	string	.data
+101d288c	TerminatedCString	ImagingEngine.dll
+101d289e	TerminatedCString	DllCanUnloadNow
+101d28ae	TerminatedCString	DllGetClassObject
+101d420c	char[20]	.?AVbad_alloc@std@@
+101d4228	char[20]	.?AVexception@std@@
+101d4244	char[32]	.?AVbad_array_new_length@std@@
+101d426c	char[24]	.?AVException@Base@@
+101d428c	char[4]	.J
+101d4298	char[24]	.?AVCAtlException@ATL@@
+101d42b8	char[16]	.?AVtype_info@@
+101d98ee	TerminatedCString	_initterm
+101d98fa	TerminatedCString	_initterm_e
+101d9906	TerminatedCString	api-ms-win-crt-runtime-l1-1-0.dll
+101d992a	TerminatedCString	__CxxFrameHandler3
+101d9940	TerminatedCString	__std_terminate
+101d9952	TerminatedCString	_o___std_exception_copy
+101d996c	TerminatedCString	_o___std_exception_destroy
+101d998a	TerminatedCString	_o___std_type_info_destroy_list
+101d99ac	TerminatedCString	_o___stdio_common_vsprintf
+101d99ca	TerminatedCString	_o___stdio_common_vswprintf
+101d99e8	TerminatedCString	_o___stdio_common_vswprintf_s
+101d9a08	TerminatedCString	_o__aligned_free
+101d9a1c	TerminatedCString	_o__aligned_malloc
+101d9a32	TerminatedCString	_o__beginthreadex
+101d9a46	TerminatedCString	_o__callnewh
+101d9a56	TerminatedCString	_o__cexit
+101d9a62	TerminatedCString	_o__CIatan2
+101d9a70	TerminatedCString	_o__CIcosh
+101d9a7e	TerminatedCString	_o__CIfmod
+101d9a8c	TerminatedCString	_o__CIsinh
+101d9a9a	TerminatedCString	_o__CItanh
+101d9aa8	TerminatedCString	_o__configure_narrow_argv
+101d9ac4	TerminatedCString	_o__crt_atexit
+101d9ad6	TerminatedCString	_o__errno
+101d9ae2	TerminatedCString	_o__execute_onexit_table
+101d9afe	TerminatedCString	_o__fpclass
+101d9b0c	TerminatedCString	_o__initialize_narrow_environment
+101d9b30	TerminatedCString	_o__initialize_onexit_table
+101d9b4e	TerminatedCString	_o__invalid_parameter_noinfo
+101d9b6e	TerminatedCString	_o__libm_sse2_acos_precise
+101d9b8c	TerminatedCString	_o__libm_sse2_asin_precise
+101d9baa	TerminatedCString	_o__libm_sse2_atan_precise
+101d9bc8	TerminatedCString	_o__libm_sse2_cos_precise
+101d9be4	TerminatedCString	_o__libm_sse2_exp_precise
+101d9c00	TerminatedCString	_o__libm_sse2_log_precise
+101d9c1c	TerminatedCString	_o__libm_sse2_pow_precise
+101d9c38	TerminatedCString	_o__libm_sse2_sin_precise
+101d9c54	TerminatedCString	_o__libm_sse2_sqrt_precise
+101d9c72	TerminatedCString	_o__libm_sse2_tan_precise
+101d9c8e	TerminatedCString	_o__purecall
+101d9c9e	TerminatedCString	_o__recalloc
+101d9cae	TerminatedCString	_o__register_onexit_function
+101d9cce	TerminatedCString	_o__seh_filter_dll
+101d9ce4	TerminatedCString	_o__strdup
+101d9cf2	TerminatedCString	_o__stricmp
+101d9d00	TerminatedCString	_o__waccess
+101d9d0e	TerminatedCString	_o__wcsicmp
+101d9d1c	TerminatedCString	_o__wcsnicmp
+101d9d2c	TerminatedCString	_o_atof
+101d9d36	TerminatedCString	_o_atoi
+101d9d40	TerminatedCString	_o_calloc
+101d9d4c	TerminatedCString	_o_ceil
+101d9d56	TerminatedCString	_o_floor
+101d9d62	TerminatedCString	_o_free
+101d9d6c	TerminatedCString	_o_isalnum
+101d9d7a	TerminatedCString	_o_isalpha
+101d9d88	TerminatedCString	_o_isdigit
+101d9d96	TerminatedCString	_o_isspace
+101d9da4	TerminatedCString	_o_isxdigit
+101d9db2	TerminatedCString	_o_malloc
+101d9dbe	TerminatedCString	_o_qsort
+101d9dca	TerminatedCString	_o_setlocale
+101d9dda	TerminatedCString	_o_terminate
+101d9dea	TerminatedCString	_o_tolower
+101d9df8	TerminatedCString	_o_toupper
+101d9e06	TerminatedCString	_o_wmemcpy_s
+101d9e16	TerminatedCString	__current_exception
+101d9e2c	TerminatedCString	__current_exception_context
+101d9e4a	TerminatedCString	_except_handler4_common
+101d9e64	TerminatedCString	memset
+101d9e6c	TerminatedCString	api-ms-win-crt-private-l1-1-0.dll
+101d9e8e	TerminatedCString	api-ms-win-crt-string-l1-1-0.dll
+101d9eb2	TerminatedCString	InitializeCriticalSection
+101d9ece	TerminatedCString	DeleteCriticalSection
+101d9ee6	TerminatedCString	GetCurrentThreadId
+101d9efc	TerminatedCString	GetCurrentProcessId
+101d9f12	TerminatedCString	GetSystemTime
+101d9f22	TerminatedCString	SystemTimeToFileTime
+101d9f3a	TerminatedCString	DisableThreadLibraryCalls
+101d9f56	TerminatedCString	QueryPerformanceCounter
+101d9f70	TerminatedCString	GetSystemTimeAsFileTime
+101d9f8a	TerminatedCString	InitializeSListHead
+101d9fa0	TerminatedCString	IsDebuggerPresent
+101d9fb4	TerminatedCString	UnhandledExceptionFilter
+101d9fd0	TerminatedCString	SetUnhandledExceptionFilter
+101d9fee	TerminatedCString	IsProcessorFeaturePresent
+101da00a	TerminatedCString	GetModuleHandleW
+101da01e	TerminatedCString	GetCurrentProcess
+101da032	TerminatedCString	TerminateProcess
+101da044	TerminatedCString	KERNEL32.dll
+101da054	TerminatedCString	TraceEvent
+101da062	TerminatedCString	GetTraceLoggerHandle
+101da07a	TerminatedCString	GetTraceEnableLevel
+101da090	TerminatedCString	GetTraceEnableFlags
+101da0a6	TerminatedCString	RegisterTraceGuidsW
+101da0bc	TerminatedCString	UnregisterTraceGuids
+101da0d2	TerminatedCString	ADVAPI32.dll
+101da0e2	TerminatedCString	?Delete@BasePrivate@@YAXPAX@Z
+101da102	TerminatedCString	?New@BasePrivate@@YAPAXI_N@Z
+101da122	TerminatedCString	?BaseAtlThrow@ATL@@YGXJ@Z
+101da13e	TerminatedCString	?Initialize@Base@@YGXXZ
+101da158	TerminatedCString	??1Exception@Base@@UAE@XZ
+101da172	TerminatedCString	PhotoBase.dll
+101da180	TerminatedCString	OLEAUT32.dll
+101da190	TerminatedCString	_control87
+101da19e	TerminatedCString	_isnan
+101da1a8	TerminatedCString	_finite
+101da1b2	TerminatedCString	_clearfp
+101da1be	TerminatedCString	wcspbrk
+101da1c6	TerminatedCString	api-ms-win-crt-math-l1-1-0.dll
+101da1e8	TerminatedCString	wcsrchr
+101da1f2	TerminatedCString	_CxxThrowException
+101da208	TerminatedCString	LeaveCriticalSection
+101da220	TerminatedCString	EnterCriticalSection
+101da238	TerminatedCString	SizeofResource
+101da24a	TerminatedCString	LockResource
+101da25a	TerminatedCString	LoadResource
+101da26a	TerminatedCString	FindResourceExW
+101da27c	TerminatedCString	Sleep
+101da284	TerminatedCString	QueryPerformanceFrequency
+101da2a0	TerminatedCString	RaiseException
+101da2b2	TerminatedCString	SetLastError
+101da2c2	TerminatedCString	CloseHandle
+101da2d0	TerminatedCString	CreateFileW
+101da2de	TerminatedCString	GetTempFileNameW
+101da2f2	TerminatedCString	GetTempPath2W
+101da302	TerminatedCString	DeleteFileW
+101da310	TerminatedCString	CreateFileMappingW
+101da326	TerminatedCString	GetLastError
+101da336	TerminatedCString	UnmapViewOfFile
+101da348	TerminatedCString	MapViewOfFile
+101da358	TerminatedCString	CreateEventW
+101da368	TerminatedCString	ResumeThread
+101da378	TerminatedCString	SetEvent
+101da384	TerminatedCString	WaitForSingleObject
+101da39a	TerminatedCString	WideCharToMultiByte
+101da3b0	TerminatedCString	lstrcmpiA
+101da3bc	TerminatedCString	InitializeCriticalSectionAndSpinCount
+101da3e4	TerminatedCString	ResetEvent
+101da3f2	TerminatedCString	WaitForSingleObjectEx
+101da40a	TerminatedCString	GetProcAddress
+101da41c	TerminatedCString	RegCloseKey
+101da42a	TerminatedCString	RegOpenKeyExW
+101da43a	TerminatedCString	RegQueryValueExW
+101da44e	TerminatedCString	PathFileExistsW
+101da460	TerminatedCString	PathRemoveFileSpecW
+101da474	TerminatedCString	SHLWAPI.dll
+101da482	TerminatedCString	?Throw@Base@@YGXJ@Z
+101da498	TerminatedCString	?GetBaseStringManager@String@Base@@SGAAVCAtlStringMgr@ATL@@XZ
+101da4d8	TerminatedCString	?GetAssertCallback@Base@@YGAAP6G_NPBDH0@ZXZ
+101da506	TerminatedCString	?ThrowLastError@Base@@YGXXZ
+101da524	TerminatedCString	?IsVistaOrGreater@OS@Base@@YG_NXZ
+101da548	TerminatedCString	DeleteObject
+101da558	TerminatedCString	CreateRectRgnIndirect
+101da570	TerminatedCString	CreateRectRgn
+101da580	TerminatedCString	CombineRgn
+101da58e	TerminatedCString	GetRgnBox
+101da59a	TerminatedCString	SetRectRgn
+101da5a8	TerminatedCString	DeleteDC
+101da5b4	TerminatedCString	CreateDCW
+101da5c0	TerminatedCString	GetICMProfileW
+101da5d2	TerminatedCString	GetRegionData
+101da5e0	TerminatedCString	GDI32.dll
+101da5ec	TerminatedCString	GetMonitorInfoW
+101da5fe	TerminatedCString	IsWindow
+101da60a	TerminatedCString	GetDC
+101da612	TerminatedCString	ReleaseDC
+101da61e	TerminatedCString	BeginPaint
+101da62c	TerminatedCString	EndPaint
+101da638	TerminatedCString	GetSysColor
+101da646	TerminatedCString	ScreenToClient
+101da658	TerminatedCString	GetWindowRect
+101da668	TerminatedCString	EnumDisplayMonitors
+101da67e	TerminatedCString	InvalidateRgn
+101da68e	TerminatedCString	GetWindowLongW
+101da6a0	TerminatedCString	GetClientRect
+101da6b0	TerminatedCString	InvalidateRect
+101da6c2	TerminatedCString	SetWindowLongW
+101da6d4	TerminatedCString	GetUpdateRgn
+101da6e4	TerminatedCString	ScrollWindowEx
+101da6f6	TerminatedCString	SetCapture
+101da704	TerminatedCString	ReleaseCapture
+101da716	TerminatedCString	UnregisterClassA
+101da728	TerminatedCString	USER32.dll
+101da736	TerminatedCString	CoCreateInstance
+101da74a	TerminatedCString	PropVariantClear
+101da75c	TerminatedCString	ole32.dll
+101da768	TerminatedCString	GetColorDirectoryW
+101da77e	TerminatedCString	OpenColorProfileW
+101da792	TerminatedCString	GetColorProfileElement
+101da7ac	TerminatedCString	GetColorProfileHeader
+101da7c4	TerminatedCString	GetColorProfileFromHandle
+101da7e0	TerminatedCString	CloseColorProfile
+101da7f4	TerminatedCString	IsColorProfileValid
+101da80a	TerminatedCString	CreateMultiProfileTransform
+101da828	TerminatedCString	TranslateBitmapBits
+101da83e	TerminatedCString	DeleteColorTransform
+101da854	TerminatedCString	mscms.dll
+101da860	TerminatedCString	GetModuleHandleA
+101da874	TerminatedCString	LoadLibraryW
+101da884	TerminatedCString	GetModuleFileNameW
+101da89a	TerminatedCString	OutputDebugStringA
+101da8b0	TerminatedCString	VirtualAlloc
+101da8c0	TerminatedCString	VirtualFree
+101da8ce	TerminatedCString	HeapFree
+101da8da	TerminatedCString	LoadLibraryExA
+101da8ec	TerminatedCString	EncodePointer
+101da8fc	TerminatedCString	HeapAlloc
+101da908	TerminatedCString	DecodePointer
+101da918	TerminatedCString	GetProcessHeap
+101da92a	TerminatedCString	FlushInstructionCache
+101da942	TerminatedCString	InterlockedPushEntrySList
+101da95e	TerminatedCString	InterlockedPopEntrySList
+101da97a	TerminatedCString	GetDeviceCaps
+101da98a	TerminatedCString	SelectObject
+101da99a	TerminatedCString	BitBlt
+101da9a4	TerminatedCString	CreateDIBitmap
+101da9b6	TerminatedCString	CreateCompatibleDC
+101da9cc	TerminatedCString	RectInRegion
+101da9dc	TerminatedCString	DestroyWindow
+101da9ec	TerminatedCString	CreateWindowExW
+101da9fe	TerminatedCString	GetClassInfoExW
+101daa10	TerminatedCString	LoadCursorW
+101daa1e	TerminatedCString	RegisterClassExW
+101daa32	TerminatedCString	GetSystemMetrics
+101daa46	TerminatedCString	DefWindowProcW
+101daa58	TerminatedCString	CallWindowProcW
+101daa6a	TerminatedCString	SetCursor
+101daa76	TerminatedCString	GetCursorPos
+101daa86	TerminatedCString	Direct3DCreate9
+101daa96	TerminatedCString	d3d9.dll
+101daaa2	TerminatedCString	_controlfp
+101daab0	TerminatedCString	strchr
+101daaba	TerminatedCString	LoadLibraryA
+101daaca	TerminatedCString	CreateFileA
+101daad8	TerminatedCString	CreateFileMappingA
+101daaee	TerminatedCString	GetFileSize
+101daafc	TerminatedCString	GetFullPathNameA
+101dab10	TerminatedCString	GetSystemInfo
+101dab20	TerminatedCString	RegOpenKeyExA
+101dab30	TerminatedCString	RegQueryValueExA
+101dab44	TerminatedCString	memcmp
+101dab4e	TerminatedCString	memcpy
+101dab58	TerminatedCString	memmove
+101db066	unicode	VS_VERSION_INFO
+101db0c2	TerminatedUnicode	StringFileInfo
+101db0e6	TerminatedUnicode	040904B0
+101db0fe	TerminatedUnicode	CompanyName
+101db118	TerminatedUnicode	Microsoft Corporation
+101db14a	TerminatedUnicode	FileDescription
+101db16c	TerminatedUnicode	Imaging Engine
+101db192	TerminatedUnicode	FileVersion
+101db1ac	TerminatedUnicode	10.0.26100.3037 (WinBuild.160101.0800)
+101db202	TerminatedUnicode	InternalName
+101db21c	TerminatedUnicode	ImagingEngine
+101db23e	TerminatedUnicode	LegalCopyright
+101db25c	TerminatedUnicode	© Microsoft Corporation. All rights reserved.
+101db2be	TerminatedUnicode	OriginalFilename
+101db2e0	TerminatedUnicode	ImagingEngine.dll
+101db30a	TerminatedUnicode	ProductName
+101db324	TerminatedUnicode	Microsoft® Windows® Operating System
+101db376	TerminatedUnicode	ProductVersion
+101db394	TerminatedUnicode	10.0.26100.3037
+101db3ba	TerminatedUnicode	VarFileInfo
+101db3da	TerminatedUnicode	Translation
+ffdff1ac	uchar[36]	
+ffdffc00	wchar16[261]	

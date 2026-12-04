@@ -1,0 +1,43 @@
+// PhotoViewer.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _lib/ATL__CComQIPtr<IEaselControl,&struct::_s_GUID_const::GUID_9ec7fdc9_f499_4b8f_8ee0_1935d1e82ff8>
+#include "../../compat.h"
+
+// ==========================================================================
+// ATL__CComQIPtr_IEaselControl_struct_s_GUID_const_GUID_9ec7fdc9_f499_4b8f_8ee0_1935d1e82ff8::CComQIPtr_IEaselControl_struct_s_GUID_const_GUID_9ec7fdc9_f499_4b8f_8ee0_1935d1e82ff8
+// Address: 1002b531   Size: 90 bytes
+// Mangled: ??0?$CComQIPtr@VIEaselControl@@$1?_GUID_9ec7fdc9_f499_4b8f_8ee0_1935d1e82ff8@@3U__s_GUID@@B@ATL@@QAE@PAUIUnknown@@@Z
+// ==========================================================================
+/* public: __thiscall ATL__CComQIPtr<class IEaselControl,&struct __s_GUID const
+   GhidraMethod_CComQIPtr(struct IUnknown *) */
+
+CComQIPtr_IEaselControl_struct_s_GUID_const_GUID_9ec7fdc9_f499_4b8f_8ee0_1935d1e82ff8 *
+__thiscall
+ATL__CComQIPtr_IEaselControl_struct_s_GUID_const_GUID_9ec7fdc9_f499_4b8f_8ee0_1935d1e82ff8__CComQIPtr_IEaselControl_struct_s_GUID_const_GUID_9ec7fdc9_f499_4b8f_8ee0_1935d1e82ff8(CComQIPtr_IEaselControl_struct_s_GUID_const_GUID_9ec7fdc9_f499_4b8f_8ee0_1935d1e82ff8
+           *self,IUnknown *param_1)
+
+{
+  _func_5021 *p_Var1;
+  IID *riid;
+  CComQIPtr_IEaselControl_struct_s_GUID_const_GUID_9ec7fdc9_f499_4b8f_8ee0_1935d1e82ff8
+  *ppvObject;
+  void *local_10;
+  undefined *puStack_c;
+  undefined4 uStack_8;
+  
+  uStack_8 = 0xffffffff;
+  puStack_c = &DAT_1007c8ac;
+  local_10 = ExceptionList;
+  ExceptionList = &local_10;
+  *(undefined4 *)self = 0;
+  if (param_1 != (IUnknown *)0x0) {
+    riid = (IID *)&__GUID_9ec7fdc9_f499_4b8f_8ee0_1935d1e82ff8;
+    p_Var1 = param_1->lpVtbl->QueryInterface;
+    ppvObject = self;
+    __empty_global_delete();
+    (*p_Var1)(param_1,riid,(void **)ppvObject);
+  }
+  ExceptionList = local_10;
+  return self;
+}
+
+

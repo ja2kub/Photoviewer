@@ -1,0 +1,75 @@
+// PhotoAcq.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _lib/ATL__CAtlWinModule
+#include "../../compat.h"
+
+// ==========================================================================
+// ATL__CAtlWinModule__ExtractCreateWndData
+// Address: 10030bfc   Size: 87 bytes
+// Mangled: ?ExtractCreateWndData@CAtlWinModule@ATL@@QAEPAXXZ
+// ==========================================================================
+/* public: void * __thiscall ATL_CAtlWinModule_ExtractCreateWndData(void) */
+
+void * __thiscall ATL_CAtlWinModule_ExtractCreateWndData(CAtlWinModule *self)
+
+{
+  int *piVar1;
+  DWORD DVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  void *pvVar5;
+  
+  pvVar5 = (void *)0x0;
+  EnterCriticalSection((LPCRITICAL_SECTION)&DAT_100a4b48);
+  puVar4 = DAT_100a4b60;
+  if (DAT_100a4b60 != (undefined4 *)0x0) {
+    DVar2 = GetCurrentThreadId();
+    puVar3 = (undefined4 *)0x0;
+    do {
+      if (puVar4[1] == DVar2) {
+        if (puVar3 == (undefined4 *)0x0) {
+          DAT_100a4b60 = (undefined4 *)puVar4[2];
+        }
+        else {
+          puVar3[2] = (undefined4 *)puVar4[2];
+        }
+        pvVar5 = (void *)*puVar4;
+        break;
+      }
+      piVar1 = puVar4 + 2;
+      puVar3 = puVar4;
+      puVar4 = (undefined4 *)*piVar1;
+    } while ((undefined4 *)*piVar1 != (undefined4 *)0x0);
+  }
+  LeaveCriticalSection((LPCRITICAL_SECTION)&DAT_100a4b48);
+  return pvVar5;
+}
+
+// ==========================================================================
+// ATL__CAtlWinModule__AddCreateWndData
+// Address: 10030d1e   Size: 81 bytes
+// Mangled: ?AddCreateWndData@CAtlWinModule@ATL@@QAEXPAU_AtlCreateWndData@2@PAX@Z
+// ==========================================================================
+/* public: void __thiscall ATL_CAtlWinModule_AddCreateWndData(struct ATL___AtlCreateWndData *,void
+   *) */
+
+void __thiscall__ATL_CAtlWinModule_AddCreateWndData(CAtlWinModule *self,_AtlCreateWndData *param_1,void *param_2)
+
+{
+  DWORD DVar1;
+  ulong unaff_ESI;
+  ulong unaff_EDI;
+  
+  if ((param_1 == (_AtlCreateWndData *)0x0) || (param_2 == (void *)0x0)) {
+                    /* WARNING: Subroutine does not return */
+    _AtlRaiseException(unaff_EDI,unaff_ESI);
+  }
+  *(void **)param_1 = param_2;
+  DVar1 = GetCurrentThreadId();
+  *(DWORD *)(param_1 + 4) = DVar1;
+  EnterCriticalSection((LPCRITICAL_SECTION)&DAT_100a4b48);
+  *(_AtlCreateWndData **)(param_1 + 8) = DAT_100a4b60;
+  DAT_100a4b60 = param_1;
+  LeaveCriticalSection((LPCRITICAL_SECTION)&DAT_100a4b48);
+  return;
+}
+

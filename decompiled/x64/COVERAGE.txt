@@ -1,0 +1,12 @@
+x64 code coverage (instructions in executable sections / instructions outside any function)
+
+PhotoViewer.dll      131921 / 10   (8x INT3 padding, 2 JMP import thunks)
+ImagingEngine.dll    392177 / 4    (2x INT3, 1 JMP thunk, 1 stray CALL thunk)
+PhotoAcq.dll         148746 / 4    (2x INT3, 2 JMP import thunks)
+PhotoBase.dll          6922 / 14   (INT3, JMP thunk, NOP padding)
+ImagingDevices.exe     1546 / 2    (2x INT3 padding)
+
+TOTAL                681312 / 34
+
+All instructions outside functions are padding (INT3/NOP) or import/tail-call thunks.
+Every real function is present in functions.tsv and fully decompiled.

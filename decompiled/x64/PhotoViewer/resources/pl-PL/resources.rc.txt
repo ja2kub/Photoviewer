@@ -1,0 +1,330 @@
+// Resources decoded from PhotoViewer.dll.mui
+
+// lang 0x415
+3023 MENU
+BEGIN
+    POPUP ""
+    BEGIN
+        MENUITEM SEPARATOR
+        MENUITEM SEPARATOR
+        MENUITEM "U&staw jako tło pulpitu", 41515, flags=0x0
+        MENUITEM SEPARATOR
+        MENUITEM "O&twórz lokalizację pliku", 41516, flags=0x0
+        MENUITEM SEPARATOR
+        MENUITEM "&Obróć w prawo", 41517, flags=0x0
+        MENUITEM "O&bróć w lewo", 41518, flags=0x0
+        MENUITEM SEPARATOR
+        MENUITEM "&Kopiuj", 41519, flags=0x0
+        MENUITEM "&Usuń", 41520, flags=0x0
+        MENUITEM SEPARATOR
+        MENUITEM "&Właściwości", 41521, flags=0x80
+    END
+END
+
+// lang 0x415
+14018 MENU
+BEGIN
+    POPUP "&Plik"
+    BEGIN
+        MENUITEM "&Usuń\tDel", 60019, flags=0x0
+        MENUITEM "U&twórz kopię...", 60030, flags=0x0
+        MENUITEM SEPARATOR
+        MENUITEM "&Kopiuj\tCtrl+C", 60022, flags=0x0
+        MENUITEM SEPARATOR
+        MENUITEM "&Właściwości\tAlt+Enter", 60027, flags=0x0
+        MENUITEM SEPARATOR
+        MENUITEM "&Zakończ\t", 60029, flags=0x80
+    END
+    POPUP "N&agraj"
+    BEGIN
+        MENUITEM "Dy&sk z danymi...", 60033, flags=0x80
+    END
+    POPUP "&Drukuj"
+    BEGIN
+        MENUITEM "&Drukuj...\tCtrl+P", 60005, flags=0x0
+        MENUITEM "&Zamów odbitki...", 60035, flags=0x0
+        MENUITEM "Za&mów odbitki z...", 60036, flags=0x80
+    END
+END
+
+STRINGTABLE // block 188, lang 0x415
+BEGIN
+    3000, "O&dtwórz"
+    3001, "W&strzymaj"
+    3002, "&Dalej"
+    3003, "&Wstecz"
+    3004, "&Zakończ"
+    3005, "Pokaz slajdów przy użyciu przeglądarki fotografii"
+    3006, "Na tym komputerze nie można wyświetlić tego motywu."
+END
+
+STRINGTABLE // block 189, lang 0x415
+BEGIN
+    3008, "Trwa ładowanie..."
+    3009, "Przeglądarka fotografii systemu Windows"
+    3010, "%1!s! - %2!s!"
+    3015, "&Losowo"
+    3016, "Szybkość pokazu slajdów — &wolno"
+    3017, "Szybkość pokazu slajdów — śr&ednio"
+    3018, "Szybkość pokazu slajdów — &szybko"
+    3019, "Nie można zapisać w określonej lokalizacji. Upewnij się, że plik nie jest zabezpieczony przed zapisem i na dysku jest wystarczająco dużo miejsca do zapisania obrazu. Przerwano zapisywanie."
+    3020, "&Pętla"
+END
+
+STRINGTABLE // block 190, lang 0x415
+BEGIN
+    3024, "Obróć w prawo"
+    3025, "Obróć w lewo"
+    3026, "Trwa obracanie..."
+    3027, "Oczekiwanie na użytkownika..."
+    3028, "Obracanie"
+    3029, "Nie można obrócić tego obrazu. Nie ma wystarczającej ilości miejsca do wykonania obrotu. Zwolnij miejsce na ten obraz, usuwając zbędne pliki, i spróbuj ponownie."
+    3030, "Nie można obrócić tego obrazu, ponieważ nie istnieje."
+    3031, "Nie można obrócić tego obrazu. Plik może być używany lub otwarty w innym programie albo plik lub folder mogą służyć tylko do odczytu."
+    3033, "Nie można obrócić tego obrazu. Nierozpoznany format obrazu."
+    3034, "Nie można obrócić tego obrazu. Być może obraz jest w niestandardowym formacie lub zawiera dodatkowe informacje o obrazie, które uniemożliwiają obrócenie go w tym programie."
+    3035, "Nie można obrócić tego obrazu. Obracanie tego typu obrazów nie jest obsługiwane."
+    3037, "Zapisz plik"
+    3038, "Czy chcesz zapisać bieżącą stronę tego obrazu?"
+    3039, "Wielostronicowy obraz jest zapisywany w formacie jednostronicowym. Jeśli będziesz kontynuować, w nowym pliku zostanie zapisana tylko bieżąca strona."
+END
+
+STRINGTABLE // block 191, lang 0x415
+BEGIN
+    3040, "&Zapisz"
+    3041, "Trwa zmienianie nazwy pliku..."
+    3042, "W tym pliku nie można zapisać zmian dotyczących oznakowań, podpisu, klasyfikacji ani daty wykonania."
+    3043, "Pod&gląd"
+    3050, "O&bróć w prawo"
+    3051, "Obróć w le&wo"
+    3052, "&Drukuj"
+END
+
+STRINGTABLE // block 192, lang 0x415
+BEGIN
+    3060, "Otwiera wybrane elementy w Przeglądarce fotografii systemu Windows."
+    3061, "Wysyła zaznaczone elementy do drukarki."
+    3062, "Obróć zaznaczone elementy o 90 stopni w prawo."
+    3063, "Obróć zaznaczone elementy o 90 stopni w lewo. "
+    3064, "Wyświetla wszystkie obrazy i wideo z tego folderu w formie pokazu slajdów."
+    3066, "Wyświetl obrazy"
+    3067, "System Windows"
+    3068, "Przeglądarka fotografii systemu Windows nie działa w trybie awaryjnym. Jeśli chcesz wyświetlić zdjęcia lub wideo, uruchom ponownie komputer w normalny sposób."
+    3069, "Przeglądarka fotografii systemu Windows to wbudowany podgląd obrazów, który pozwala użytkownikom na łatwe wyświetlanie obrazów, wysyłanie ich pocztą e-mail oraz nagrywanie na dyskach CD."
+END
+
+STRINGTABLE // block 251, lang 0x415
+BEGIN
+    4001, "Odtwórz pokaz slajdów (F11)"
+    4005, "Następny (strzałka w prawo)"
+    4008, "Poprzedni (strzałka w lewo)"
+    4010, "Obróć w lewo (Ctrl+,)"
+    4013, "Obróć w prawo (Ctrl+.)"
+END
+
+STRINGTABLE // block 252, lang 0x415
+BEGIN
+    4016, "Usuń (Del)"
+    4020, "Zmienia rozmiar ekranu"
+END
+
+STRINGTABLE // block 258, lang 0x415
+BEGIN
+    4125, "Dopasuj do okna (Ctrl+0)"
+END
+
+STRINGTABLE // block 262, lang 0x415
+BEGIN
+    4180, "Rozmiar rzeczywisty (Ctrl+Alt+0)"
+    4181, "Okienko nawigacji"
+    4182, "Pasek nawigacyjny"
+END
+
+STRINGTABLE // block 438, lang 0x415
+BEGIN
+    7000, "Tapeta z Przeglądarki fotografii systemu Windows"
+    7001, "Nie można zapisać pliku %s.\n\nSprawdź uprawnienia do tego pliku i spróbuj ponownie."
+    7002, "Nie można zmienić tapety pulpitu, ponieważ nie jest dostępna wystarczająca ilość miejsca na dysku.\n\nUsuń pewną liczbę plików i spróbuj ponownie."
+    7003, "Nazwy plików nie mogą zawierać następujących znaków:\r\n\t\\ / : * ? "" < > |"
+END
+
+STRINGTABLE // block 439, lang 0x415
+BEGIN
+    7013, "Nagraj dysk"
+    7014, "Nie masz stacji dysków umożliwiającej nagrywanie plików na dysku CD lub DVD."
+    7017, "Tworzenie kopii"
+    7018, "Nie można ustawić tego obrazu jako tapety. Plik może być uszkodzony."
+    7019, "Nie można ustawić tego obrazu jako tapety. Może on mieć nieobsługiwany typ pliku."
+    7020, "Nie można ustawić tego obrazu jako tapety. Wystąpił błąd wewnętrzny."
+END
+
+STRINGTABLE // block 501, lang 0x415
+BEGIN
+    8008, "Przeglądarka fotografii systemu Windows nie może zapisać tego obrazu z powodu nieznanego błędu."
+    8010, "Przeglądarka fotografii systemu Windows"
+END
+
+STRINGTABLE // block 503, lang 0x415
+BEGIN
+    8035, "Przeglądarka fotografii systemu Windows nie może zapisać zmian w tym obrazie. Sprawdź, czy obraz nie jest tylko do odczytu i upewnij się, że masz uprawnienia do zapisywania w lokalizacji pliku, a następnie spróbuj ponownie."
+    8039, "Przeglądarka fotografii systemu Windows nie może zapisać zmian w tym obrazie z powodu problemu z właściwościami pliku."
+    8042, "Dlaczego nie mogę zapisać tego obrazu?"
+END
+
+STRINGTABLE // block 504, lang 0x415
+BEGIN
+    8050, "Nie wybrano żadnych obrazów. Wybierz co najmniej jeden obraz, a następnie spróbuj ponownie."
+    8051, "Przeglądarka fotografii systemu Windows nie może otworzyć tego obrazu, ponieważ plik jest prawdopodobnie zniszczony, uszkodzony lub jest zbyt duży."
+    8063, "Przeglądarka fotografii systemu Windows nie może zapisać zmian w tym obrazie, ponieważ plik nie jest dostępny. Być może usunięto obraz lub połączenie sieciowe zostało utracone."
+END
+
+STRINGTABLE // block 506, lang 0x415
+BEGIN
+    8088, "Przeglądarka fotografii systemu Windows nie może otworzyć tego obrazu, ponieważ został on usunięty lub znajduje się w niedostępnej lokalizacji."
+    8094, "Przeglądarka fotografii systemu Windows nie może zapisać zmian w tym obrazie, ponieważ jest on już otwarty w innym programie."
+    8095, "Przeglądarka fotografii systemu Windows nie może otworzyć tego obrazu, ponieważ jest on edytowany w innym programie."
+END
+
+STRINGTABLE // block 507, lang 0x415
+BEGIN
+    8096, "Przeglądarka fotografii systemu Windows nie może otworzyć tego obrazu, ponieważ użytkownik nie ma odpowiednich uprawnień pozwalających na dostęp do lokalizacji pliku."
+    8099, "Przeglądarka fotografii systemu Windows nie może wyświetlić tego obrazu, ponieważ plik jest pusty."
+    8100, "Przeglądarka fotografii systemu Windows nie może wyświetlić tego obrazu z powodu niewystarczającej ilości dostępnej pamięci. Zamknij niektóre programy, których obecnie nie używasz lub zwolnij miejsce na dysku, jeśli jest prawie zapełniony, a następnie spróbuj ponownie."
+    8101, "Trwa ładowanie..."
+    8103, "Jak korzystać z Galerii fotografii?"
+    8104, "Jak zmienić format pliku obrazu?"
+    8105, "Jak wprowadzić zmiany do pliku tylko do odczytu?"
+    8106, "Trwa zapisywanie..."
+    8108, "Przeglądarka fotografii systemu Windows nie może otworzyć tego obrazu, ponieważ nie obsługuje tego formatu pliku lub nie zainstalowano jej najnowszych aktualizacji."
+END
+
+STRINGTABLE // block 563, lang 0x415
+BEGIN
+    9001, "Następna strona (Page Down)"
+    9003, "Poprzednia strona (Page Up)"
+    9005, "Strona %1!d! z %2!d!"
+END
+
+STRINGTABLE // block 688, lang 0x415
+BEGIN
+    11002, "Błąd uniemożliwia odtwarzanie tego pokazu slajdów."
+    11003, "Pokaz slajdów nie może się rozpocząć, ponieważ wszystkie zaznaczone elementy to wyłącznie wideo."
+END
+
+STRINGTABLE // block 689, lang 0x415
+BEGIN
+    11011, "Karta wideo nie ma wystarczającej ilości pamięci do odtworzenia tego pokazu slajdów. Zamknij inne programy korzystające z pamięci wideo, a następnie spróbuj ponownie."
+END
+
+STRINGTABLE // block 690, lang 0x415
+BEGIN
+    11024, "Zakończ"
+    11025, "Losowo"
+    11026, "Pętla"
+    11027, "Wolno"
+    11028, "Średnio"
+    11029, "Szybko"
+    11030, "Kompozycje"
+    11031, "Ustawienia"
+    11032, "Pasek nawigacyjny pokazu slajdów"
+    11033, "Odtwórz"
+    11034, "Wstrzymaj"
+    11035, "Dalej"
+    11036, "Poprzedni"
+    11037, "Pokaz slajdów jest już uruchomiony. Zamknij pierwszy pokaz slajdów i spróbuj ponownie."
+END
+
+STRINGTABLE // block 691, lang 0x415
+BEGIN
+    11042, "Pokaz slajdów"
+    11043, "Jak wzbogacić graficznie pokaz slajdów?"
+    11046, "Segoe UI"
+    11047, "12"
+    11048, "Wycisz"
+END
+
+STRINGTABLE // block 876, lang 0x415
+BEGIN
+    14004, "&Wybierz program..."
+    14005, "Brak dostępnych aplikacji."
+    14008, "Pli&k"
+    14011, "&Drukuj"
+    14013, "&Poczta e-mail"
+    14014, "&Otwórz"
+    14015, "Wyświetl dodatkowe polecenia"
+END
+
+STRINGTABLE // block 877, lang 0x415
+BEGIN
+    14016, "Pomoc"
+    14031, "Otwórz &za pomocą..."
+END
+
+STRINGTABLE // block 878, lang 0x415
+BEGIN
+    14032, "Otwórz &za pomocą"
+    14033, "Za&mów odbitki z %s..."
+    14045, "N&agraj"
+END
+
+3021 ACCELERATORS
+BEGIN
+    0x0020, 41000, VIRTKEY
+    0x001b, 41004, VIRTKEY
+    0x002e, 41004, VIRTKEY
+    0x0008, 41004, VIRTKEY
+    0x0054, 41513, VIRTKEY, CONTROL
+    0x0053, 41514, VIRTKEY, CONTROL
+END
+
+4150 ACCELERATORS
+BEGIN
+    0x007a, 42000, VIRTKEY
+    0x00bc, 42003, VIRTKEY, CONTROL
+    0x00be, 42004, VIRTKEY, CONTROL
+    0x000d, 42017, VIRTKEY, ALT
+    0x0044, 42005, VIRTKEY, CONTROL
+    0x00bb, 42007, VIRTKEY, CONTROL
+    0x00bd, 42008, VIRTKEY, CONTROL
+    0x00bb, 42007, VIRTKEY
+    0x00bd, 42008, VIRTKEY
+    0x006b, 42007, VIRTKEY, CONTROL
+    0x006d, 42008, VIRTKEY, CONTROL
+    0x006b, 42007, VIRTKEY
+    0x006d, 42008, VIRTKEY
+    0x0030, 42010, VIRTKEY, CONTROL
+    0x0060, 42010, VIRTKEY, CONTROL
+    0x0030, 42032, VIRTKEY, CONTROL, ALT
+    0x0060, 42032, VIRTKEY, CONTROL, ALT
+    0x0043, 42031, VIRTKEY, CONTROL
+    0x002e, 42005, VIRTKEY
+    0x002e, 42005, VIRTKEY, SHIFT
+    0x0025, 42034, VIRTKEY
+    0x0027, 42035, VIRTKEY
+END
+
+9006 ACCELERATORS
+BEGIN
+    0x0022, 49000, VIRTKEY
+    0x0021, 49001, VIRTKEY
+END
+
+14035 ACCELERATORS
+BEGIN
+    0x0050, 60005, VIRTKEY, CONTROL
+    0x0053, 60007, VIRTKEY, CONTROL
+    0x0050, 60037, VIRTKEY, ALT
+    0x004f, 60040, VIRTKEY, ALT
+END
+
+VS_VERSION_INFO VERSIONINFO
+BEGIN
+    VALUE "CompanyName", "Microsoft Corporation"
+    VALUE "FileDescription", "Przeglądarka fotografii systemu Windows"
+    VALUE "FileVersion", "10.0.26100.1 (WinBuild.160101.0800)"
+    VALUE "InternalName", "PhotoViewer"
+    VALUE "LegalCopyright", "© Microsoft Corporation. Wszelkie prawa zastrzeżone."
+    VALUE "OriginalFilename", "PhotoViewer.dll.mui"
+    VALUE "ProductName", "System operacyjny Microsoft® Windows®"
+    VALUE "ProductVersion", "10.0.26100.1"
+END

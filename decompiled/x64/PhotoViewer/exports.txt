@@ -1,0 +1,7 @@
+18001fda0	DllCanUnloadNow
+18000f030	DllGetClassObject
+18003c8b0	DllRegisterServer
+18003c920	DllUnregisterServer
+18003c930	ImageView_COMServerW
+18003c940	ImageView_FullscreenW
+180036ce0	entry

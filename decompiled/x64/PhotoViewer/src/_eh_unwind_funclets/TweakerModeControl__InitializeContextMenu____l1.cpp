@@ -1,0 +1,16 @@
+// PhotoViewer.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _eh_unwind_funclets/`TweakerModeControl::InitializeContextMenu'::::l1
+#include "../../types.h"
+
+// ==========================================================================
+// `TweakerModeControl::InitializeContextMenu'::__l1::dtor$0
+// Address: 18008788b   Size: 12 bytes
+// ==========================================================================
+void `TweakerModeControl::InitializeContextMenu'::__l1::dtor_0(undefined8 param_1,longlong param_2)
+
+{
+  Base::PtrRef<ModularWindow::ContextMenu>::~PtrRef<ModularWindow::ContextMenu>
+            ((PtrRef<ModularWindow::ContextMenu> *)(param_2 + 0x40));
+  return;
+}
+

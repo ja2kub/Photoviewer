@@ -1,0 +1,7 @@
+1800064b0	AutoplayComServerW
+180025320	DllCanUnloadNow
+180025370	DllGetClassObject
+180025510	DllRegisterServer
+1800255c0	DllUnregisterServer
+180025860	PhotoAndVideoAcquireW
+180001690	entry

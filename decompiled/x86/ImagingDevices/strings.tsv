@@ -1,0 +1,146 @@
+00400000	char[2]	MZ
+004000f8	char[4]	PE
+004001f0	char[8]	.text
+00400218	char[8]	.data
+00400240	char[8]	.idata
+00400268	char[8]	.rsrc
+00400290	char[8]	.reloc
+00401170	unicode	sti_ci.dll
+00401188	TerminatedCString	AddDevice
+00401192	TerminatedCString	
+00401194	unicode	WiaPropertiesVersion1
+004011c0	unicode	WiaPropertiesVersion2
+004011ec	unicode	StiProperties
+00401208	unicode	InstallWiaDevice
+0040122c	unicode	WindowHandle
+004013b0	string	RSDS
+004013c8	string	ImagingDevices.pdb
+004014fc	string	.rdata
+0040150c	string	.rdata$sxdata
+00401524	string	.rdata$voltmd
+004015cc	string	.data
+0040433a	TerminatedCString	RaiseException
+0040434c	TerminatedCString	GetLastError
+0040435c	TerminatedCString	LocalFree
+00404368	TerminatedCString	LoadLibraryW
+00404378	TerminatedCString	GetProcAddress
+0040438a	TerminatedCString	FreeLibrary
+00404398	TerminatedCString	HeapSetInformation
+004043ac	TerminatedCString	KERNEL32.dll
+004043bc	TerminatedCString	LoadStringW
+004043ca	TerminatedCString	MessageBoxW
+004043d8	TerminatedCString	GetDesktopWindow
+004043ec	TerminatedCString	IsWindow
+004043f6	TerminatedCString	USER32.dll
+00404404	TerminatedCString	_initterm
+00404410	TerminatedCString	_initterm_e
+0040441e	TerminatedCString	_c_exit
+00404428	TerminatedCString	_register_thread_local_exe_atexit_callback
+00404454	TerminatedCString	api-ms-win-crt-runtime-l1-1-0.dll
+00404478	TerminatedCString	_o___p__commode
+0040448a	TerminatedCString	_o__cexit
+00404496	TerminatedCString	_o__configthreadlocale
+004044b0	TerminatedCString	_o__configure_wide_argv
+004044ca	TerminatedCString	_o__controlfp_s
+004044dc	TerminatedCString	_o__crt_atexit
+004044ee	TerminatedCString	_o__exit
+004044fa	TerminatedCString	_o__get_wide_winmain_command_line
+0040451e	TerminatedCString	_o__initialize_onexit_table
+0040453c	TerminatedCString	_o__initialize_wide_environment
+0040455e	TerminatedCString	_o__register_onexit_function
+0040457e	TerminatedCString	_o__seh_filter_exe
+00404594	TerminatedCString	_o__set_app_type
+004045a8	TerminatedCString	_o__set_fmode
+004045b8	TerminatedCString	_o__set_new_mode
+004045cc	TerminatedCString	_o_exit
+004045d6	TerminatedCString	_o_free
+004045e0	TerminatedCString	_o_terminate
+004045f0	TerminatedCString	_o_wcstoul
+004045fe	TerminatedCString	__current_exception
+00404614	TerminatedCString	__current_exception_context
+00404632	TerminatedCString	memset
+0040463c	TerminatedCString	_except_handler4_common
+00404654	TerminatedCString	api-ms-win-crt-private-l1-1-0.dll
+00404676	TerminatedCString	api-ms-win-crt-string-l1-1-0.dll
+0040469a	TerminatedCString	PropertySheetW
+004046aa	TerminatedCString	COMCTL32.dll
+004046ba	TerminatedCString	CoCreateInstance
+004046ce	TerminatedCString	CoInitializeEx
+004046e0	TerminatedCString	CoUninitialize
+004046f2	TerminatedCString	FreePropVariantArray
+00404708	TerminatedCString	ole32.dll
+00404712	TerminatedCString	OLEAUT32.dll
+00404720	TerminatedCString	SHLWAPI.dll
+0040472e	TerminatedCString	StiCreateInstanceW
+00404742	TerminatedCString	STI.dll
+0040474c	TerminatedCString	CommandLineToArgvW
+00404760	TerminatedCString	SHELL32.dll
+0040476e	TerminatedCString	QueryPerformanceCounter
+00404788	TerminatedCString	GetCurrentProcessId
+0040479e	TerminatedCString	GetCurrentThreadId
+004047b4	TerminatedCString	GetSystemTimeAsFileTime
+004047ce	TerminatedCString	InitializeSListHead
+004047e4	TerminatedCString	IsDebuggerPresent
+004047f8	TerminatedCString	UnhandledExceptionFilter
+00404814	TerminatedCString	SetUnhandledExceptionFilter
+00404832	TerminatedCString	GetStartupInfoW
+00404844	TerminatedCString	IsProcessorFeaturePresent
+00404860	TerminatedCString	GetModuleHandleW
+00404874	TerminatedCString	GetCurrentProcess
+00404888	TerminatedCString	TerminateProcess
+0040532a	unicode	MUI
+00405330	TerminatedCString	<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" >
+  <assemblyIdentity processorArchitecture="x86" version="1.0.0.0" name="Microsoft.Windows.ImageDevicesControlPanel" type="win32" />
+  <description>Imaging Devices Control Panel</description>
+  <dependency>
+    <dependentAssembly>
+        <assemblyIdentity
+            type="win32"
+            name="Microsoft.Windows.Common-Controls"
+            version="6.0.0.0"
+            processorArchitecture="*"
+            publicKeyToken="6595b64144ccf1df"
+            language="*"
+        />
+    </dependentAssembly>
+  </dependency>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+        </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <asmv3:application>
+    <asmv3:windowsSettings xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings"> 
+      <dpiAware>true</dpiAware> 
+    </asmv3:windowsSettings>
+  </asmv3:application>
+</assembly>
+
+
+004177ee	unicode	VS_VERSION_INFO
+0041784a	TerminatedUnicode	StringFileInfo
+0041786e	TerminatedUnicode	040904B0
+00417886	TerminatedUnicode	CompanyName
+004178a0	TerminatedUnicode	Microsoft Corporation
+004178d2	TerminatedUnicode	FileDescription
+004178f4	TerminatedUnicode	Imaging Devices Control Panel
+00417936	TerminatedUnicode	FileVersion
+00417950	TerminatedUnicode	10.0.26100.1 (WinBuild.160101.0800)
+0041799e	TerminatedUnicode	InternalName
+004179b8	TerminatedUnicode	ImagingDevices.cpl
+004179e6	TerminatedUnicode	LegalCopyright
+00417a04	TerminatedUnicode	© Microsoft Corporation. All rights reserved.
+00417a66	TerminatedUnicode	OriginalFilename
+00417a88	TerminatedUnicode	ImagingDevices.cpl
+00417ab6	TerminatedUnicode	ProductName
+00417ad0	TerminatedUnicode	Microsoft® Windows® Operating System
+00417b22	TerminatedUnicode	ProductVersion
+00417b40	TerminatedUnicode	10.0.26100.1
+00417b62	TerminatedUnicode	VarFileInfo
+00417b82	TerminatedUnicode	Translation
+ffdff1ac	uchar[36]	
+ffdffc00	wchar16[261]	

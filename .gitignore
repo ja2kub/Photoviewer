@@ -1,0 +1,60 @@
+# Secrets, credentials, and local environment files
+.env
+.env.*
+*.env
+*secret*
+*credential*
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+
+# External reverse-engineering tools (Ghidra, JDK, etc.)
+/_tools/
+
+# Stray system/runtime folders
+/%SystemDrive%/
+/Microsoft/
+
+# Original proprietary Windows Photo Viewer binaries
+# (the build script automatically reads them from C:\Program Files\Windows Photo Viewer)
+/Windows Photo Viewer (program files)/
+/Windows Photo Viewer (Program Files (x86))/
+
+# Legacy prototype build folder & screenshots/logs
+/build/
+/port/build*/
+/port/logs/
+
+# x64 build artifacts & packaged release outputs
+/port/x64/build_*/
+/port/x64/dist/
+/port/x64/_single/
+/port/x64/packaging/*.o
+/port/x64/packaging/payload.bin
+
+# Compiled binaries, objects, archives, and logs
+*.o
+*.obj
+*.dll
+*.exe
+*.lib
+*.exp
+*.pdb
+*.rsp
+*.def
+*.res
+*.zip
+*.bin
+*.bak
+*.log
+
+# Python & editor caches
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+// Resources decoded from PhotoViewer.dll
+
+VS_VERSION_INFO VERSIONINFO
+BEGIN
+    VALUE "CompanyName", "Microsoft Corporation"
+    VALUE "FileDescription", "Windows Photo Viewer"
+    VALUE "FileVersion", "10.0.26100.9818 (WinBuild.160101.0800)"
+    VALUE "InternalName", "PhotoViewer"
+    VALUE "LegalCopyright", "© Microsoft Corporation. All rights reserved."
+    VALUE "OriginalFilename", "PhotoViewer.dll"
+    VALUE "ProductName", "Microsoft® Windows® Operating System"
+    VALUE "ProductVersion", "10.0.26100.9818"
+END

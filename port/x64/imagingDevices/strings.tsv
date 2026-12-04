@@ -1,0 +1,152 @@
+140000000	char[2]	MZ
+140000108	char[4]	PE
+140000210	char[8]	.text
+140000238	char[8]	fothk
+140000260	char[8]	.rdata
+140000288	char[8]	.data
+1400002b0	char[8]	.pdata
+1400002d8	char[8]	.rsrc
+140000300	char[8]	.reloc
+1400044e0	unicode	sti_ci.dll
+1400044f8	TerminatedCString	AddDevice
+140004502	TerminatedCString	
+140004508	unicode	WiaPropertiesVersion1
+140004538	unicode	WiaPropertiesVersion2
+140004568	unicode	StiProperties
+140004588	unicode	InstallWiaDevice
+1400045b0	unicode	WindowHandle
+140004764	string	RSDS
+14000477c	string	ImagingDevices.pdb
+14000490c	string	.gehcont
+140004930	string	.rdata
+140004940	string	.rdata$voltmd
+140004a20	string	.data
+140004a40	string	.pdata
+140004f7a	TerminatedCString	RaiseException
+140004f8c	TerminatedCString	GetLastError
+140004f9c	TerminatedCString	LocalFree
+140004fa8	TerminatedCString	LoadLibraryW
+140004fb8	TerminatedCString	GetProcAddress
+140004fca	TerminatedCString	FreeLibrary
+140004fd8	TerminatedCString	HeapSetInformation
+140004fec	TerminatedCString	KERNEL32.dll
+140004ffc	TerminatedCString	LoadStringW
+14000500a	TerminatedCString	MessageBoxW
+140005018	TerminatedCString	GetDesktopWindow
+14000502c	TerminatedCString	IsWindow
+140005036	TerminatedCString	USER32.dll
+140005044	TerminatedCString	_initterm
+140005050	TerminatedCString	_initterm_e
+14000505e	TerminatedCString	_c_exit
+140005068	TerminatedCString	_register_thread_local_exe_atexit_callback
+140005094	TerminatedCString	api-ms-win-crt-runtime-l1-1-0.dll
+1400050b8	TerminatedCString	_o___p__commode
+1400050ca	TerminatedCString	_o__cexit
+1400050d6	TerminatedCString	_o__configthreadlocale
+1400050f0	TerminatedCString	_o__configure_wide_argv
+14000510a	TerminatedCString	_o__crt_atexit
+14000511c	TerminatedCString	_o__exit
+140005128	TerminatedCString	_o__get_wide_winmain_command_line
+14000514c	TerminatedCString	_o__initialize_onexit_table
+14000516a	TerminatedCString	_o__initialize_wide_environment
+14000518c	TerminatedCString	_o__register_onexit_function
+1400051ac	TerminatedCString	_o__seh_filter_exe
+1400051c2	TerminatedCString	_o__set_app_type
+1400051d6	TerminatedCString	_o__set_fmode
+1400051e6	TerminatedCString	_o__set_new_mode
+1400051fa	TerminatedCString	_o_exit
+140005204	TerminatedCString	_o_free
+14000520e	TerminatedCString	_o_terminate
+14000521e	TerminatedCString	_o_wcstoul
+14000522c	TerminatedCString	__C_specific_handler
+140005244	TerminatedCString	__current_exception
+14000525a	TerminatedCString	__current_exception_context
+140005278	TerminatedCString	memset
+140005280	TerminatedCString	api-ms-win-crt-private-l1-1-0.dll
+1400052a2	TerminatedCString	api-ms-win-crt-string-l1-1-0.dll
+1400052c6	TerminatedCString	PropertySheetW
+1400052d6	TerminatedCString	COMCTL32.dll
+1400052e6	TerminatedCString	CoCreateInstance
+1400052fa	TerminatedCString	CoInitializeEx
+14000530c	TerminatedCString	CoUninitialize
+14000531e	TerminatedCString	FreePropVariantArray
+140005334	TerminatedCString	ole32.dll
+14000533e	TerminatedCString	OLEAUT32.dll
+14000534c	TerminatedCString	SHLWAPI.dll
+14000535a	TerminatedCString	StiCreateInstanceW
+14000536e	TerminatedCString	STI.dll
+140005378	TerminatedCString	CommandLineToArgvW
+14000538c	TerminatedCString	SHELL32.dll
+14000539a	TerminatedCString	QueryPerformanceCounter
+1400053b4	TerminatedCString	GetCurrentProcessId
+1400053ca	TerminatedCString	GetCurrentThreadId
+1400053e0	TerminatedCString	GetSystemTimeAsFileTime
+1400053fa	TerminatedCString	InitializeSListHead
+140005410	TerminatedCString	RtlCaptureContext
+140005424	TerminatedCString	RtlLookupFunctionEntry
+14000543e	TerminatedCString	RtlVirtualUnwind
+140005452	TerminatedCString	IsDebuggerPresent
+140005466	TerminatedCString	UnhandledExceptionFilter
+140005482	TerminatedCString	SetUnhandledExceptionFilter
+1400054a0	TerminatedCString	GetStartupInfoW
+1400054b2	TerminatedCString	IsProcessorFeaturePresent
+1400054ce	TerminatedCString	GetModuleHandleW
+1400054e2	TerminatedCString	GetCurrentProcess
+1400054f6	TerminatedCString	TerminateProcess
+14000832a	unicode	MUI
+140008330	TerminatedCString	<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" >
+  <assemblyIdentity processorArchitecture="amd64" version="1.0.0.0" name="Microsoft.Windows.ImageDevicesControlPanel" type="win32" />
+  <description>Imaging Devices Control Panel</description>
+  <dependency>
+    <dependentAssembly>
+        <assemblyIdentity
+            type="win32"
+            name="Microsoft.Windows.Common-Controls"
+            version="6.0.0.0"
+            processorArchitecture="*"
+            publicKeyToken="6595b64144ccf1df"
+            language="*"
+        />
+    </dependentAssembly>
+  </dependency>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+        </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <asmv3:application>
+    <asmv3:windowsSettings xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings"> 
+      <dpiAware>true</dpiAware> 
+    </asmv3:windowsSettings>
+  </asmv3:application>
+</assembly>
+
+
+14001a7ee	unicode	VS_VERSION_INFO
+14001a84a	TerminatedUnicode	StringFileInfo
+14001a86e	TerminatedUnicode	040904B0
+14001a886	TerminatedUnicode	CompanyName
+14001a8a0	TerminatedUnicode	Microsoft Corporation
+14001a8d2	TerminatedUnicode	FileDescription
+14001a8f4	TerminatedUnicode	Imaging Devices Control Panel
+14001a936	TerminatedUnicode	FileVersion
+14001a950	TerminatedUnicode	10.0.26100.1150 (WinBuild.160101.0800)
+14001a9a6	TerminatedUnicode	InternalName
+14001a9c0	TerminatedUnicode	ImagingDevices.cpl
+14001a9ee	TerminatedUnicode	LegalCopyright
+14001aa0c	TerminatedUnicode	© Microsoft Corporation. All rights reserved.
+14001aa6e	TerminatedUnicode	OriginalFilename
+14001aa90	TerminatedUnicode	ImagingDevices.cpl
+14001aabe	TerminatedUnicode	ProductName
+14001aad8	TerminatedUnicode	Microsoft® Windows® Operating System
+14001ab2a	TerminatedUnicode	ProductVersion
+14001ab48	TerminatedUnicode	10.0.26100.1150
+14001ab6e	TerminatedUnicode	VarFileInfo
+14001ab8e	TerminatedUnicode	Translation
+ff000002d0	uchar[24]	
+ff000002ee	uchar[2]	
+ff00001268	wchar16[261]	

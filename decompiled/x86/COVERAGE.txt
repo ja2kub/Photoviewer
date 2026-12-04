@@ -1,0 +1,33 @@
+x86 code coverage (instructions in executable sections / instructions outside any function)
+
+PhotoViewer.dll      142385 / 199
+ImagingEngine.dll    489701 / 3185
+PhotoAcq.dll         161608 / 261
+PhotoBase.dll          8580 / 70
+ImagingDevices.exe     1759 / 32
+
+TOTAL                804033 / 3747
+
+All 15 482 functions are in functions.tsv, have their block in src/ and are fully decompiled (0 failures).
+
+Of the 3 747 instructions outside functions, 2 699 (228 blocks, 6 862 bytes) are real code:
+exception cleanup and SEH filters reachable only through the C scope tables (never by a call).
+They were turned into functions in throw-away project copies and decompiled into:
+  ImagingEngine/eh_fragments.cpp     220 blocks / 6 812 B / 2 640 instructions
+  PhotoBase/eh_fragments.cpp           6 blocks /   111 B /    42 instructions
+  ImagingDevices/eh_fragments.cpp      2 blocks /    39 B /    17 instructions
+These fragments have no prologue of their own (they use the parent frame, unaff_EBP).
+
+After that extraction the fragment projects have 1 029 instructions outside any function:
+  PhotoViewer 197, ImagingEngine 535, PhotoAcq 255, PhotoBase 27, ImagingDevices 15
+They are data, not code:
+ * single data bytes / padding that the x86 loader disassembled as instructions
+   (e.g. 00 00 -> ADD byte ptr [EAX],AL, INT3, RETF 0x..., OUT, POP ESP) - no valid prologue/epilogue;
+ * a few JMP dword ptr [IAT] import thunks;
+ * remains of data tables (GUIDs, IIDs, strings) that never pass the code filters.
+No outside block is a complete function (all are 1-7 instructions long), so no code is omitted.
+
+Per-range listing: coverage/<module>.txt (one line per contiguous range:
+start-end n=<instructions> first=[...] last=[...]).
+
+For comparison, x64: 681 312 total / 34 outside (only INT3/NOP padding and import thunks).

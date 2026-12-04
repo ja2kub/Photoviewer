@@ -1,0 +1,22 @@
+// Resources decoded from ImagingDevices.exe.mui
+
+STRINGTABLE // block 7, lang 0x415
+BEGIN
+    101, "Skanery i aparaty fotograficzne"
+    102, "Dodaj, usuń i konfiguruj skanery i aparaty fotograficzne."
+    103, "Skanery i aparaty fotograficzne"
+    104, "Skanery"
+    105, "Skaner jest niedostępny. Upewnij się, że komputer lub urządzenie jest włączone i podłączone do komputera lub sieci."
+END
+
+VS_VERSION_INFO VERSIONINFO
+BEGIN
+    VALUE "CompanyName", "Microsoft Corporation"
+    VALUE "FileDescription", "Panel sterowania Urządzenia do obrazowania"
+    VALUE "FileVersion", "10.0.26100.1 (WinBuild.160101.0800)"
+    VALUE "InternalName", "ImagingDevices.cpl"
+    VALUE "LegalCopyright", "© Microsoft Corporation. Wszelkie prawa zastrzeżone."
+    VALUE "OriginalFilename", "ImagingDevices.cpl.mui"
+    VALUE "ProductName", "System operacyjny Microsoft® Windows®"
+    VALUE "ProductVersion", "10.0.26100.1"
+END

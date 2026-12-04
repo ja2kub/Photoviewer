@@ -1,0 +1,102 @@
+// ImagingEngine.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: CallbackObject_ImagingEngine_ViewCallback
+#include "../compat.h"
+
+// ==========================================================================
+// Release
+// Address: 10050dd0   Size: 49 bytes
+// Mangled: ?Release@?$CallbackObject@VViewCallback@ImagingEngine@@@ImagingEngine@@UAGKXZ
+// ==========================================================================
+/* public: virtual unsigned long __stdcall ImagingEngine_CallbackObject_class_ViewCallback__Release(void) */
+
+ulong ImagingEngine__CallbackObject_ImagingEngine_ViewCallback__Release
+                (CallbackObject_ImagingEngine_ViewCallback *self)
+
+{
+  CNodeVariable *this_00;
+  ulong uVar1;
+  undefined4 uVar2;
+  
+  uVar1 = *(int *)((int)&self->field_0x40 + 4) - 1;
+  *(ulong *)((int)&self->field_0x40 + 4) = uVar1;
+  if (uVar1 == 0) {
+    uVar2 = 1;
+    this_00 = (CNodeVariable *)**(undefined4 **)&self->field_0x40;
+    D3DXShader_CNodeVariable_Print(this_00);
+    ((code)this_00)(uVar2);
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+// ==========================================================================
+// AddRef
+// Address: 10050e10   Size: 19 bytes
+// Mangled: ?AddRef@?$CallbackObject@VViewCallback@ImagingEngine@@@ImagingEngine@@UAGKXZ
+// ==========================================================================
+/* public: virtual unsigned long __stdcall ImagingEngine_CallbackObject_class_ViewCallback__AddRef(void) */
+
+ulong ImagingEngine__CallbackObject_ImagingEngine_ViewCallback__AddRef
+                (CallbackObject_ImagingEngine_ViewCallback *self)
+
+{
+  ulong uVar1;
+  
+  uVar1 = *(int *)((int)&self->field_0x40 + 4) + 1;
+  *(ulong *)((int)&self->field_0x40 + 4) = uVar1;
+  return uVar1;
+}
+
+// ==========================================================================
+// ImagingEngine__CallbackObject_ImagingEngine_ViewCallback__GhidraQ_vector_deleting_destructor
+// Address: 10050e30   Size: 100 bytes
+// Mangled: ??_E?$CallbackObject@VViewCallback@ImagingEngine@@@ImagingEngine@@MAEPAXI@Z
+// ==========================================================================
+/* protected: virtual void * __thiscall ImagingEngine_CallbackObject_class_ViewCallback__GhidraQ_vector_deleting_destructor(unsigned int) */
+
+void * __thiscall
+ImagingEngine__CallbackObject_ImagingEngine_ViewCallback___vector_deleting_destructor_
+          (CallbackObject_ImagingEngine_ViewCallback *self,uint param_1)
+
+{
+  HGDIOBJ ho;
+  CNodeVariable *this_00;
+  int *piVar1;
+  
+  ho = *(HGDIOBJ *)((int)&self->field_0x8 + 4);
+  *(undefined ***)&self->field_0x40 = &Base__RefCountBaseMultiThreaded___vftable_;
+  *(undefined ***)self->pad_0x0 = &ViewCallback___vftable_;
+  *(undefined ***)&self->field_0x8 = &Region___vftable_;
+  DeleteObject(ho);
+  *(undefined ***)&self->field_0x8 = &Base__RefCountBaseMultiThreaded___vftable_;
+  piVar1 = *(int **)(self->pad_0x0 + 4);
+  if (piVar1 != (int *)0x0) {
+    this_00 = *(CNodeVariable **)(*piVar1 + 8);
+    D3DXShader_CNodeVariable_Print(this_00);
+    ((code)this_00)(piVar1);
+    *(undefined4 *)(self->pad_0x0 + 4) = 0;
+  }
+  if ((param_1 & 1) != 0) {
+    operator_delete(self,0x48);
+  }
+  return self;
+}
+
+// ==========================================================================
+// ImagingEngine__CallbackObject_ImagingEngine_ViewCallback__GhidraQ_vector_deleting_destructorGhidraQ_adjustor_64
+// Address: 10051020   Size: 8 bytes
+// Mangled: ??_E?$CallbackObject@VViewCallback@ImagingEngine@@@ImagingEngine@@OEA@AEPAXI@Z
+// ==========================================================================
+/* [thunk]:protected: virtual void * __thiscall ImagingEngine_CallbackObject_class_ViewCallback__GhidraQ_vector_deleting_destructorGhidraQ_adjustor_64 (unsigned int) */
+
+void * __thiscall
+CallbackObject_ImagingEngine_ViewCallback___vector_deleting_destructor__adjustor_64__(CallbackObject_ImagingEngine_ViewCallback *self,uint param_1)
+
+{
+  void *pvVar1;
+  
+  pvVar1 = _vector_deleting_destructor_
+                     ((CallbackObject_ImagingEngine_ViewCallback *)&self[-1].field_0x8,param_1);
+  return pvVar1;
+}
+

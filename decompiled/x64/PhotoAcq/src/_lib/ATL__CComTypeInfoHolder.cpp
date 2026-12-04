@@ -1,0 +1,331 @@
+// PhotoAcq.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _lib/ATL::CComTypeInfoHolder
+#include "../../types.h"
+
+// ==========================================================================
+// ATL::CComTypeInfoHolder::Cleanup
+// Address: 18004dd70   Size: 113 bytes
+// Mangled: ?Cleanup@CComTypeInfoHolder@ATL@@SAX_K@Z
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: static void __cdecl ATL::CComTypeInfoHolder::Cleanup(unsigned __int64) */
+
+void __cdecl ATL::CComTypeInfoHolder::Cleanup(__uint64 param_1)
+
+{
+  __uint64 *p_Var1;
+  void *pvVar2;
+  
+  if (param_1 != 0) {
+    if (*(longlong **)(param_1 + 0x18) != (longlong *)0x0) {
+      (**(code **)(**(longlong **)(param_1 + 0x18) + 0x10))();
+    }
+    *(undefined8 *)(param_1 + 0x18) = 0;
+    pvVar2 = *(void **)(param_1 + 0x28);
+    if (pvVar2 != (void *)0x0) {
+      p_Var1 = (__uint64 *)((longlong)pvVar2 + -8);
+      _eh_vector_destructor_iterator_(pvVar2,0x10,*p_Var1,stringdispid::~stringdispid);
+      operator_delete__(p_Var1,*p_Var1 * 0x10 + 8);
+    }
+    *(undefined8 *)(param_1 + 0x28) = 0;
+  }
+  return;
+}
+
+// ==========================================================================
+// ATL::CComTypeInfoHolder::EnsureTI
+// Address: 18004dfa8   Size: 34 bytes
+// Mangled: ?EnsureTI@CComTypeInfoHolder@ATL@@QEAAJK@Z
+// ==========================================================================
+/* public: long __cdecl ATL::CComTypeInfoHolder::EnsureTI(unsigned long) __ptr64 */
+
+long __thiscall ATL::CComTypeInfoHolder::EnsureTI(CComTypeInfoHolder *this,ulong param_1)
+
+{
+  long lVar1;
+  
+  lVar1 = 0;
+  if ((DAT_1800cdd80 == 0) || (DAT_1800cdd90 == 0)) {
+    lVar1 = GetTI(this,param_1);
+  }
+  return lVar1;
+}
+
+// ==========================================================================
+// ATL::CComTypeInfoHolder::GetIDsOfNames
+// Address: 18004e29c   Size: 240 bytes
+// Mangled: ?GetIDsOfNames@CComTypeInfoHolder@ATL@@QEAAJAEBU_GUID@@PEAPEAGIKPEAJ@Z
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: long __cdecl ATL::CComTypeInfoHolder::GetIDsOfNames(struct _GUID const & __ptr64,unsigned
+   short * __ptr64 * __ptr64,unsigned int,unsigned long,long * __ptr64) __ptr64 */
+
+long __thiscall
+ATL::CComTypeInfoHolder::GetIDsOfNames
+          (CComTypeInfoHolder *this,_GUID *param_1,ushort **param_2,uint param_3,ulong param_4,
+          long *param_5)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  long lVar3;
+  int iVar4;
+  int iVar5;
+  longlong lVar6;
+  int iVar7;
+  longlong lVar8;
+  
+  lVar3 = EnsureTI(this,param_4);
+  lVar2 = DAT_1800cdd90;
+  plVar1 = DAT_1800cdd80;
+  if (DAT_1800cdd80 != (longlong *)0x0) {
+    if ((DAT_1800cdd90 != 0) && (param_3 == 1)) {
+      iVar4 = ocslen(*param_2);
+      iVar7 = DAT_1800cdd98 + -1;
+      lVar6 = (longlong)iVar7;
+      lVar8 = lVar6 << 4;
+      for (; -1 < lVar6; lVar6 = lVar6 + -1) {
+        if ((iVar4 == *(int *)(lVar8 + 8 + lVar2)) &&
+           (iVar5 = memcmp(*(void **)(lVar8 + lVar2),*param_2,
+                           (longlong)*(int *)(lVar8 + 8 + lVar2) * 2), iVar5 == 0)) {
+          *param_5 = *(long *)(lVar2 + 0xc + (longlong)iVar7 * 0x10);
+          return 0;
+        }
+        iVar7 = iVar7 + -1;
+        lVar8 = lVar8 + -0x10;
+      }
+    }
+    lVar3 = (**(code **)(*plVar1 + 0x50))(plVar1,param_2,param_3,param_5);
+  }
+  return lVar3;
+}
+
+// ==========================================================================
+// ATL::CComTypeInfoHolder::GetTI
+// Address: 18004e610   Size: 647 bytes
+// Mangled: ?GetTI@CComTypeInfoHolder@ATL@@QEAAJK@Z
+// ==========================================================================
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Type propagation algorithm not settling */
+/* public: long __cdecl ATL::CComTypeInfoHolder::GetTI(unsigned long) __ptr64 */
+
+long __thiscall ATL::CComTypeInfoHolder::GetTI(CComTypeInfoHolder *this,ulong param_1)
+
+{
+  uchar auVar1 [8];
+  bool bVar2;
+  long lVar3;
+  DWORD DVar4;
+  int iVar5;
+  undefined8 uVar6;
+  GUID *rguid;
+  GUID *pGVar7;
+  undefined1 auStackY_288 [32];
+  GUID local_258;
+  undefined1 local_248 [8];
+  ITypeLib *local_240;
+  GUID local_238;
+  WCHAR local_228 [264];
+  ulonglong local_18;
+  
+  local_18 = __security_cookie ^ (ulonglong)auStackY_288;
+  if ((CONCAT62(DAT_1800cdd80._2_6_,(undefined2)DAT_1800cdd80) != 0) && (DAT_1800cdd90 != 0)) {
+    return 0;
+  }
+  local_238._0_8_ = &_pAtlModule->field_0x18;
+  local_238.Data4[0] = '\0';
+  rguid = &local_238;
+  lVar3 = CComCritSecLock<ATL::CComCriticalSection>::Lock
+                    ((CComCritSecLock<ATL::CComCriticalSection> *)rguid);
+  if (lVar3 < 0) goto LAB_18004e867;
+  lVar3 = -0x7fffbffb;
+  if (CONCAT62(DAT_1800cdd80._2_6_,(undefined2)DAT_1800cdd80) == 0) {
+    local_240 = (ITypeLib *)0x0;
+    rguid = (GUID *)PTR_m_libid_1800cdd70;
+    uVar6 = InlineIsEqualGUID((int *)&CAtlModule::m_libid,(int *)PTR_m_libid_1800cdd70);
+    if ((((int)uVar6 == 0) || ((WORD)DAT_1800cdd78 != 0xffff)) ||
+       ((WORD)DAT_1800cdd78._2_6_ != 0xffff)) {
+      lVar3 = LoadRegTypeLib(rguid,(WORD)DAT_1800cdd78,(WORD)DAT_1800cdd78._2_6_,param_1,&local_240)
+      ;
+    }
+    else {
+      rguid = DAT_1800cebb8;
+      DVar4 = GetModuleFileNameW((HMODULE)DAT_1800cebb8,local_228,0x104);
+      if ((DVar4 == 0) || (DVar4 == 0x104)) goto LAB_18004e84a;
+      local_258._0_8_ = (uchar  [8])0x0;
+      lVar3 = LoadTypeLib(local_228,&local_240);
+      rguid = &local_258;
+      _ATL_SAFE_ALLOCA_IMPL::CAtlSafeAllocBufferManager<ATL::CCRTAllocator>::
+      ~CAtlSafeAllocBufferManager<ATL::CCRTAllocator>
+                ((CAtlSafeAllocBufferManager<ATL::CCRTAllocator> *)rguid);
+    }
+    if (-1 < lVar3) {
+      local_258._0_8_ = (uchar  [8])0x0;
+      lVar3 = (*local_240->lpVtbl->GetTypeInfoOfGuid)
+                        (local_240,
+                         (GUID *)IDispatchImpl<IAccessible,&struct___s_GUID_const__GUID_618736e0_3c3d_11cf_810c_00aa00389b71,&public:_static_struct__GUID_ATL::CAtlModule::m_libid,1,0,ATL::CComTypeInfoHolder>
+                                 ::_tih,(ITypeInfo **)&local_258);
+      if (-1 < lVar3) {
+        local_258.Data4 = (uchar  [8])local_258._0_8_;
+        if ((uchar  [8])local_258._0_8_ != (uchar  [8])0x0) {
+          (**(code **)(*(longlong *)local_258._0_8_ + 8))();
+        }
+        local_248 = (undefined1  [8])0x0;
+        pGVar7 = (GUID *)local_248;
+        iVar5 = (*(code *)**(undefined8 **)local_258._0_8_)
+                          (local_258._0_8_,&_GUID_00020412_0000_0000_c000_000000000046);
+        if ((-1 < iVar5) &&
+           (bVar2 = CComPtrBase<IDispatch>::IsEqualObject
+                              ((CComPtrBase<IDispatch> *)((longlong)&local_258 + 8),
+                               (IUnknown *)local_248), !bVar2)) {
+          pGVar7 = &_GUID_00020401_0000_0000_c000_000000000046;
+          AtlComQIPtrAssign((IUnknown **)((longlong)&local_258 + 8),(IUnknown *)local_248,
+                            (_GUID *)&_GUID_00020401_0000_0000_c000_000000000046);
+        }
+        auVar1 = local_258.Data4;
+        local_258.Data4[0] = '\0';
+        local_258.Data4[1] = '\0';
+        local_258.Data4[2] = '\0';
+        local_258.Data4[3] = '\0';
+        local_258.Data4[4] = '\0';
+        local_258.Data4[5] = '\0';
+        local_258.Data4[6] = '\0';
+        local_258.Data4[7] = '\0';
+        DAT_1800cdd80._0_2_ = auVar1._0_2_;
+        DAT_1800cdd80._2_6_ = auVar1._2_6_;
+        AtlModuleAddTermFunc
+                  ((_ATL_MODULE70 *)
+                   (-(ulonglong)(_pAtlModule != (CAtlModule *)0x0) &
+                   (ulonglong)&_pAtlModule->field_0x8),
+                   (_func_void___uint64 *)&_pAtlModule->field_0x8,(__uint64)pGVar7);
+        CComPtrBase<IDestinationStreamFactory>::~CComPtrBase<IDestinationStreamFactory>
+                  ((CComPtrBase<IDestinationStreamFactory> *)local_248);
+        CComPtrBase<IDestinationStreamFactory>::~CComPtrBase<IDestinationStreamFactory>
+                  ((CComPtrBase<IDestinationStreamFactory> *)((longlong)&local_258 + 8));
+      }
+      (*local_240->lpVtbl->Release)(local_240);
+      rguid = &local_258;
+      CComPtrBase<IDestinationStreamFactory>::~CComPtrBase<IDestinationStreamFactory>
+                ((CComPtrBase<IDestinationStreamFactory> *)rguid);
+    }
+  }
+  else {
+    lVar3 = 0;
+  }
+LAB_18004e84a:
+  if (((ITypeInfo *)CONCAT62(DAT_1800cdd80._2_6_,(undefined2)DAT_1800cdd80) != (ITypeInfo *)0x0) &&
+     (DAT_1800cdd90 == 0)) {
+    lVar3 = LoadNameCache((CComTypeInfoHolder *)rguid,
+                          (ITypeInfo *)CONCAT62(DAT_1800cdd80._2_6_,(undefined2)DAT_1800cdd80));
+  }
+LAB_18004e867:
+  CCritSecLock::~CCritSecLock((CCritSecLock *)&local_238);
+  return lVar3;
+}
+
+// ==========================================================================
+// ATL::CComTypeInfoHolder::LoadNameCache
+// Address: 18004ef08   Size: 564 bytes
+// Mangled: ?LoadNameCache@CComTypeInfoHolder@ATL@@QEAAJPEAUITypeInfo@@@Z
+// ==========================================================================
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: long __cdecl ATL::CComTypeInfoHolder::LoadNameCache(struct ITypeInfo * __ptr64) __ptr64
+    */
+
+long __thiscall ATL::CComTypeInfoHolder::LoadNameCache(CComTypeInfoHolder *this,ITypeInfo *param_1)
+
+{
+  ushort uVar1;
+  undefined1 auVar2 [16];
+  CComTypeInfoHolder *pCVar3;
+  HRESULT HVar4;
+  UINT UVar5;
+  ulonglong uVar6;
+  __uint64 _Var7;
+  ulonglong *puVar8;
+  CComTypeInfoHolder *pCVar9;
+  ulonglong uVar10;
+  CComTypeInfoHolder *pCVar11;
+  UINT index;
+  CComTypeInfoHolder *local_res8;
+  FUNCDESC *local_res10;
+  TYPEATTR *local_res18;
+  ulonglong local_res20;
+  
+  local_res18 = (TYPEATTR *)0x0;
+  local_res8 = this;
+  local_res10 = (FUNCDESC *)param_1;
+  HVar4 = (*param_1->lpVtbl->GetTypeAttr)(param_1,&local_res18);
+  if (-1 < HVar4) {
+    local_res8 = (CComTypeInfoHolder *)0x0;
+    uVar1 = local_res18->cFuncs;
+    DAT_1800cdd98 = (uint)uVar1;
+    DAT_1800cdd90 = (CComTypeInfoHolder *)0x0;
+    if (uVar1 != 0) {
+      uVar10 = (ulonglong)DAT_1800cdd98;
+      auVar2._8_8_ = 0;
+      auVar2._0_8_ = CONCAT62(0,uVar1);
+      uVar6 = SUB168(ZEXT816(0x10) * auVar2,0);
+      if (SUB168(ZEXT816(0x10) * auVar2,8) != 0) {
+        uVar6 = 0xffffffffffffffff;
+      }
+      _Var7 = uVar6 + 8;
+      if (0xfffffffffffffff7 < uVar6) {
+        _Var7 = 0xffffffffffffffff;
+      }
+      local_res20 = CONCAT62(0,uVar1);
+      puVar8 = BasePrivate::New(_Var7,true);
+      if (puVar8 == (ulonglong *)0x0) {
+        pCVar9 = (CComTypeInfoHolder *)0x0;
+      }
+      else {
+        *puVar8 = uVar10;
+        pCVar9 = (CComTypeInfoHolder *)(puVar8 + 1);
+        _eh_vector_constructor_iterator_
+                  (pCVar9,0x10,uVar10,stringdispid::stringdispid,stringdispid::~stringdispid);
+      }
+      local_res8 = pCVar9;
+      if (pCVar9 == (CComTypeInfoHolder *)0x0) {
+        (*param_1->lpVtbl->ReleaseTypeAttr)(param_1,local_res18);
+        return -0x7ff8fff2;
+      }
+    }
+    pCVar9 = local_res8;
+    index = 0;
+    if (0 < (int)DAT_1800cdd98) {
+      pCVar11 = local_res8 + 0xc;
+      do {
+        local_res10 = (FUNCDESC *)0x0;
+        *(undefined8 *)(pCVar11 + -4) = 0;
+        HVar4 = (*param_1->lpVtbl->GetFuncDesc)(param_1,index,&local_res10);
+        if (-1 < HVar4) {
+          local_res8 = (CComTypeInfoHolder *)0x0;
+          HVar4 = (*param_1->lpVtbl->GetDocumentation)
+                            (param_1,local_res10->memid,(BSTR *)&local_res8,(BSTR *)0x0,(DWORD *)0x0
+                             ,(BSTR *)0x0);
+          pCVar3 = local_res8;
+          if (-1 < HVar4) {
+            local_res8 = (CComTypeInfoHolder *)0x0;
+            CComBSTR::Attach((CComBSTR *)(pCVar9 + (longlong)(int)index * 0x10),(ushort *)pCVar3);
+            UVar5 = SysStringLen(*(BSTR *)(pCVar11 + -0xc));
+            *(UINT *)(pCVar11 + -4) = UVar5;
+            *(MEMBERID *)pCVar11 = local_res10->memid;
+          }
+          (*param_1->lpVtbl->ReleaseFuncDesc)(param_1,local_res10);
+          SysFreeString((BSTR)local_res8);
+        }
+        index = index + 1;
+        pCVar11 = pCVar11 + 0x10;
+      } while ((int)index < (int)DAT_1800cdd98);
+    }
+    DAT_1800cdd90 = pCVar9;
+    (*param_1->lpVtbl->ReleaseTypeAttr)(param_1,local_res18);
+  }
+  return 0;
+}
+

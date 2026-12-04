@@ -1,0 +1,49 @@
+// PhotoViewer.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: Base::Ptr_Gdiplus_Font
+#include "../compat.h"
+
+// ==========================================================================
+// Base::Ptr_Gdiplus_Font::Attach
+// Address: 1006ecac   Size: 47 bytes
+// Mangled: ?Attach@?$Ptr@VFont@Gdiplus@@@Base@@QAEXPAVFont@Gdiplus@@@Z
+// ==========================================================================
+/* GhidraMethod_Attach(class Gdiplus::Font *) */
+
+void __thiscall Base__Ptr_Gdiplus_Font__Attach(Ptr_Gdiplus_Font *self,Font *param_1)
+
+{
+  Font *pFVar1;
+  
+  pFVar1 = *(Font **)self;
+  if (pFVar1 != param_1) {
+    if (pFVar1 != (Font *)0x0) {
+      GdipDeleteFont(*(undefined4 *)pFVar1);
+      GdipFree(pFVar1);
+    }
+    *(Font **)self = param_1;
+  }
+  return;
+}
+
+// ==========================================================================
+// Base::Ptr_Gdiplus_Font::Release
+// Address: 1006ece1   Size: 33 bytes
+// Mangled: ?Release@?$Ptr@VFont@Gdiplus@@@Base@@QAEXXZ
+// ==========================================================================
+/* GhidraMethod_Release(void) */
+
+void __thiscall Base__Ptr_Gdiplus_Font__Release(Ptr_Gdiplus_Font *self)
+
+{
+  undefined4 *puVar1;
+  
+  puVar1 = *(undefined4 **)self;
+  if (puVar1 != (undefined4 *)0x0) {
+    GdipDeleteFont(*puVar1);
+    GdipFree(puVar1);
+    *(undefined4 *)self = 0;
+  }
+  return;
+}
+
+

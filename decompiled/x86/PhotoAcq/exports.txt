@@ -1,0 +1,7 @@
+100146a0	AutoplayComServerW
+10031810	DllCanUnloadNow
+10031850	DllGetClassObject
+100318a0	DllRegisterServer
+10031950	DllUnregisterServer
+100319f0	PhotoAndVideoAcquireW
+1008a970	entry

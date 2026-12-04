@@ -1,0 +1,13 @@
+// Resources decoded from ImagingDevices.exe
+
+VS_VERSION_INFO VERSIONINFO
+BEGIN
+    VALUE "CompanyName", "Microsoft Corporation"
+    VALUE "FileDescription", "Imaging Devices Control Panel"
+    VALUE "FileVersion", "10.0.26100.1150 (WinBuild.160101.0800)"
+    VALUE "InternalName", "ImagingDevices.cpl"
+    VALUE "LegalCopyright", "© Microsoft Corporation. All rights reserved."
+    VALUE "OriginalFilename", "ImagingDevices.cpl"
+    VALUE "ProductName", "Microsoft® Windows® Operating System"
+    VALUE "ProductVersion", "10.0.26100.1150"
+END

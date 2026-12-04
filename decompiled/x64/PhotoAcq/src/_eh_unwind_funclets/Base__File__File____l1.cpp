@@ -1,0 +1,15 @@
+// PhotoAcq.dll - decompiled by Ghidra 12.2 with Microsoft public PDB symbols
+// Namespace/class: _eh_unwind_funclets/`Base::File::File'::::l1
+#include "../../types.h"
+
+// ==========================================================================
+// `Base::File::File'::__l1::dtor$0
+// Address: 1800966f2   Size: 16 bytes
+// ==========================================================================
+void `Base::File::File'::__l1::dtor_0(undefined8 param_1,longlong param_2)
+
+{
+  Base::FileHandle::~FileHandle((FileHandle *)(*(longlong *)(param_2 + 0x30) + 8));
+  return;
+}
+

@@ -1,0 +1,5 @@
+functions=6200
+groups=583
+failed=0
+repaired_untyped=1
+strong=0
